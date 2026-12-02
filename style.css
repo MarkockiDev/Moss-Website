@@ -48,18 +48,18 @@ main { max-width: 1040px; margin: 0 auto; padding: 0 16px; }
   width: 100%;
   height: auto;
   border-radius: 14px;
-  box-shadow: 0 12px 40px rgba(31, 42, 28, 0.18);
 }
 
-.features {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 28px;
-  margin: 56px 0;
-}
+.feature, .cta { max-width: 40em; margin: 72px auto 28px; text-align: center; }
+.feature h2, .cta h2 { font-size: 28px; margin: 0 0 10px; letter-spacing: -0.01em; }
+.feature p, .cta p { margin: 0; color: var(--muted); }
+.cta { margin-bottom: 0; }
+.cta p { margin-bottom: 24px; }
 
-.features h2 { font-size: 18px; margin: 0 0 6px; color: var(--moss-dark); }
-.features p { margin: 0; color: var(--muted); }
+@media (max-width: 600px) {
+  .feature, .cta { margin-top: 48px; }
+  .feature h2, .cta h2 { font-size: 22px; }
+}
 
 footer {
   text-align: center;

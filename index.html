@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Moss — notes, classes and deadlines in one calm place</title>
-  <meta name="description" content="A fast, native notes app for students. Your notes are real files on your computer.">
+  <meta name="description" content="A fast, native notes app for students: your week, your deadlines and your lecture notes together. Your notes are real files on your computer.">
   <link rel="icon" href="images/app-icon.png">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -13,33 +13,41 @@
     <img class="icon" src="images/app-icon.png" width="128" height="128" alt="Mossy, a round green moss sprite with a sprout">
     <h1>Moss</h1>
     <p class="tagline">Notes, classes and deadlines in one calm place.</p>
-    <p class="sub">A fast, native notes app for students. Your notes are real files on your computer.</p>
+    <p class="sub">A fast, native notes app for students. Your week, your deadlines and your lecture notes live together, and your notes stay real files on your computer.</p>
     <a class="button" href="https://github.com/MarkockiAdam/Moss">Get Moss on GitHub</a>
   </header>
 
   <main>
-    <img class="shot" src="images/readme-home.webp" alt="Moss's home: course folders in the sidebar, note previews in a grid, over a pixel-art meadow">
+    <img class="shot" src="images/moss-week.webp" width="1480" height="950" alt="Moss's week schedule: colour-coded classes for Calculus, Organic Chemistry, Modern History and Psychology, with a month calendar, what's up next and what's due">
 
-    <section class="features">
-      <div>
-        <h2>Notes that are just files</h2>
-        <p>Every folder is a real folder, every note a file named after its title. Sync them with iCloud, Git or anything else.</p>
-      </div>
-      <div>
-        <h2>Your week at a glance</h2>
-        <p>Classes, assignments, exams and events on one schedule, with what's on now, what's next and what's due.</p>
-      </div>
-      <div>
-        <h2>Notes tied to lectures</h2>
-        <p>Make a note for a lecture in one click, and jump between the note and the calendar.</p>
-      </div>
-      <div>
-        <h2>Your calendars, too</h2>
-        <p>On a Mac, every calendar it syncs (iCloud, Google…) shows up in the schedule in its own colour.</p>
-      </div>
+    <section class="feature">
+      <h2>Your whole week, at a glance</h2>
+      <p>Add your classes once and they repeat every week. Assignments, exams and events sit beside them, and Moss always shows what's on now, what's next and what's due. On a Mac, your iCloud and Google calendars show up too, each in its own colour.</p>
     </section>
 
-    <img class="shot" src="images/readme-write.webp" alt="Writing a note in Moss">
+    <section class="feature">
+      <h2>Notes tied to your lectures</h2>
+      <p>Make a note for a lecture in one click and jump between the note and the calendar. Headings, tables, to-dos, code and LaTeX work as you type, and Markdown formats itself.</p>
+    </section>
+    <img class="shot" src="images/moss-note.webp" width="1480" height="950" loading="lazy" alt="A Calculus lecture note in Moss with LaTeX equations, a tip and a to-do list">
+
+    <section class="feature">
+      <h2>Deadlines in one table</h2>
+      <p>Every assignment lands in an Assignments table you can sort, filter and tick off. Add one from inside the note it belongs to, and its course comes from the note's folder.</p>
+    </section>
+    <img class="shot" src="images/moss-assignments.webp" width="1480" height="950" loading="lazy" alt="Moss's Assignments table listing title, course, due date and done for each assignment">
+
+    <section class="feature">
+      <h2>A folder for every course</h2>
+      <p>Each folder is a real folder on disk and each note a file named after its title. Give every course its colour and the schedule uses it too. Sync with iCloud, Git or anything else.</p>
+    </section>
+    <img class="shot" src="images/moss-folders.webp" width="1480" height="950" loading="lazy" alt="Moss's University folder with colour-coded course folders showing previews of their notes">
+
+    <section class="cta">
+      <h2>Free and open source</h2>
+      <p>Moss is a fast, native app built with Rust and GPUI.</p>
+      <a class="button" href="https://github.com/MarkockiAdam/Moss">Get Moss on GitHub</a>
+    </section>
   </main>
 
   <footer>
