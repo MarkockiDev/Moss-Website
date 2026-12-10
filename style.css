@@ -236,6 +236,8 @@ main { max-width: var(--wrap); margin: 0 auto; padding: 0 24px; }
 .finale img { border-radius: 22px; box-shadow: 0 20px 40px -16px rgba(0, 0, 0, .6); image-rendering: auto; }
 .finale h2 { font-size: clamp(40px, 6vw, 68px); margin: 22px 0 10px; }
 .finale p { color: #d7dcf0; margin: 0 0 30px; font-size: 19px; }
+.soon { color: var(--ink-soft); font-size: 15px; margin: 14px 0 0; }
+.finale p.soon { margin: 18px 0 0; font-size: 15px; color: #b9c0dc; }
 
 footer { text-align: center; color: var(--ink-soft); font-size: 14px; padding: 36px 16px 44px; }
 
