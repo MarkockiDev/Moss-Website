@@ -32,6 +32,7 @@ body {
 
 a { color: var(--moss-deep); text-underline-offset: 3px; }
 code { font: .88em var(--mono); background: var(--paper-2); padding: .1em .35em; border-radius: 4px; }
+kbd { font: 600 .82em var(--mono); background: var(--paper); border: 1px solid var(--rule); border-bottom-width: 2px; padding: .05em .4em; border-radius: 5px; white-space: nowrap; }
 
 .skip { position: absolute; left: -9999px; }
 .skip:focus { left: 16px; top: 16px; z-index: 10; background: var(--ink); color: var(--paper); padding: 8px 14px; border-radius: 8px; }

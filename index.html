@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Moss — notes, classes and deadlines in one calm place</title>
-  <meta name="description" content="A fast, native notes app for students: your week, your deadlines and your lecture notes together. Your notes are real files on your computer.">
+  <title>Moss — your notes and your week in one calm place</title>
+  <meta name="description" content="A fast, native notes app for Mac: your notes, your week and your deadlines together, with extras for students. Your notes are real files on your computer.">
   <meta name="theme-color" content="#f5f1e6">
-  <meta property="og:title" content="Moss — notes, classes and deadlines in one calm place">
-  <meta property="og:description" content="A fast, native notes app for students. Your week, your deadlines and your lecture notes together, as real files on your computer.">
+  <meta property="og:title" content="Moss — your notes and your week in one calm place">
+  <meta property="og:description" content="A fast, native notes app for Mac. Your notes, your week and your deadlines together, as real files on your computer.">
   <meta property="og:image" content="images/moss-week.webp">
   <link rel="icon" href="images/app-icon.png">
   <link rel="stylesheet" href="style.css">
@@ -20,20 +20,21 @@
     <a class="brand" href="#top"><img src="images/app-icon.png" width="36" height="36" alt=""> Moss</a>
     <div class="nav-links">
       <a href="#features">Features</a>
+      <a href="#focus">Focus</a>
       <a href="#files">Your files</a>
       <a href="#scenes">Scenes</a>
       <a href="#faq">FAQ</a>
     </div>
-    <a class="button button-small" href="https://github.com/MarkockiAdam/Moss">GitHub</a>
+    <a class="button button-small" href="#download">Download</a>
   </nav>
 
   <header class="hero" id="top">
     <div class="hero-copy">
-      <p class="eyebrow reveal">For students · Free and open source</p>
-      <h1 class="reveal">Notes, classes and deadlines in one calm place.</h1>
-      <p class="lede reveal">Moss is a fast, native notes app for students. Your week, your deadlines and your lecture notes live together, and your notes stay real files on your computer.</p>
+      <p class="eyebrow reveal">A notes app for Mac</p>
+      <h1 class="reveal">Your notes and your week, in one calm place.</h1>
+      <p class="lede reveal">Moss is a fast, native notes app for anyone who writes things down. Your notes, your plans and your deadlines live together, and your notes stay real files on your computer. Studying? Moss knows about classes, lectures and assignments too.</p>
       <div class="actions reveal">
-        <a class="button" href="https://github.com/MarkockiAdam/Moss">Get Moss on GitHub</a>
+        <a class="button" href="downloads/Moss.dmg" download>Download for Mac</a>
         <a class="link-arrow" href="#features">See how it works</a>
       </div>
     </div>
@@ -42,53 +43,80 @@
 
   <main id="main">
     <figure class="hero-shot reveal">
-      <img class="shot" src="images/moss-week.webp" srcset="images/moss-week.webp 1x, images/moss-week@2x.webp 2x" width="1640" height="1050" alt="Moss's week schedule: colour-coded classes for Calculus, Organic Chemistry, Modern History and Psychology, with a month calendar, what's up next and what's due">
+      <img class="shot" src="images/moss-week.webp" width="1640" height="1050" alt="Moss's week schedule: colour-coded classes for Calculus, Organic Chemistry, Modern History and Psychology, with a month calendar, what's up next and each deadline's countdown">
     </figure>
 
     <ul class="facts" aria-label="At a glance">
       <li><strong>Plain files</strong><span>Notes are <code>.md</code> files in folders you own</span></li>
-      <li><strong>One timetable</strong><span>Classes repeat every week, deadlines sit beside them</span></li>
+      <li><strong>One calendar</strong><span>Your week, your deadlines and your notes together</span></li>
       <li><strong>Native and fast</strong><span>Built with Rust and GPUI, not a web page</span></li>
-      <li><strong>MIT licensed</strong><span>Free to use, read and change</span></li>
+      <li><strong>Private</strong><span>No account needed; your notes stay on your computer</span></li>
     </ul>
 
     <section class="feature feature-lead" id="features">
       <div class="feature-copy reveal">
         <p class="eyebrow">Schedule</p>
         <h2>Your whole week, at a glance</h2>
-        <p>Add your classes once and they repeat every week. Assignments, exams and events sit beside them, and Moss always shows what's on now, what's next and what's due. On a Mac, your iCloud and Google calendars show up too, each in its own colour.</p>
+        <p>Plan your week in the same app you take notes in. Add something that repeats once and it stays every week; deadlines, exams and events sit beside it, and Moss always shows what's on now, what's next and what's due, each deadline with a countdown that turns red in its last day. Once something is past, it leaves the list. On a Mac, your iCloud and Google calendars show up too, each in its own colour.</p>
       </div>
     </section>
 
     <section class="feature feature-right">
       <div class="feature-copy reveal">
-        <p class="eyebrow">Lecture notes</p>
-        <h2>Notes tied to your lectures</h2>
-        <p>Make a note for a lecture in one click and jump between the note and the calendar. Headings, tables, to-dos, code and LaTeX work as you type, and Markdown formats itself.</p>
+        <p class="eyebrow">Notes</p>
+        <h2>Notes tied to your calendar</h2>
+        <p>Make a note for a meeting, a lecture or an event in one click and jump between the note and the calendar. Headings, tables, to-dos, code and LaTeX work as you type, and Markdown formats itself.</p>
       </div>
-      <img class="shot reveal" src="images/moss-note.webp" srcset="images/moss-note.webp 1x, images/moss-note@2x.webp 2x" width="1640" height="1050" loading="lazy" alt="A Calculus lecture note in Moss with LaTeX equations, a tip and a to-do list">
+      <img class="shot reveal" src="images/moss-note.webp" width="1640" height="1050" loading="lazy" alt="A Calculus lecture note in Moss with LaTeX equations, a tip and a to-do list">
     </section>
 
     <section class="feature">
       <div class="feature-copy reveal">
-        <p class="eyebrow">Assignments</p>
-        <h2>Deadlines in one table</h2>
-        <p>Every assignment lands in an Assignments table you can sort, filter and tick off. Add one from inside the note it belongs to, and its course comes from the note's folder.</p>
+        <p class="eyebrow">Deadlines</p>
+        <h2>Every deadline in one table</h2>
+        <p>Assignments, tasks and due dates land in one table you can sort, filter and tick off. Add one from inside the note it belongs to, and its project or course comes from the note's folder.</p>
       </div>
-      <img class="shot reveal" src="images/moss-assignments.webp" srcset="images/moss-assignments.webp 1x, images/moss-assignments@2x.webp 2x" width="1640" height="1050" loading="lazy" alt="Moss's Assignments table listing title, course, due date and done for each assignment">
+      <img class="shot reveal" src="images/moss-assignments.webp" width="1640" height="1050" loading="lazy" alt="Moss's Assignments table listing title, course, due date and done for each assignment">
     </section>
 
     <section class="feature feature-right">
       <div class="feature-copy reveal">
-        <p class="eyebrow">Courses</p>
-        <h2>A folder for every course</h2>
-        <p>Each folder is a real folder on disk and each note a file named after its title. Give every course its colour and the schedule uses it too.</p>
+        <p class="eyebrow">Folders</p>
+        <h2>A folder for everything you care about</h2>
+        <p>Each folder is a real folder on disk and each note a file named after its title. Give a course, a project or a hobby its colour and the calendar uses it too.</p>
       </div>
-      <img class="shot reveal" src="images/moss-folders.webp" srcset="images/moss-folders.webp 1x, images/moss-folders@2x.webp 2x" width="1640" height="1050" loading="lazy" alt="Moss's University folder: a card for each course previewing its notes, with each course's colour on its folder in the sidebar">
+      <img class="shot reveal" src="images/moss-folders.webp" width="1640" height="1050" loading="lazy" alt="Moss's Semester 1 folder: a card for each course previewing its notes, with a note count beside each folder in the sidebar">
+    </section>
+
+    <section class="feature" id="focus">
+      <div class="feature-copy reveal">
+        <p class="eyebrow">Deep Focus</p>
+        <h2>Just you and the page</h2>
+        <p>Press <kbd>⌘</kbd> <kbd>.</kbd> and everything else goes: the sidebar, the tabs, the window's buttons. Your note sits alone on a gradient drawn from your scene's own colours. The note's title stays in the corner, round glass buttons appear only when you reach for them, and a small pill counts your words, characters and reading time.</p>
+      </div>
+      <img class="shot reveal" src="images/moss-focus.webp" width="1640" height="1050" loading="lazy" alt="A Calculus lecture note in Deep Focus: the note alone on a navy-to-rust gradient, with text size, write and read buttons at the top and a word count at the bottom">
+    </section>
+
+    <section class="feature feature-right">
+      <div class="feature-copy reveal">
+        <p class="eyebrow">Spaces</p>
+        <h2>University here, life over there</h2>
+        <p>Keep your courses, your personal notes and your side projects apart. Each space has its own emoji, its own folders and its own scene, so switching feels like walking into another room. Switch from the bottom of the sidebar or with <kbd>⌃</kbd> <kbd>1</kbd>–<kbd>9</kbd>.</p>
+      </div>
+      <img class="shot reveal" src="images/moss-spaces.webp" width="1640" height="1050" loading="lazy" alt="Editing the Personal space in Moss: its emoji and name, a grid of pixel scenes with Kraków picked, and which folders belong to it">
+    </section>
+
+    <section class="feature">
+      <div class="feature-copy reveal">
+        <p class="eyebrow">Side by side</p>
+        <h2>The lecture on the left, the problem set on the right</h2>
+        <p>Search with <kbd>⌘</kbd> <kbd>J</kbd>, then press <kbd>⌘</kbd> <kbd>↵</kbd> to open a result beside the note you're in. Nothing called what you typed? One more Enter creates it. Notes open side by side carry a small mark in the sidebar, so you always know where they are.</p>
+      </div>
+      <img class="shot reveal" src="images/moss-split.webp" width="1640" height="1050" loading="lazy" alt="Moss split in two: a Calculus lecture on the chain rule beside Problem Set 7, with upcoming deadlines and their countdowns in the sidebar">
     </section>
 
     <section class="cards" aria-labelledby="fits-title">
-      <h2 id="fits-title" class="section-title reveal">Fits around how you already study</h2>
+      <h2 id="fits-title" class="section-title reveal">Extra good if you're studying</h2>
       <div class="card-grid">
         <article class="card reveal">
           <span class="card-mark" aria-hidden="true">◷</span>
@@ -133,7 +161,7 @@
       <div class="scenes-head reveal">
         <p class="eyebrow">Somewhere nice to study</p>
         <h2 id="scenes-title">A little world behind your sidebar</h2>
-        <p>Moss's sidebar sits on a pixel-art scene, drawn by hand for the app and gently moving. Pick a mountain lake, falling snow, a starry night or a city you love. These are a few of the nineteen.</p>
+        <p>Moss's sidebar sits on a pixel-art scene, drawn by hand for the app and gently moving. Pick a mountain lake, falling snow, a starry night or a city you love. These are a few of the twenty.</p>
       </div>
       <ul class="scene-grid">
         <li class="reveal"><img src="images/scenes/lake.webp" width="400" height="225" loading="lazy" alt="Pixel scene: snowy mountains reflected in a lake"><span>Mountain Lake</span></li>
@@ -159,14 +187,18 @@
         <li class="reveal"><strong>Version history</strong><span>Go back to an earlier version of a note.</span></li>
         <li class="reveal"><strong>Themes in CSS</strong><span>Change how notes look, down to the last heading.</span></li>
         <li class="reveal"><strong>OpenDyslexic</strong><span>A typeface made for readers with dyslexia, built in.</span></li>
+        <li class="reveal"><strong>A page that floats</strong><span>Your note rests on its scene as a rounded card. Prefer it flush? One switch.</span></li>
+        <li class="reveal"><strong>Countdowns</strong><span>Every deadline shows how long is left, down to the minute.</span></li>
+        <li class="reveal"><strong>Create from search</strong><span>Type a title that doesn't exist yet and press Enter.</span></li>
+        <li class="reveal"><strong>Folder counts</strong><span>See at a glance how full each course folder is.</span></li>
       </ul>
     </section>
 
     <section class="faq" id="faq" aria-labelledby="faq-title">
       <h2 id="faq-title" class="section-title reveal">Questions</h2>
       <details class="reveal">
-        <summary>Is Moss free?</summary>
-        <p>Yes. Moss is free and open source under the MIT license. The source is on GitHub.</p>
+        <summary>How do I get Moss?</summary>
+        <p><a href="downloads/Moss.dmg" download>Download it</a>, open the file and drag Moss to Applications. The first time, macOS may say it can’t check the app: open System Settings › Privacy &amp; Security and click Open Anyway. Moss runs on Macs with Apple silicon.</p>
       </details>
       <details class="reveal">
         <summary>Where are my notes kept?</summary>
@@ -177,28 +209,28 @@
         <p>Yes, with whatever you already use for files: put the folder in iCloud Drive, a Git repository or any other sync service.</p>
       </details>
       <details class="reveal">
+        <summary>Can I keep university and personal notes apart?</summary>
+        <p>Yes, with Spaces. Put each top-level folder in a space, give the space an emoji and a scene, and switch between them from the bottom of the sidebar or with <kbd>⌃</kbd> <kbd>1</kbd>–<kbd>9</kbd>. Folders that aren't in any space show everywhere, so nothing goes missing.</p>
+      </details>
+      <details class="reveal">
         <summary>Does it work with Google Calendar?</summary>
         <p>On a Mac, yes. Moss shows every calendar your Mac syncs, Google and iCloud included, and you can edit their events from the schedule.</p>
       </details>
       <details class="reveal">
-        <summary>Where did Moss come from?</summary>
-        <p>Moss began as a fork of <a href="https://github.com/s1dashu/quiet-md">Quiet.md</a> and adds everything a student needs around it: the schedule, assignments, course colours and lecture notes.</p>
+        <summary>Is Moss only for students?</summary>
+        <p>No. Moss is for anyone who takes notes and plans their week. Students get a few extras on top: classes that repeat every week, lecture notes linked to the calendar, assignments and exams with countdowns, and course colours.</p>
       </details>
     </section>
   </main>
 
-  <section class="finale" aria-labelledby="finale-title">
+  <section class="finale" id="download" aria-labelledby="finale-title">
     <div class="finale-inner reveal">
       <img src="images/app-icon.png" width="96" height="96" alt="">
-      <h2 id="finale-title">Start the term calm.</h2>
-      <p>Free and open source, built with Rust and GPUI.</p>
-      <a class="button button-light" href="https://github.com/MarkockiAdam/Moss">Get Moss on GitHub</a>
+      <h2 id="finale-title">Start your week calm.</h2>
+      <p>Native for Mac, built with Rust.</p>
+      <a class="button button-light" href="downloads/Moss.dmg" download>Download for Mac</a>
     </div>
   </section>
-
-  <footer>
-    <p>Moss began as a fork of <a href="https://github.com/s1dashu/quiet-md">Quiet.md</a>, under the MIT license.</p>
-  </footer>
 
   <script>
     // Fade sections in as they scroll into view (skipped when the reader prefers less motion).
