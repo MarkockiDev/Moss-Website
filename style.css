@@ -294,16 +294,88 @@ footer { text-align: center; color: var(--ink-soft); font-size: 14px; padding: 3
 .feature-lead h2 { margin: 0; }
 @media (max-width: 900px) { .feature-lead .feature-copy { grid-template-columns: 1fr; } .feature-lead h2 { margin-bottom: 16px; } }
 
-/* ---------- feedback ---------- */
+/* ---------- feedback: a pinboard ---------- */
 .feedback {
-  margin: 120px auto 0; max-width: 980px;
-  display: flex; align-items: center; justify-content: space-between; gap: 40px;
-  padding: 40px 44px;
-  background: #fffdf6; border: 1px solid var(--rule); border-radius: 22px;
+  position: relative;
+  margin: 120px auto 0; max-width: 1040px;
+  display: grid; grid-template-columns: 1fr 1.05fr; gap: 48px; align-items: center;
+  padding: 56px 56px 56px 52px;
+  border-radius: 28px;
+  background:
+    radial-gradient(circle at 1px 1px, rgba(95, 138, 63, .22) 1.2px, transparent 1.6px) 0 0 / 18px 18px,
+    linear-gradient(160deg, #eef3df, #e3ecd0);
+  box-shadow: inset 0 0 0 1px rgba(47, 74, 34, .12);
+  overflow: visible;
 }
-.feedback h2 { font-size: clamp(26px, 3vw, 34px); line-height: 1.15; margin: 0 0 10px; }
-.feedback p:not(.eyebrow) { margin: 0; color: var(--ink-soft); max-width: 34em; }
-.feedback .button { flex: none; }
+.feedback h2 { font-size: clamp(34px, 4vw, 48px); line-height: 1.05; margin: 0 0 12px; }
+.feedback .fb-intro > p:not(.eyebrow) { margin: 0 0 26px; color: var(--ink-soft); max-width: 30em; }
+
+.fb-mossy { display: flex; align-items: flex-start; gap: 14px; margin: 0 0 22px; }
+.fb-mossy img {
+  width: 112px; height: 112px; border-radius: 28px; flex: none;
+  box-shadow: 0 18px 30px -18px rgba(28, 38, 25, .7);
+  transform-origin: 50% 90%;
+  animation: fb-hop 3.2s cubic-bezier(.3, .7, .3, 1) infinite;
+}
+@keyframes fb-hop {
+  0%, 62%, 100% { transform: translateY(0) rotate(-4deg); }
+  70% { transform: translateY(-12px) rotate(3deg); }
+  78% { transform: translateY(0) rotate(-6deg); }
+  84% { transform: translateY(-4px) rotate(-2deg); }
+}
+.fb-bubble {
+  position: relative; margin: 8px 0 0;
+  background: #fff; color: var(--ink);
+  font-weight: 650; font-size: 15px; line-height: 1.35;
+  padding: 10px 14px; border-radius: 16px 16px 16px 4px;
+  box-shadow: 0 8px 20px -12px rgba(28, 38, 25, .5);
+  max-width: 13em;
+}
+.fb-bubble::before { /* the tail, pointing at Mossy */
+  content: ""; position: absolute; left: -7px; bottom: 6px;
+  border: 7px solid transparent; border-right-color: #fff; border-left: 0;
+}
+
+.fb-notes { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 26px 22px; }
+.fb-notes li:nth-child(3) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 11px); }
+.note {
+  --tilt: -3deg;
+  position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: 18px;
+  min-height: 168px; padding: 30px 20px 18px;
+  color: #2b2a1c; text-decoration: none;
+  border-radius: 3px 3px 18px 3px;
+  box-shadow: 0 1px 0 rgba(0, 0, 0, .06), 0 16px 26px -16px rgba(40, 36, 10, .55);
+  transform: rotate(var(--tilt));
+  transition: transform .35s cubic-bezier(.3, 1.6, .5, 1), box-shadow .35s;
+}
+.note::before { /* a strip of tape */
+  content: ""; position: absolute; top: -11px; left: 50%; width: 74px; height: 24px; translate: -50% 0; rotate: 2deg;
+  background: rgba(255, 255, 255, .55); box-shadow: 0 1px 2px rgba(0, 0, 0, .08);
+  backdrop-filter: blur(2px);
+}
+.note-yellow { background: #fbe58a; --tilt: -4deg; }
+.note-pink { background: #f7c3cf; --tilt: 3deg; }
+.note-green { background: #c9e59a; --tilt: -1.5deg; }
+.note-line { font: 650 22px/1.2 var(--display); letter-spacing: -.015em; }
+.note-hint { font-size: 14px; font-weight: 650; opacity: .62; display: flex; align-items: center; gap: 6px; }
+.note-hint::after { content: "→"; transition: translate .25s; }
+.note:hover, .note:focus-visible { transform: rotate(0) translateY(-8px) scale(1.04); box-shadow: 0 1px 0 rgba(0, 0, 0, .06), 0 28px 36px -18px rgba(40, 36, 10, .6); }
+.note:hover .note-hint::after, .note:focus-visible .note-hint::after { translate: 4px 0; }
+.note:active { transform: rotate(0) translateY(-3px) scale(1.01); }
+
+@media (prefers-reduced-motion: reduce) {
+  .fb-mossy img { animation: none; }
+  .note { transition: none; }
+}
 @media (max-width: 900px) {
-  .feedback { flex-direction: column; align-items: flex-start; gap: 24px; padding: 28px 24px; margin-top: 88px; }
+  .feedback { grid-template-columns: 1fr; padding: 40px 24px 44px; margin-top: 88px; gap: 40px; }
+}
+@media (max-width: 560px) {
+  .fb-notes { grid-template-columns: 1fr; gap: 26px; padding: 0 8px; }
+  .fb-notes li { width: 84%; }
+  .fb-notes li:nth-child(2) { justify-self: end; }
+  .fb-notes li:nth-child(3) { width: 84%; justify-self: start; }
+  .note { min-height: 120px; }
+  .note-yellow { --tilt: -2.5deg; } .note-pink { --tilt: 2deg; } .note-green { --tilt: -1.5deg; }
+  .fb-mossy img { width: 84px; height: 84px; border-radius: 22px; }
 }
