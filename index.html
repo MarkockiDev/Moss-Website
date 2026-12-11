@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Moss — your notes and your week in one calm place</title>
-  <meta name="description" content="A fast, native notes app for Mac: your notes, your week and your deadlines together, with extras for students. Your notes are real files on your computer.">
+  <title>Moss — a notes app for Mac with your calendar in it</title>
+  <meta name="description" content="Write notes, plan your week and keep track of deadlines in one Mac app. Notes are saved as ordinary files on your computer. Free to download.">
   <meta name="theme-color" content="#f5f1e6">
-  <meta property="og:title" content="Moss — your notes and your week in one calm place">
-  <meta property="og:description" content="A fast, native notes app for Mac. Your notes, your week and your deadlines together, as real files on your computer.">
+  <meta property="og:title" content="Moss — a notes app for Mac with your calendar in it">
+  <meta property="og:description" content="Write notes, plan your week and keep track of deadlines in one Mac app. Notes are saved as ordinary files on your computer. Free to download.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://markockidev.github.io/Moss-Website/">
   <meta property="og:site_name" content="Moss">
@@ -16,8 +16,8 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Moss, with the tagline Your notes and your week, in one calm place, above the app's week schedule">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Moss — your notes and your week in one calm place">
-  <meta name="twitter:description" content="A fast, native notes app for Mac. Your notes, your week and your deadlines together, as real files on your computer.">
+  <meta name="twitter:title" content="Moss — a notes app for Mac with your calendar in it">
+  <meta name="twitter:description" content="Write notes, plan your week and keep track of deadlines in one Mac app. Notes are saved as ordinary files on your computer. Free to download.">
   <meta name="twitter:image" content="https://markockidev.github.io/Moss-Website/images/og.png">
   <meta name="twitter:image:alt" content="Moss, with the tagline Your notes and your week, in one calm place, above the app's week schedule">
   <link rel="icon" href="images/app-icon.png">
@@ -47,14 +47,13 @@
 
   <header class="hero" id="top">
     <div class="hero-copy">
-      <p class="eyebrow reveal">A notes app for Mac</p>
-      <h1 class="reveal">Your notes and your week, in one calm place.</h1>
-      <p class="lede reveal">Moss is a fast, native notes app for anyone who writes things down. Your notes, your plans and your deadlines live together, and your notes stay real files on your computer. Studying? Moss knows about classes, lectures and assignments too.</p>
+      <h1 class="reveal">A notes app with your calendar in it.</h1>
+      <p class="lede reveal">Moss is a Mac app for writing notes, planning your week and keeping track of deadlines. You can link a note to the lecture or meeting it’s about. Everything is saved on your computer.</p>
       <div class="actions reveal">
         <a class="button" href="downloads/Moss.dmg" download>Download for Mac</a>
-        <a class="link-arrow" href="#features">See how it works</a>
+        <a class="link-arrow" href="#features">See what it does</a>
       </div>
-      <p class="soon reveal">Windows and Linux coming soon.</p>
+      <p class="soon reveal">Windows and Linux versions are planned.</p>
     </div>
     <img class="mossy reveal" src="images/app-icon.png" width="220" height="220" alt="Mossy, a round green moss sprite with a sprout">
   </header>
@@ -64,11 +63,11 @@
       <img class="shot" src="images/moss-week.webp" width="1640" height="1050" alt="Moss's week schedule: colour-coded classes for Calculus, Organic Chemistry, Modern History and Psychology, with a month calendar, what's up next and each deadline's countdown">
     </figure>
 
-    <ul class="facts" aria-label="At a glance">
-      <li><strong>Plain files</strong><span>Notes are <code>.md</code> files in folders you own</span></li>
-      <li><strong>One calendar</strong><span>Your week, your deadlines and your notes together</span></li>
-      <li><strong>Native and fast</strong><span>Built with Rust and GPUI, not a web page</span></li>
-      <li><strong>Private</strong><span>No account needed; your notes never leave your computer</span></li>
+    <ul class="facts" aria-label="The basics">
+      <li><strong>Saved as files</strong><span>Your notes sit in ordinary folders on your disk</span></li>
+      <li><strong>Works with your calendars</strong><span>iCloud, Google and anything else your Mac syncs</span></li>
+      <li><strong>A real Mac app</strong><span>Written in Rust. It doesn’t run in a browser</span></li>
+      <li><strong>No account</strong><span>Download it and start writing</span></li>
     </ul>
 
     <section class="film" id="film" aria-labelledby="film-title">
@@ -80,101 +79,92 @@
 
     <section class="feature feature-lead" id="features">
       <div class="feature-copy reveal">
-        <p class="eyebrow">Schedule</p>
-        <h2>Your whole week, at a glance</h2>
-        <p>Plan your week in the same app you take notes in. Add something that repeats once and it stays every week; deadlines, exams and events sit beside it, and Moss always shows what's on now, what's next and what's due, each deadline with a countdown that turns red in its last day. Once something is past, it leaves the list. On a Mac, your iCloud and Google calendars show up too, each in its own colour.</p>
+        <h2>Classes, tasks and calendar events in one week view</h2>
+        <p>Add a class once and it repeats every week. Tasks, exams and events go in the same view, and each deadline shows how much time is left. Moss also shows the calendars your Mac syncs, including iCloud and Google, and you can add, change or delete their events here.</p>
       </div>
     </section>
 
     <section class="feature feature-right">
       <div class="feature-copy reveal">
-        <p class="eyebrow">Home</p>
-        <h2>Your day, the moment you open it</h2>
-        <p>Home greets you with today's date and three cards: what's up next, what's on today and what's due soon. Your folders sit right underneath. Click anything to open it, then close it and you're back where you were.</p>
+        <h2>Home shows what’s next and what’s due</h2>
+        <p>Three cards list your next event, the rest of today and the deadlines coming up. Your folders are underneath.</p>
       </div>
       <img class="shot reveal" src="images/moss-home.webp" width="1640" height="1050" loading="lazy" alt="Moss's Home: Friday's date with Up next, Today and Due soon cards above the Semester 1 folder">
     </section>
 
     <section class="feature">
       <div class="feature-copy reveal">
-        <p class="eyebrow">Notes</p>
-        <h2>Notes tied to your calendar</h2>
-        <p>Make a note for a meeting, a lecture or an event in one click and jump between the note and the calendar. Headings, tables, to-dos, code and LaTeX work as you type, and Markdown formats itself.</p>
+        <h2>Link a note to a lecture or meeting</h2>
+        <p>Click an event to make a note for it. You can open the note from the calendar later, or go from the note back to the event.</p>
       </div>
       <img class="shot reveal" src="images/moss-note.webp" width="1640" height="1050" loading="lazy" alt="A Calculus lecture note in Moss with LaTeX equations, a tip and a to-do list">
     </section>
 
     <section class="feature feature-right">
       <div class="feature-copy reveal">
-        <p class="eyebrow">Tasks</p>
-        <h2>Type it the way you'd say it</h2>
-        <p>Write “Essay friday 5pm” and Moss files it under Friday at five. Tasks sort themselves into Overdue, Today, Tomorrow, the next seven days and later, and a task can have no date at all. Tie one to a folder or to a lecture in your calendar, and it shows up right there too.</p>
+        <h2>Add a task by typing “Essay friday 5pm”</h2>
+        <p>Moss reads the day and time and sorts the task into Overdue, Today, Tomorrow, Next 7 days or Later. Tasks don’t need a date. You can attach one to a folder or an event, and it will show up there as well.</p>
       </div>
       <img class="shot reveal" src="images/moss-tasks.webp" width="1640" height="1050" loading="lazy" alt="Moss's Tasks page: a one-line field on top, then tasks grouped by Overdue, Today, Tomorrow, Next 7 days, Later and No date, each with a round tick and a countdown">
     </section>
 
     <section class="feature">
       <div class="feature-copy reveal">
-        <p class="eyebrow">Folders</p>
-        <h2>A folder for everything you care about</h2>
-        <p>Each folder is a real folder on disk and each note a file named after its title. Give a course, a project or a hobby its colour and the calendar uses it too. A folder's page lists its open tasks above its notes.</p>
+        <h2>Give each course or project a folder</h2>
+        <p>Pick a colour for it and the calendar uses the same one. The folder’s page lists its open tasks first, then its notes.</p>
       </div>
       <img class="shot reveal" src="images/moss-folders.webp" width="1640" height="1050" loading="lazy" alt="Moss's Calculus folder: its two open tasks above a card for each lecture and problem set">
     </section>
 
     <section class="feature feature-right" id="focus">
       <div class="feature-copy reveal">
-        <p class="eyebrow">Deep Focus</p>
-        <h2>Just you and the page</h2>
-        <p>Click Focus at the top of any note (or press <kbd>⌘</kbd> <kbd>.</kbd>) and Moss takes the whole screen: the sidebar, the tabs, the Dock and the menu bar all step aside. Your note sits alone on a gradient drawn from your scene's own colours. The note's title stays in the corner, round glass buttons appear only when you reach for them, and a small pill counts your words, characters and reading time.</p>
+        <h2>Hide everything except the note</h2>
+        <p>Click Focus above a note, or press <kbd>⌘</kbd> <kbd>.</kbd>, and the note fills the screen. The sidebar, tabs, Dock and menu bar are hidden. Word count and reading time stay at the bottom.</p>
       </div>
       <img class="shot reveal" src="images/moss-focus.webp" width="1640" height="1050" loading="lazy" alt="A Calculus lecture note in Deep Focus: the note alone on a navy-to-rust gradient, with text size, write and read buttons at the top and a word count at the bottom">
     </section>
 
     <section class="feature">
       <div class="feature-copy reveal">
-        <p class="eyebrow">Spaces</p>
-        <h2>University here, life over there</h2>
-        <p>Keep your courses, your personal notes and your side projects apart. Each space has its own emoji, its own folders and its own scene, so switching feels like walking into another room. Switch from the bottom of the sidebar or with <kbd>⌃</kbd> <kbd>1</kbd>–<kbd>9</kbd>.</p>
+        <h2>Keep university and personal notes separate</h2>
+        <p>Make a space for each and choose which folders belong to it. You can give every space its own emoji and background. Switch from the bottom of the sidebar or press <kbd>⌃</kbd> <kbd>1</kbd>–<kbd>9</kbd>.</p>
       </div>
       <img class="shot reveal" src="images/moss-spaces.webp" width="1640" height="1050" loading="lazy" alt="Editing the Personal space in Moss: its emoji and name, a grid of pixel scenes with Kraków picked, and which folders belong to it">
     </section>
 
     <section class="feature feature-right">
       <div class="feature-copy reveal">
-        <p class="eyebrow">Side by side</p>
-        <h2>The lecture on the left, the problem set on the right</h2>
-        <p>Search with <kbd>⌘</kbd> <kbd>J</kbd>, then press <kbd>⌘</kbd> <kbd>↵</kbd> to open a result beside the note you're in. Nothing called what you typed? One more Enter creates it. Notes open side by side carry a small mark in the sidebar, so you always know where they are.</p>
+        <h2>Open two notes next to each other</h2>
+        <p>Press <kbd>⌘</kbd> <kbd>J</kbd> to search, then <kbd>⌘</kbd> <kbd>↵</kbd> to open the result beside the note you’re in. If no note has that name, press Enter to create it.</p>
       </div>
       <img class="shot reveal" src="images/moss-split.webp" width="1640" height="1050" loading="lazy" alt="Moss split in two: a Calculus lecture on the chain rule beside Problem Set 7, with upcoming deadlines and their countdowns in the sidebar">
     </section>
 
     <section class="cards" aria-labelledby="fits-title">
-      <h2 id="fits-title" class="section-title reveal">Extra good if you're studying</h2>
+      <h2 id="fits-title" class="section-title reveal">For students</h2>
       <div class="card-grid">
         <article class="card reveal">
           <span class="card-mark" aria-hidden="true">◷</span>
-          <h3>Your calendars, too</h3>
-          <p>On a Mac, every calendar the Mac syncs, iCloud and Google included, shows in your schedule in its own colour. Add, change and delete events right there.</p>
+          <h3>Weekly classes</h3>
+          <p>Enter the course, room and time once. Lectures, labs and tutorials can each have their own slot.</p>
         </article>
         <article class="card reveal">
           <span class="card-mark" aria-hidden="true">✎</span>
           <h3>Lecture summaries</h3>
-          <p>Copy a lecture summary from Wispr Flow, open the lecture in your schedule, and Moss turns the summary into a tidy lecture page linked to it.</p>
+          <p>Copy a summary from Wispr Flow and open the lecture in your schedule. Moss turns it into a page with the topics, next steps and room for your own notes.</p>
         </article>
         <article class="card reveal">
           <span class="card-mark" aria-hidden="true">✓</span>
-          <h3>Tasks from inside a note</h3>
-          <p>Writing up a lecture and hear about an essay? Add the task or exam from that note. Its course comes from the folder the note is in.</p>
+          <h3>Add a task from a note</h3>
+          <p>If an essay comes up in a lecture, add it from the note you’re writing. Moss takes the course from the folder.</p>
         </article>
       </div>
     </section>
 
     <section class="files" id="files" aria-labelledby="files-title">
       <div class="files-copy reveal">
-        <p class="eyebrow">Your notes are just files</p>
-        <h2 id="files-title">No database. No lock&#8209;in.</h2>
-        <p>Every folder in the sidebar is a real folder, every note a file named after its title, in <code>~/Documents/Moss</code> by default. Open them in any editor, back them up however you like, and sync them with iCloud, Git or anything else.</p>
+        <h2 id="files-title">Your notes are files in a folder</h2>
+        <p>Moss keeps them in <code>~/Documents/Moss</code> unless you pick somewhere else. Each note is a Markdown or XML file named after its title. You can back the folder up, put it in iCloud Drive or Git, and open the Markdown files in any other editor. Tasks are kept in one SQLite file in the same folder.</p>
       </div>
       <pre class="tree reveal" aria-label="An example of the folders and files Moss keeps"><span class="dim">~/Documents/Moss/</span>
 └─ <span class="dir">University/</span>
@@ -193,9 +183,8 @@
 
     <section class="scenes" id="scenes" aria-labelledby="scenes-title">
       <div class="scenes-head reveal">
-        <p class="eyebrow">Somewhere nice to study</p>
-        <h2 id="scenes-title">A little world behind your sidebar</h2>
-        <p>Moss's sidebar sits on a pixel-art scene, drawn by hand for the app and gently moving. Pick a mountain lake, falling snow, a starry night or a city you love. These are a few of the twenty.</p>
+        <h2 id="scenes-title">Choose a background for the sidebar</h2>
+        <p>There are twenty animated pixel-art scenes, including eight cities. Here are nine of them.</p>
       </div>
       <ul class="scene-grid">
         <li class="reveal"><img src="images/scenes/lake.webp" width="400" height="225" loading="lazy" alt="Pixel scene: snowy mountains reflected in a lake"><span>Mountain Lake</span></li>
@@ -211,60 +200,60 @@
     </section>
 
     <section class="editor" aria-labelledby="editor-title">
-      <h2 id="editor-title" class="section-title reveal">And everything a good editor brings</h2>
+      <h2 id="editor-title" class="section-title reveal">What the editor can do</h2>
       <ul class="editor-grid">
-        <li class="reveal"><strong>Markdown that formats itself</strong><span>Type <code>##</code> or <code>- [ ]</code> and it becomes a heading or a to-do.</span></li>
-        <li class="reveal"><strong>LaTeX</strong><span>Equations inline and on their own line, rendered as you write.</span></li>
-        <li class="reveal"><strong>Tables</strong><span>Real tables you can type into, resize and paste into.</span></li>
-        <li class="reveal"><strong>Code</strong><span>Code blocks with syntax highlighting.</span></li>
-        <li class="reveal"><strong>Whiteboards</strong><span>Sketch diagrams on a canvas beside your notes.</span></li>
+        <li class="reveal"><strong>Markdown</strong><span>Type <code>##</code> for a heading or <code>- [ ]</code> for a to-do.</span></li>
+        <li class="reveal"><strong>LaTeX</strong><span>Write equations in a line of text or on their own.</span></li>
+        <li class="reveal"><strong>Tables</strong><span>Resize columns and paste tables in from elsewhere.</span></li>
+        <li class="reveal"><strong>Code</strong><span>Code blocks have syntax highlighting.</span></li>
+        <li class="reveal"><strong>Whiteboards</strong><span>Draw diagrams and keep them with your notes.</span></li>
         <li class="reveal"><strong>Version history</strong><span>Go back to an earlier version of a note.</span></li>
-        <li class="reveal"><strong>Themes in CSS</strong><span>Change how notes look, down to the last heading.</span></li>
-        <li class="reveal"><strong>OpenDyslexic</strong><span>A typeface made for readers with dyslexia, built in.</span></li>
-        <li class="reveal"><strong>A page that floats</strong><span>Your note rests on its scene as a rounded card. Prefer it flush? One switch.</span></li>
-        <li class="reveal"><strong>Countdowns</strong><span>Every deadline shows how long is left, down to the minute.</span></li>
-        <li class="reveal"><strong>Create from search</strong><span>Type a title that doesn't exist yet and press Enter.</span></li>
-        <li class="reveal"><strong>Folder counts</strong><span>See at a glance how full each course folder is.</span></li>
+        <li class="reveal"><strong>Themes</strong><span>Change how notes look with CSS.</span></li>
+        <li class="reveal"><strong>OpenDyslexic</strong><span>Use it for your notes or for the whole app.</span></li>
+        <li class="reveal"><strong>Page style</strong><span>Show the note as a card over the background, or edge to edge.</span></li>
+        <li class="reveal"><strong>Countdowns</strong><span>Deadlines show the days, hours and minutes left.</span></li>
+        <li class="reveal"><strong>New note from search</strong><span>Type a title that doesn’t exist and press Enter.</span></li>
+        <li class="reveal"><strong>Folder counts</strong><span>The sidebar shows how many notes a folder has.</span></li>
       </ul>
     </section>
 
     <section class="faq" id="faq" aria-labelledby="faq-title">
       <h2 id="faq-title" class="section-title reveal">Questions</h2>
       <details class="reveal">
-        <summary>How do I get Moss?</summary>
-        <p><a href="downloads/Moss.dmg" download>Download it</a>, open the file and drag Moss to Applications. The first time, macOS may say it can’t check the app: open System Settings › Privacy &amp; Security and click Open Anyway. Moss runs on Macs with Apple silicon.</p>
+        <summary>How do I install Moss?</summary>
+        <p><a href="downloads/Moss.dmg" download>Download it</a>, open the file and drag Moss to Applications. macOS may say it can’t check the app the first time. If it does, go to System Settings › Privacy &amp; Security and click Open Anyway. You need a Mac with Apple silicon.</p>
       </details>
       <details class="reveal">
-        <summary>Where are my notes kept?</summary>
-        <p>On your computer, as ordinary files in <code>~/Documents/Moss</code> by default. Each folder in the sidebar is a folder on disk, and each note is a file named after its title.</p>
+        <summary>Where are my notes saved?</summary>
+        <p>In <code>~/Documents/Moss</code>, unless you choose another folder. The folders in the sidebar are the folders on your disk.</p>
       </details>
       <details class="reveal">
         <summary>Can I sync between computers?</summary>
-        <p>Yes, with whatever you already use for files: put the folder in iCloud Drive, a Git repository or any other sync service.</p>
+        <p>Moss doesn’t have its own sync. Put the notes folder in iCloud Drive, Git or another sync service and open it on your other Mac.</p>
       </details>
       <details class="reveal">
-        <summary>Is Moss on Windows or Linux?</summary>
-        <p>Not yet, but both are coming soon. Moss is built in Rust, which runs natively on all three.</p>
+        <summary>Is there a Windows or Linux version?</summary>
+        <p>Not yet. Both are planned.</p>
       </details>
       <details class="reveal">
-        <summary>Can I keep university and personal notes apart?</summary>
-        <p>Yes, with Spaces. Put each top-level folder in a space, give the space an emoji and a scene, and switch between them from the bottom of the sidebar or with <kbd>⌃</kbd> <kbd>1</kbd>–<kbd>9</kbd>. Folders that aren't in any space show everywhere, so nothing goes missing.</p>
+        <summary>How do spaces work?</summary>
+        <p>Each space shows the folders you put in it. Folders that aren’t in a space show up in all of them.</p>
       </details>
       <details class="reveal">
         <summary>Does it work with Google Calendar?</summary>
-        <p>On a Mac, yes. Moss shows every calendar your Mac syncs, Google and iCloud included, and you can edit their events from the schedule.</p>
+        <p>Yes, if you’ve added your Google account to Calendar on your Mac. You can edit those events in Moss too.</p>
       </details>
       <details class="reveal">
         <summary>Does Moss collect any data?</summary>
-        <p>Only anonymous usage counts, so we can see whether people use it: when the app is opened, and when a few features are used (a note or task added, Focus started, a space switched), with the app version, your system and the app's language under a random ID. Never your notes, their titles, file names or folders. This site counts visits and download clicks the same way, without cookies. The <a href="privacy.html">Privacy Policy</a> has the details.</p>
+        <p>Yes, anonymous usage counts. Moss records when the app is opened and when a few features are used (a note or task added, Focus started, a space switched), with the app version, your system and the app's language under a random ID. It never sends your notes, their titles, file names or folders. This site counts visits and download clicks the same way, without cookies. The <a href="privacy.html">Privacy Policy</a> has the details.</p>
       </details>
       <details class="reveal">
-        <summary>Is Moss only for students?</summary>
-        <p>No. Moss is for anyone who takes notes and plans their week. Students get a few extras on top: classes that repeat every week, lecture notes linked to the calendar, assignments and exams with countdowns, and course colours.</p>
+        <summary>Do I have to be a student?</summary>
+        <p>No. The notes, calendar and tasks work the same for anyone. You can ignore the class timetable if you don’t need it.</p>
       </details>
       <details class="reveal">
-        <summary>How do I suggest a feature or report a problem?</summary>
-        <p>On the <a href="https://give-feedback-to-adam.canny.io/moss">Moss feedback board</a>. Post an idea, a missing feature or something that isn't working, and vote for the ones you'd like most. It's where the next updates get picked.</p>
+        <summary>How do I suggest a feature or report a bug?</summary>
+        <p>Post it on the <a href="https://give-feedback-to-adam.canny.io/moss">feedback board</a>. You can also vote on what other people have posted.</p>
       </details>
     </section>
 
@@ -272,17 +261,16 @@
       <div class="fb-intro reveal">
         <div class="fb-mossy">
           <img src="images/app-icon.png" width="112" height="112" alt="">
-          <p class="fb-bubble" aria-hidden="true">Psst. What should I grow next?</p>
+          <p class="fb-bubble" aria-hidden="true">What should we fix first?</p>
         </div>
-        <p class="eyebrow">Feedback</p>
-        <h2 id="feedback-title">Plant an idea</h2>
-        <p>Moss grows from what you tell it. Pin up a wish, flag a bug, or vote for the ideas you'd use. The most-wanted ones go into the next updates.</p>
+        <h2 id="feedback-title">Tell us what’s missing</h2>
+        <p>Suggest a feature, report a bug or vote on what other people have posted.</p>
         <a class="button" href="https://give-feedback-to-adam.canny.io/moss">Open the feedback board</a>
       </div>
       <ul class="fb-notes" aria-label="Ways to give feedback">
         <li class="reveal"><a class="note note-yellow" href="https://give-feedback-to-adam.canny.io/moss"><span class="note-line">I wish Moss could…</span><span class="note-hint">Suggest a feature</span></a></li>
-        <li class="reveal"><a class="note note-pink" href="https://give-feedback-to-adam.canny.io/moss"><span class="note-line">Something's broken…</span><span class="note-hint">Report a bug</span></a></li>
-        <li class="reveal"><a class="note note-green" href="https://give-feedback-to-adam.canny.io/moss"><span class="note-line">It'd be lovely if…</span><span class="note-hint">Improve something</span></a></li>
+        <li class="reveal"><a class="note note-pink" href="https://give-feedback-to-adam.canny.io/moss"><span class="note-line">This doesn’t work…</span><span class="note-hint">Report a bug</span></a></li>
+        <li class="reveal"><a class="note note-green" href="https://give-feedback-to-adam.canny.io/moss"><span class="note-line">It would be easier if…</span><span class="note-hint">Improve something</span></a></li>
       </ul>
     </section>
   </main>
@@ -290,10 +278,10 @@
   <section class="finale" id="download" aria-labelledby="finale-title">
     <div class="finale-inner reveal">
       <img src="images/app-icon.png" width="96" height="96" alt="">
-      <h2 id="finale-title">Start your week calm.</h2>
-      <p>Native for Mac, built with Rust.</p>
+      <h2 id="finale-title">Download Moss</h2>
+      <p>For Macs with Apple silicon.</p>
       <a class="button button-light" href="downloads/Moss.dmg" download>Download for Mac</a>
-      <p class="soon">Windows and Linux versions are coming soon.</p>
+      <p class="soon">Windows and Linux versions are planned.</p>
     </div>
   </section>
 
