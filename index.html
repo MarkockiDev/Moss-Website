@@ -8,7 +8,18 @@
   <meta name="theme-color" content="#f5f1e6">
   <meta property="og:title" content="Moss — your notes and your week in one calm place">
   <meta property="og:description" content="A fast, native notes app for Mac. Your notes, your week and your deadlines together, as real files on your computer.">
-  <meta property="og:image" content="images/moss-week.webp">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://markockidev.github.io/Moss-Website/">
+  <meta property="og:site_name" content="Moss">
+  <meta property="og:image" content="https://markockidev.github.io/Moss-Website/images/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Moss, with the tagline Your notes and your week, in one calm place, above the app's week schedule">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Moss — your notes and your week in one calm place">
+  <meta name="twitter:description" content="A fast, native notes app for Mac. Your notes, your week and your deadlines together, as real files on your computer.">
+  <meta name="twitter:image" content="https://markockidev.github.io/Moss-Website/images/og.png">
+  <meta name="twitter:image:alt" content="Moss, with the tagline Your notes and your week, in one calm place, above the app's week schedule">
   <link rel="icon" href="images/app-icon.png">
   <link rel="stylesheet" href="style.css">
   <script>document.documentElement.classList.add("js")</script>
@@ -64,6 +75,15 @@
 
     <section class="feature feature-right">
       <div class="feature-copy reveal">
+        <p class="eyebrow">Home</p>
+        <h2>Your day, the moment you open it</h2>
+        <p>Home greets you with today's date and three cards: what's up next, what's on today and what's due soon. Your folders sit right underneath. Click anything to open it, then close it and you're back where you were.</p>
+      </div>
+      <img class="shot reveal" src="images/moss-home.webp" width="1640" height="1050" loading="lazy" alt="Moss's Home: Friday's date with Up next, Today and Due soon cards above the Semester 1 folder">
+    </section>
+
+    <section class="feature">
+      <div class="feature-copy reveal">
         <p class="eyebrow">Notes</p>
         <h2>Notes tied to your calendar</h2>
         <p>Make a note for a meeting, a lecture or an event in one click and jump between the note and the calendar. Headings, tables, to-dos, code and LaTeX work as you type, and Markdown formats itself.</p>
@@ -71,34 +91,34 @@
       <img class="shot reveal" src="images/moss-note.webp" width="1640" height="1050" loading="lazy" alt="A Calculus lecture note in Moss with LaTeX equations, a tip and a to-do list">
     </section>
 
-    <section class="feature">
+    <section class="feature feature-right">
       <div class="feature-copy reveal">
-        <p class="eyebrow">Deadlines</p>
-        <h2>Every deadline in one table</h2>
-        <p>Assignments, tasks and due dates land in one table you can sort, filter and tick off. Add one from inside the note it belongs to, and its project or course comes from the note's folder.</p>
+        <p class="eyebrow">Tasks</p>
+        <h2>Type it the way you'd say it</h2>
+        <p>Write “Essay friday 5pm” and Moss files it under Friday at five. Tasks sort themselves into Overdue, Today, Tomorrow, the next seven days and later, and a task can have no date at all. Tie one to a folder or to a lecture in your calendar, and it shows up right there too.</p>
       </div>
-      <img class="shot reveal" src="images/moss-assignments.webp" width="1640" height="1050" loading="lazy" alt="Moss's Assignments table listing title, course, due date and done for each assignment">
+      <img class="shot reveal" src="images/moss-tasks.webp" width="1640" height="1050" loading="lazy" alt="Moss's Tasks page: a one-line field on top, then tasks grouped by Overdue, Today, Tomorrow, Next 7 days, Later and No date, each with a round tick and a countdown">
     </section>
 
-    <section class="feature feature-right">
+    <section class="feature">
       <div class="feature-copy reveal">
         <p class="eyebrow">Folders</p>
         <h2>A folder for everything you care about</h2>
-        <p>Each folder is a real folder on disk and each note a file named after its title. Give a course, a project or a hobby its colour and the calendar uses it too.</p>
+        <p>Each folder is a real folder on disk and each note a file named after its title. Give a course, a project or a hobby its colour and the calendar uses it too. A folder's page lists its open tasks above its notes.</p>
       </div>
-      <img class="shot reveal" src="images/moss-folders.webp" width="1640" height="1050" loading="lazy" alt="Moss's Semester 1 folder: a card for each course previewing its notes, with a note count beside each folder in the sidebar">
+      <img class="shot reveal" src="images/moss-folders.webp" width="1640" height="1050" loading="lazy" alt="Moss's Calculus folder: its two open tasks above a card for each lecture and problem set">
     </section>
 
-    <section class="feature" id="focus">
+    <section class="feature feature-right" id="focus">
       <div class="feature-copy reveal">
         <p class="eyebrow">Deep Focus</p>
         <h2>Just you and the page</h2>
-        <p>Press <kbd>⌘</kbd> <kbd>.</kbd> and everything else goes: the sidebar, the tabs, the window's buttons. Your note sits alone on a gradient drawn from your scene's own colours. The note's title stays in the corner, round glass buttons appear only when you reach for them, and a small pill counts your words, characters and reading time.</p>
+        <p>Click Focus at the top of any note (or press <kbd>⌘</kbd> <kbd>.</kbd>) and Moss takes the whole screen: the sidebar, the tabs, the Dock and the menu bar all step aside. Your note sits alone on a gradient drawn from your scene's own colours. The note's title stays in the corner, round glass buttons appear only when you reach for them, and a small pill counts your words, characters and reading time.</p>
       </div>
       <img class="shot reveal" src="images/moss-focus.webp" width="1640" height="1050" loading="lazy" alt="A Calculus lecture note in Deep Focus: the note alone on a navy-to-rust gradient, with text size, write and read buttons at the top and a word count at the bottom">
     </section>
 
-    <section class="feature feature-right">
+    <section class="feature">
       <div class="feature-copy reveal">
         <p class="eyebrow">Spaces</p>
         <h2>University here, life over there</h2>
@@ -107,7 +127,7 @@
       <img class="shot reveal" src="images/moss-spaces.webp" width="1640" height="1050" loading="lazy" alt="Editing the Personal space in Moss: its emoji and name, a grid of pixel scenes with Kraków picked, and which folders belong to it">
     </section>
 
-    <section class="feature">
+    <section class="feature feature-right">
       <div class="feature-copy reveal">
         <p class="eyebrow">Side by side</p>
         <h2>The lecture on the left, the problem set on the right</h2>
@@ -132,7 +152,7 @@
         <article class="card reveal">
           <span class="card-mark" aria-hidden="true">✓</span>
           <h3>Tasks from inside a note</h3>
-          <p>Writing up a lecture and hear about an essay? Add the assignment or exam from that note. Its course comes from the folder the note is in.</p>
+          <p>Writing up a lecture and hear about an essay? Add the task or exam from that note. Its course comes from the folder the note is in.</p>
         </article>
       </div>
     </section>
