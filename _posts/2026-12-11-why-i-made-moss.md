@@ -63,7 +63,7 @@ I added twenty pixel-art scenes to put behind your notes. There's Kraków, Tokyo
 - **A new look:** new icons, new Settings and a welcome screen.
 - **Mossy:** the small green character on the app's icon.
 
-## What's next
+## Try it
 
 All of this is in Moss 0.3.0, which you can [download now](/Moss-Website/#download). It's free, and you don't need an account.
 
