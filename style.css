@@ -384,6 +384,7 @@ footer { text-align: center; color: var(--ink-soft); font-size: 14px; padding: 3
 .site-footer { display: flex; justify-content: center; gap: 28px; flex-wrap: wrap; padding: 28px 24px 40px; font-size: 14px; }
 .site-footer a { color: var(--ink-soft); text-decoration: none; }
 .site-footer a:hover { color: var(--ink); text-decoration: underline; }
+.made-in { flex-basis: 100%; margin: 0; font-size: 14px; color: var(--ink-soft); }
 .legal { max-width: 720px; margin: 0 auto; padding: 48px 24px 96px; }
 .legal h1 { max-width: none; margin-bottom: 8px; }
 .legal h2 { font-size: 22px; margin: 44px 0 10px; }
