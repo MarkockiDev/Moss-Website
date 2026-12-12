@@ -31,9 +31,13 @@
     <p>So we can tell whether people use Moss and which parts help them, the app sends a short message when:</p>
     <ul>
       <li>it is opened or brought to the front (at most once every 30 minutes),</li>
-      <li>a note is created, a task, exam or event is added, Focus mode is started, or a space is switched.</li>
+      <li>something is added or done: a note, whiteboard, class, task, exam, event or subscription is added, a task is ticked off, or a note is linked to the schedule,</li>
+      <li>a feature is used: Focus mode starts or ends, a space is switched, search or a split view opens, a reminder is shown, or you press “Connect calendars”,</li>
+      <li>one of Moss’s own pages opens (Home, Schedule, Tasks, Subscriptions or Settings),</li>
+      <li>first-time setup is finished,</li>
+      <li>you switch away from Moss, if it was in front for a minute or more.</li>
     </ul>
-    <p>Each message contains only: the name of that action, a random identifier made for your installation (not linked to your name, email or Apple ID), the app version, your operating system, the app’s interface language, and the time. When the message travels over the internet, your IP address is necessarily visible to the server receiving it; it is used only to estimate your country and is not used to identify you.</p>
+    <p>Each message contains the name of that action, a random identifier made for your installation (not linked to your name, email or Apple ID), the app version, your operating system, the app’s interface language, and the time. A few add one more detail: which of Moss’s pages was opened; how many whole minutes Moss or Focus mode was in use; when Moss opens, the name of the built-in scene, whether it is light or dark, and how many spaces you have; and after setup, whether you brought existing notes. Nothing else is sent. When the message travels over the internet, your IP address is necessarily visible to the server receiving it; it is used only to estimate your country and is not used to identify you.</p>
     <p>The messages go to PostHog, our analytics provider, on its servers in the European Union. The random identifier is kept on your Mac in <code>~/Library/Application Support/moss/analytics-id</code>.</p>
     <p><strong>Legal basis:</strong> our legitimate interest in understanding how Moss is used so we can fix and improve it (Article 6(1)(f) GDPR). The data cannot reasonably identify you, and it never includes anything you write.</p>
     <p><strong>How to stop it:</strong> set the standard <code>DO_NOT_TRACK=1</code> environment variable, block <code>eu.i.posthog.com</code> in a firewall, or simply email us to object, and we will delete the data tied to your identifier (send us the identifier from the file above).</p>
