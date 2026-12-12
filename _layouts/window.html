@@ -36,6 +36,13 @@
     </aside>
     <main class="page" id="page" tabindex="-1">
       {{ content }}
+      <footer class="foot">
+        <a href="{{ '/' | relative_url }}">Moss home</a>
+        <a href="{{ '/privacy.html' | relative_url }}">Privacy Policy</a>
+        <a href="{{ '/terms.html' | relative_url }}">Terms of Service</a>
+        <a href="https://give-feedback-to-adam.canny.io/moss">Feedback</a>
+        <p>Made with love in Kraków, Poland <img src="{{ '/images/poland.svg' | relative_url }}" width="16" height="10" alt=""></p>
+      </footer>
     </main>
   </div>
   <script>
