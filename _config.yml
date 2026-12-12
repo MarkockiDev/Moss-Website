@@ -10,4 +10,4 @@ plugins: [jekyll-feed]
 defaults:
   - scope: { path: "", type: posts }
     values: { layout: post }
-exclude: [POSTING.md]
+exclude: [POSTING.md, TRANSLATING.md]

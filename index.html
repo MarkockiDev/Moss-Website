@@ -1,7 +1,11 @@
+---
+# Plain HTML. Its text is also the source for the pages in the other languages: see TRANSLATING.md.
+---
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <script src="lang.js"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Moss — a notes app for Mac that knows what’s due</title>
   <meta name="description" content="Write your notes with your calendar and to-do list in the same window. Moss is a free Mac app that keeps your notes as files on your computer.">
@@ -20,13 +24,35 @@
   <meta name="twitter:description" content="Write your notes with your calendar and to-do list in the same window. Moss is a free Mac app that keeps your notes as files on your computer.">
   <meta name="twitter:image" content="https://markockidev.github.io/Moss-Website/images/share.png">
   <meta name="twitter:image:alt" content="Moss, with the tagline The notes app that knows what’s due, above the app's week schedule">
+  <link rel="canonical" href="https://markockidev.github.io/Moss-Website/">
+  <link rel="alternate" hreflang="x-default" href="https://markockidev.github.io/Moss-Website/">
+  <link rel="alternate" hreflang="en" href="https://markockidev.github.io/Moss-Website/">
+  <link rel="alternate" hreflang="pl" href="https://markockidev.github.io/Moss-Website/pl/">
+  <link rel="alternate" hreflang="es" href="https://markockidev.github.io/Moss-Website/es/">
+  <link rel="alternate" hreflang="pt-BR" href="https://markockidev.github.io/Moss-Website/pt/">
+  <link rel="alternate" hreflang="fr" href="https://markockidev.github.io/Moss-Website/fr/">
+  <link rel="alternate" hreflang="it" href="https://markockidev.github.io/Moss-Website/it/">
+  <link rel="alternate" hreflang="nl" href="https://markockidev.github.io/Moss-Website/nl/">
+  <link rel="alternate" hreflang="tr" href="https://markockidev.github.io/Moss-Website/tr/">
+  <link rel="alternate" hreflang="uk" href="https://markockidev.github.io/Moss-Website/uk/">
+  <link rel="alternate" hreflang="ar" href="https://markockidev.github.io/Moss-Website/ar/">
+  <link rel="alternate" hreflang="hi" href="https://markockidev.github.io/Moss-Website/hi/">
+  <link rel="alternate" hreflang="bn" href="https://markockidev.github.io/Moss-Website/bn/">
+  <link rel="alternate" hreflang="id" href="https://markockidev.github.io/Moss-Website/id/">
+  <link rel="alternate" hreflang="vi" href="https://markockidev.github.io/Moss-Website/vi/">
+  <link rel="alternate" hreflang="ja" href="https://markockidev.github.io/Moss-Website/ja/">
+  <link rel="alternate" hreflang="ko" href="https://markockidev.github.io/Moss-Website/ko/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://markockidev.github.io/Moss-Website/zh/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://markockidev.github.io/Moss-Website/zh-hant/">
   <link rel="icon" href="images/app-icon.png">
   <link rel="stylesheet" href="style.css">
   <script>document.documentElement.classList.add("js")</script>
   <!-- PostHog (EU): page views and download clicks, kept in memory only, so no cookies are set. -->
   <script>
     !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
-    posthog.init('phc_o7YkFpLUm6LhhffLHmp8scyxdBnPbaiihRresneoBxBR', { api_host: 'https://eu.i.posthog.com', persistence: 'memory', person_profiles: 'identified_only', autocapture: false, capture_pageview: true, disable_session_recording: true });
+    posthog.init('phc_o7YkFpLUm6LhhffLHmp8scyxdBnPbaiihRresneoBxBR', { api_host: 'https://eu.i.posthog.com', persistence: 'memory', person_profiles: 'identified_only', autocapture: false, capture_pageview: true, disable_session_recording: true,
+      // the site a visitor came from, when lang.js sent them on to their language
+      before_send: e => { const from = new URLSearchParams(location.search).get('from'); if (e && from) e.properties.$referring_domain = from; return e; } });
   </script>
 </head>
 <body>
@@ -43,6 +69,7 @@
       <a href="blog/">Blog</a>
       <a href="https://give-feedback-to-adam.canny.io/moss">Feedback</a>
     </div>
+    <label class="lang"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5.5 5 12.5 0 18M12 3c-5 5.5-5 12.5 0 18"/></svg><select aria-label="Language"><option value="/Moss-Website/?en" lang="en">English</option><option value="/Moss-Website/pl/" lang="pl">Polski</option><option value="/Moss-Website/es/" lang="es">Español</option><option value="/Moss-Website/pt/" lang="pt-BR">Português</option><option value="/Moss-Website/fr/" lang="fr">Français</option><option value="/Moss-Website/it/" lang="it">Italiano</option><option value="/Moss-Website/nl/" lang="nl">Nederlands</option><option value="/Moss-Website/tr/" lang="tr">Türkçe</option><option value="/Moss-Website/uk/" lang="uk">Українська</option><option value="/Moss-Website/ar/" lang="ar">العربية</option><option value="/Moss-Website/hi/" lang="hi">हिन्दी</option><option value="/Moss-Website/bn/" lang="bn">বাংলা</option><option value="/Moss-Website/id/" lang="id">Bahasa Indonesia</option><option value="/Moss-Website/vi/" lang="vi">Tiếng Việt</option><option value="/Moss-Website/ja/" lang="ja">日本語</option><option value="/Moss-Website/ko/" lang="ko">한국어</option><option value="/Moss-Website/zh/" lang="zh-Hans">简体中文</option><option value="/Moss-Website/zh-hant/" lang="zh-Hant">繁體中文</option></select></label>
     <a class="button button-small" href="#download">Download</a>
   </nav>
 
@@ -248,7 +275,7 @@
         <li class="reveal"><strong>Page style</strong><span>Show the note as a card over the background, or edge to edge.</span></li>
         <li class="reveal"><strong>Reminders</strong><span>A notification before a class, exam or event starts.</span></li>
         <li class="reveal"><strong>New note from search</strong><span>Type a title that doesn’t exist and press Enter.</span></li>
-        <li class="reveal"><strong>Languages</strong><span>Use it in English, Polish or one of seven others.</span></li>
+        <li class="reveal"><strong>Languages</strong><span>The app speaks English, Polish, Spanish, French, Turkish, Arabic, Chinese, Japanese and Korean.</span></li>
       </ul>
     </section>
 
@@ -314,7 +341,7 @@
     <div class="finale-inner reveal">
       <img src="images/app-icon.png" width="96" height="96" alt="">
       <h2 id="finale-title">Download Moss</h2>
-      <p>Version 0.3.1, free, for Macs with Apple silicon.</p>
+      <p>Version <span>0.3.1</span>, free, for Macs with Apple silicon.</p>
       <a class="button button-light" href="downloads/Moss.dmg" download>Download for Mac</a>
       <p class="soon">Windows and Linux versions are planned.</p>
     </div>
@@ -325,6 +352,7 @@
     <a href="privacy.html">Privacy Policy</a>
     <a href="terms.html">Terms of Service</a>
     <a href="https://give-feedback-to-adam.canny.io/moss">Feedback</a>
+    <p class="langs"><a href="/Moss-Website/?en" hreflang="en" lang="en">English</a> <a href="/Moss-Website/pl/" hreflang="pl" lang="pl">Polski</a> <a href="/Moss-Website/es/" hreflang="es" lang="es">Español</a> <a href="/Moss-Website/pt/" hreflang="pt-BR" lang="pt-BR">Português</a> <a href="/Moss-Website/fr/" hreflang="fr" lang="fr">Français</a> <a href="/Moss-Website/it/" hreflang="it" lang="it">Italiano</a> <a href="/Moss-Website/nl/" hreflang="nl" lang="nl">Nederlands</a> <a href="/Moss-Website/tr/" hreflang="tr" lang="tr">Türkçe</a> <a href="/Moss-Website/uk/" hreflang="uk" lang="uk">Українська</a> <a href="/Moss-Website/ar/" hreflang="ar" lang="ar">العربية</a> <a href="/Moss-Website/hi/" hreflang="hi" lang="hi">हिन्दी</a> <a href="/Moss-Website/bn/" hreflang="bn" lang="bn">বাংলা</a> <a href="/Moss-Website/id/" hreflang="id" lang="id">Bahasa Indonesia</a> <a href="/Moss-Website/vi/" hreflang="vi" lang="vi">Tiếng Việt</a> <a href="/Moss-Website/ja/" hreflang="ja" lang="ja">日本語</a> <a href="/Moss-Website/ko/" hreflang="ko" lang="ko">한국어</a> <a href="/Moss-Website/zh/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> <a href="/Moss-Website/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></p>
     <p class="made-in">Made with love in Kraków, Poland <img src="images/poland.svg" width="16" height="10" alt=""></p>
   </footer>
 
@@ -355,6 +383,11 @@
     if (film && 'IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
       new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? film.play().catch(() => {}) : film.pause()), { threshold: .5 }).observe(film);
     }
+    // The language menu: show the language of this page, open the one that's picked.
+    const lang = document.querySelector('.lang select');
+    const showLang = () => [...lang.options].forEach(o => { if (o.lang === document.documentElement.lang) lang.value = o.value; });
+    showLang(); addEventListener('pageshow', showLang);
+    lang.addEventListener('change', () => { location.href = lang.value; });
     // Which download button was used (PostHog).
     document.querySelectorAll('a[href$="Moss.dmg"]').forEach((a, i) => a.addEventListener('click', () => window.posthog && posthog.capture('download clicked', { where: ['top', 'faq', 'bottom'][i] || 'other' })));
   </script>
