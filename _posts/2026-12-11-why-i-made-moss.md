@@ -65,7 +65,7 @@ I added twenty pixel-art scenes to put behind your notes. There's Kraków, Tokyo
 
 ## What's next
 
-Some of this is in the next version, which I'm finishing now. The download is paused until it's ready. Moss will be free, and you won't need an account.
+All of this is in Moss 0.3.0, which you can [download now](/Moss-Website/#download). It's free, and you don't need an account.
 
 I made Moss for myself, but I hope it's useful to you too. If something is missing or annoying, tell me on the [feedback board](https://give-feedback-to-adam.canny.io/moss).
 
