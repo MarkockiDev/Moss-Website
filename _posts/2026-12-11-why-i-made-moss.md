@@ -13,7 +13,7 @@ Moss is based on [Quiet.md](https://github.com/s1dashu/quiet-md), an open-source
 
 ## Then I made it my own
 
-I added a calendar, tasks, a subscription tracker, reminders, spaces, nineteen new backgrounds and a lot of smaller things. Here's what's new in Moss.
+I added a calendar, tasks, a subscription tracker, reminders, spaces, twenty new backgrounds and a lot of smaller things. Here's what's new in Moss.
 
 ### My calendar moved in
 
@@ -33,6 +33,8 @@ Moss also reminds you. You get a notification before a class, exam or event star
 
 ### And a subscription tracker
 
+![Subscriptions in Moss, with a free trial about to end](/Moss-Website/images/moss-subscriptions.webp)
+
 Type "Netflix 13.99 monthly on the 3rd" and Moss keeps track of it. You can see what you pay each month and what renews next. It tells you two days before a renewal and three days before a free trial ends, so there's time to cancel. It doesn't connect to your bank.
 
 ### I wanted fewer distractions
@@ -45,9 +47,9 @@ Spaces keep the parts of your life apart. University can have its own folders, e
 
 ### And I wanted it to look nice
 
-![Choosing a pixel scene for a space in Moss](/Moss-Website/images/moss-spaces.webp)
+![Choosing a pixel scene in Moss](/Moss-Website/images/moss-scenes.webp)
 
-I added nineteen pixel-art scenes to put behind your notes. There's Kraków, Tokyo, a mountain lake and a library in the rain. Your note floats on top like a sheet of paper.
+I added twenty pixel-art scenes to put behind your notes. There's Kraków, Tokyo, a library in the rain and a forest clearing where Mossy lives. Your note floats on top like a sheet of paper.
 
 ### And the smaller things
 
@@ -56,6 +58,7 @@ I added nineteen pixel-art scenes to put behind your notes. There's Kraków, Tok
 - **New note from search:** type a title that doesn't exist yet and Moss makes the note.
 - **Pictures side by side:** drag one image next to another to put them in a row.
 - **OpenDyslexic:** a font made for readers with dyslexia, for your notes or the whole app.
+- **Polish:** the whole app, if you'd rather not use it in English.
 - **Update notices:** Moss tells you when there's a new version.
 - **A new look:** new icons, new Settings and a welcome screen.
 - **Mossy:** the small green character on the app's icon.
