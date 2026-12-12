@@ -1,0 +1,102 @@
+/* The blog as a Moss window: a pixel scene behind the sidebar, the post open as a note.
+   Sizes and colours follow the app's light look (images/moss-note.webp). */
+:root { --ink: #1f2329; --soft: #646a73; --line: #e6e7ea; --link: #2f6a2f; --r: 18px; --gap: 8px; --side: 250px; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; color: var(--ink); font: 17px/1.65 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif; background: #56805a url("../images/wallpaper.webp") center / cover fixed; -webkit-font-smoothing: antialiased; }
+a { color: var(--link); text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid #8fbf5a; outline-offset: 2px; }
+.page:focus { outline: none; }
+svg { width: 17px; height: 17px; flex: none; stroke-width: 1.75; }
+.skip { position: absolute; left: -9999px; }
+.skip:focus { left: 16px; top: 16px; z-index: 5; background: #fff; padding: 8px 14px; border-radius: 8px; }
+
+.window { display: grid; grid-template-columns: var(--side) minmax(0, 1fr); height: calc(100vh - 72px); height: calc(100dvh - 72px); max-width: 1440px; margin: 36px auto; width: calc(100% - 72px); padding: var(--gap) var(--gap) var(--gap) 0; border-radius: 26px; overflow: hidden; position: relative; isolation: isolate; background: #c9c9df; box-shadow: 0 0 0 .5px rgba(0, 0, 0, .25), 0 30px 70px -10px rgba(10, 30, 20, .5); }
+.window::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(rgba(244, 238, 243, .5), rgba(244, 238, 243, .5)), url("../images/scenes/lake.webp") left bottom / auto 100%; image-rendering: pixelated; transition: opacity .35s; }
+
+/* ---------- sidebar ---------- */
+.side { display: flex; flex-direction: column; min-height: 0; padding: 8px 12px 8px; font-size: 14px; line-height: 20px; }
+.lights { display: flex; gap: 9px; padding: 6px 8px 20px; }
+.lights i { width: 13px; height: 13px; border-radius: 50%; background: #ff5f57; box-shadow: inset 0 0 0 .5px rgba(0, 0, 0, .2); }
+.lights i:nth-child(2) { background: #febc2e; } .lights i:nth-child(3) { background: #28c840; }
+.row { display: flex; align-items: center; gap: 10px; min-height: 32px; padding: 5px 10px; border-radius: 9px; color: #2a2d3a; text-decoration: none; }
+.row span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 1; }
+.row small { color: #5b5f73; }
+.row:hover { background: rgba(255, 255, 255, .4); }
+.row[aria-current] { background: rgba(255, 255, 255, .68); color: #111; font-weight: 500; }
+.notes { margin-top: 18px; overflow: auto; min-height: 0; }
+.notes p { margin: 0 0 4px; padding: 0 10px; font-weight: 600; font-size: 13px; }
+.about { margin-top: auto; display: flex; align-items: center; gap: 11px; padding: 11px 12px; border-radius: 13px; background: rgba(255, 255, 255, .78); color: #3c4150; text-decoration: none; font-size: 12px; line-height: 16px; }
+.about b { display: block; color: #111; font-size: 14px; line-height: 19px; }
+.about:hover { background: rgba(255, 255, 255, .95); }
+
+/* ---------- the note ---------- */
+.page { position: relative; background: #fff; border-radius: var(--r); overflow: auto; overscroll-behavior: contain; display: flex; flex-direction: column; box-shadow: 0 0 0 .5px rgba(0, 0, 0, .12), 0 2px 8px rgba(30, 30, 60, .08); }
+.bar { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 48px; padding: 8px 12px 8px 22px; background: #fff; font-size: 14px; }
+.crumbs { display: flex; align-items: center; gap: 7px; min-width: 0; margin: 0; font-size: 14px; line-height: 20px; }
+.crumbs a { color: var(--soft); text-decoration: none; } .crumbs a:hover { color: var(--ink); }
+.crumbs svg { width: 14px; height: 14px; color: #a3a7ad; }
+.crumbs b { font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bar button, .feed { display: inline-flex; align-items: center; gap: 7px; flex: none; min-height: 32px; padding: 0 10px; border: 0; border-radius: 8px; background: none; color: var(--ink); font: 500 14px/1 inherit; font-family: inherit; text-decoration: none; cursor: pointer; }
+.bar button:hover, .feed:hover { background: #f1f2f4; }
+.bar button svg { width: 15px; height: 15px; }
+.note, .more { flex: none; width: 100%; max-width: 764px; margin: 0 auto; padding: 0 32px; }
+.note { padding-top: 44px; overflow-wrap: break-word; }
+.note h1 { margin: 0 0 8px; font-size: 36px; line-height: 1.22; letter-spacing: -.022em; font-weight: 600; text-wrap: balance; }
+.info { margin: 0 0 30px; color: var(--soft); font-size: 14px; }
+.note h2 { margin: 38px 0 8px; font-size: 23px; line-height: 1.35; letter-spacing: -.012em; font-weight: 600; }
+.note h3 { margin: 28px 0 6px; font-size: 18px; font-weight: 600; }
+.note p, .note ul, .note ol, .note blockquote, .note pre, .note table { margin: 0 0 16px; }
+.note ul, .note ol { padding-left: 24px; } .note li + li { margin-top: 5px; }
+.note li > p { margin: 0; }
+.note .task-list { list-style: none; padding-left: 0; }
+.note .task-list-item { display: flex; gap: 10px; align-items: baseline; }
+.note .task-list-item input { appearance: none; -webkit-appearance: none; flex: none; width: 16px; height: 16px; margin: 0; border: 1.5px solid #3f444d; border-radius: 4px; transform: translateY(2px); opacity: 1; }
+.note .task-list-item input:checked { background: #5f8a3f url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M19 7 10 17l-5-5'/%3E%3C/svg%3E") center / 12px no-repeat; border-color: #5f8a3f; }
+.note blockquote { padding: 2px 0 2px 16px; border-left: 2px solid #bbbfc4; color: var(--soft); }
+.note blockquote p:last-child { margin: 0; }
+.note img, .note video { display: block; max-width: 100%; height: auto; border-radius: 10px; margin: 24px 0; }
+.note code { font: .87em ui-monospace, "SF Mono", Menlo, monospace; background: #f1f2f4; padding: .15em .4em; border-radius: 5px; }
+.note pre { padding: 14px 18px; background: #f5f6f7; border-radius: 10px; overflow: auto; line-height: 1.55; } .note pre code { background: none; padding: 0; }
+.note kbd { font: 500 .85em/1 inherit; font-family: inherit; padding: .12em .45em; border: 1px solid #d4d6da; border-radius: 5px; background: #fafafa; }
+.note table { display: block; overflow: auto; border-collapse: collapse; font-size: 15px; } .note th, .note td { border: 1px solid var(--line); padding: 8px 12px; text-align: left; } .note th { background: #f5f6f7; font-weight: 600; }
+.note hr { border: 0; border-top: 1px solid var(--line); margin: 32px 0; }
+.more { display: flex; justify-content: space-between; gap: 24px; padding-top: 36px; padding-bottom: 28px; font-size: 15px; line-height: 1.4; }
+.more a { color: var(--ink); text-decoration: none; max-width: 46%; } .more a:hover { text-decoration: underline; }
+.more small { display: block; color: var(--soft); } .newer { margin-left: auto; text-align: right; }
+.count { position: sticky; bottom: 14px; align-self: flex-end; margin: auto 16px 14px; padding: 4px 12px; border-radius: 99px; background: rgba(244, 245, 246, .94); color: var(--soft); font-size: 12px; line-height: 18px; box-shadow: 0 0 0 .5px rgba(0, 0, 0, .12); }
+
+/* ---------- the folder ---------- */
+.folder { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 18px; padding: 20px 24px 40px; }
+.card { display: block; min-height: 300px; padding: 18px 20px; border-radius: 14px; background: #fff; color: var(--ink); text-decoration: none; box-shadow: 0 0 0 .5px rgba(0, 0, 0, .16), 0 10px 26px -10px rgba(0, 0, 0, .1); transition: transform .2s cubic-bezier(.2, .8, .2, 1), box-shadow .2s; }
+.card:hover { transform: translateY(-3px); box-shadow: 0 0 0 .5px rgba(0, 0, 0, .2), 0 18px 34px -12px rgba(0, 0, 0, .2); }
+.card h2 { margin: 0 0 3px; font-size: 18px; line-height: 1.3; font-weight: 600; letter-spacing: -.01em; }
+.card time { color: var(--soft); font-size: 13px; }
+.card p { margin: 12px 0 0; font-size: 14px; line-height: 1.55; color: #43484f; }
+
+/* ---------- Focus: the note alone on the scene's colours ---------- */
+.focus .window { display: block; width: 100%; max-width: none; height: 100vh; height: 100dvh; margin: 0; padding: 0; border-radius: 0; background: linear-gradient(#fdf3e7, #efd5c4); }
+.focus .window::before { opacity: 0; }
+.focus .side, .focus .crumbs, .focus .more { display: none; }
+.focus .page { height: 100%; background: none; box-shadow: none; border-radius: 0; }
+.focus .bar { background: none; justify-content: flex-end; padding: 12px 16px; } .focus .bar button { background: rgba(255, 255, 255, .6); border-radius: 99px; }
+.focus .count { background: rgba(255, 255, 255, .6); }
+
+@media (max-width: 1000px) { :root { --side: 210px; } .window { width: calc(100% - 32px); height: calc(100vh - 32px); height: calc(100dvh - 32px); margin: 16px auto; } }
+/* On a phone the window is the page: the sidebar lies on top and everything scrolls together. */
+@media (max-width: 720px) {
+  body { background: #c9c9df; }
+  .window { display: block; width: 100%; height: auto; min-height: 100vh; margin: 0; padding: 0 var(--gap) var(--gap); border-radius: 0; box-shadow: none; overflow: visible; }
+  .window::before { bottom: auto; height: 190px; background-size: auto, cover; -webkit-mask: linear-gradient(#000 60%, transparent); mask: linear-gradient(#000 60%, transparent); }
+  .side { padding: 10px 4px 12px; } .side nav { display: flex; gap: 4px; } .lights, .side .notes, .about { display: none; } .row { min-height: 44px; padding: 5px 11px; } .row small { display: none; }
+  .page { overflow: visible; min-height: calc(100vh - 80px); }
+  .bar { border-radius: var(--r) var(--r) 0 0; padding-left: 18px; }
+  .note, .more { padding-left: 20px; padding-right: 20px; } .note { padding-top: 24px; } .note h1 { font-size: 30px; }
+  .folder { padding: 8px 16px 28px; } .card { min-height: 0; }
+  .focus .window { min-height: 100vh; height: auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .window::before { background-image: linear-gradient(rgba(244, 238, 243, .5), rgba(244, 238, 243, .5)), url("../images/scenes/lake-still.webp"); transition: none; }
+  .card, .card:hover { transition: none; transform: none; }
+}
+@media print { body { background: none; } .side, .bar, .more, .count { display: none; } .window, .page { display: block; height: auto; overflow: visible; box-shadow: none; margin: 0; width: 100%; } .window::before { display: none; } }

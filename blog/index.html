@@ -1,0 +1,13 @@
+---
+layout: window
+title: Moss blog
+---
+<header class="bar"><h1 class="crumbs"><b>Blog</b></h1><a class="feed" href="{{ '/feed.xml' | relative_url }}">RSS</a></header>
+<div class="folder">
+  {% for post in site.posts %}<a class="card" href="{{ post.url | relative_url }}">
+    <h2>{{ post.title | smartify }}</h2>
+    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %B %Y" }}</time>
+    <p>{{ post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 240 | smartify }}</p>
+  </a>
+  {% endfor %}
+</div>

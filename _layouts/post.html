@@ -1,0 +1,18 @@
+---
+layout: window
+---
+{% assign words = content | number_of_words %}{% assign minutes = words | divided_by: 220 | at_least: 1 %}
+<header class="bar">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/blog/' | relative_url }}">Blog</a>{% include icons/chevron-right.svg %}<b>{{ page.title | smartify }}</b></nav>
+  <button id="focus" type="button" aria-pressed="false">{% include icons/focus.svg %}<span>Focus</span></button>
+</header>
+<article class="note">
+  <h1>{{ page.title | smartify }}</h1>
+  <p class="info"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time> · {{ page.author | default: site.author }}</p>
+  {{ content }}
+</article>
+<nav class="more" aria-label="More posts">
+  {% if page.previous %}<a href="{{ page.previous.url | relative_url }}"><small>Older</small>{{ page.previous.title | smartify }}</a>{% endif %}
+  {% if page.next %}<a class="newer" href="{{ page.next.url | relative_url }}"><small>Newer</small>{{ page.next.title | smartify }}</a>{% endif %}
+</nav>
+<p class="count">{{ words }} words · {{ minutes }} min</p>

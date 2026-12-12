@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% assign summary = page.description | default: page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 170 %}{% if page.date %}{% assign heading = page.title | append: " — Moss blog" %}{% else %}{% assign heading = "Moss blog" %}{% endif %}
+  <title>{{ heading | escape }}</title>
+  <meta name="description" content="{{ summary | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:type" content="{% if page.date %}article{% else %}website{% endif %}">
+  <meta property="og:title" content="{{ page.title | escape }}">
+  <meta property="og:description" content="{{ summary | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="{{ page.image | default: '/images/og.png' | absolute_url }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="{{ '/images/app-icon.png' | relative_url }}">
+  <link rel="alternate" type="application/atom+xml" title="Moss blog" href="{{ '/feed.xml' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/blog/blog.css' | relative_url }}">
+{% include analytics.html %}</head>
+<body>
+  <a class="skip" href="#page">Skip to the note</a>
+  <div class="window">
+    <aside class="side">
+      <div class="lights" aria-hidden="true"><i></i><i></i><i></i></div>
+      <nav aria-label="Moss">
+        <a class="row" href="{{ '/' | relative_url }}">{% include icons/home.svg %}<span>Moss home</span></a>
+        <a class="row" href="{{ '/blog/' | relative_url }}"{% unless page.date %} aria-current="page"{% endunless %}>{% include icons/folder-open.svg %}<span>All posts</span><small>{{ site.posts | size }}</small></a>
+        <a class="row" href="https://give-feedback-to-adam.canny.io/moss">{% include icons/mail.svg %}<span>Feedback</span></a>
+      </nav>
+      <nav class="notes" aria-label="Latest posts">
+        <p>Blog</p>
+        {% for post in site.posts limit: 12 %}<a class="row" href="{{ post.url | relative_url }}"{% if post.url == page.url %} aria-current="page"{% endif %}>{% include icons/file-text.svg %}<span>{{ post.title | smartify }}</span></a>
+        {% endfor %}
+      </nav>
+      <a class="about" href="{{ '/' | relative_url }}"><img src="{{ '/images/app-icon.png' | relative_url }}" width="40" height="40" alt=""><span><b>Moss</b>The notes app that knows what’s due</span></a>
+    </aside>
+    <main class="page" id="page" tabindex="-1">
+      {{ content }}
+    </main>
+  </div>
+  <script>
+    // On a wide screen the page scrolls inside the window, as in the app: give it the arrow keys.
+    const pane = document.getElementById('page');
+    if (!location.hash) pane.focus({ preventScroll: true });
+    // Focus: the note alone, until Esc or the button again.
+    const button = document.getElementById('focus');
+    const focusMode = on => { document.body.classList.toggle('focus', on); button.setAttribute('aria-pressed', on); button.querySelector('span').textContent = on ? 'Leave Focus' : 'Focus'; };
+    button?.addEventListener('click', () => focusMode(!document.body.classList.contains('focus')));
+    if (button) addEventListener('keydown', e => { if (e.key === 'Escape') focusMode(false); });
+  </script>
+</body>
+</html>
