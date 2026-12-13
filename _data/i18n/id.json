@@ -4,11 +4,6 @@
  "Moss, with the tagline The notes app that knows what’s due, above the app's week schedule": "Moss dengan slogan “The notes app that knows what’s due” di atas jadwal mingguan aplikasi",
  "Skip to content": "Lompat ke isi",
  "Main": "Menu utama",
- "Features": "Fitur",
- "Focus": "Fokus",
- "Your files": "File-mu",
- "Scenes": "Pemandangan",
- "FAQ": "Tanya jawab",
  "Feedback": "Masukan",
  "Language": "Bahasa",
  "Download": "Unduh",
@@ -141,5 +136,8 @@
  ", free, for Macs with Apple silicon.": ", gratis, untuk Mac dengan Apple silicon.",
  "Privacy Policy": "Kebijakan Privasi",
  "Terms of Service": "Ketentuan Layanan",
- "Made with love in Kraków, Poland <img src=\"images/poland.svg\" width=\"16\" height=\"10\" alt=\"\">": "Dibuat dengan cinta di Kraków, Polandia <img src=\"images/poland.svg\" width=\"16\" height=\"10\" alt=\"\">"
+ "Made with love in Kraków, Poland <img src=\"images/poland.svg\" width=\"16\" height=\"10\" alt=\"\">": "Dibuat dengan cinta di Kraków, Polandia <img src=\"images/poland.svg\" width=\"16\" height=\"10\" alt=\"\">",
+ "Docs": "Panduan",
+ "Q&amp;A": "Tanya jawab",
+ "See all questions and answers": "Lihat semua pertanyaan dan jawaban"
 }

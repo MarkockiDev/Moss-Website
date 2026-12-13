@@ -1,0 +1,11 @@
+---
+layout: null
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{% for p in site.pages %}{% if p.name contains ".html" %}  <url><loc>{{ p.url | remove: "index.html" | absolute_url }}</loc></url>
+{% endif %}{% endfor %}  <url><loc>{{ "/privacy.html" | absolute_url }}</loc></url>
+  <url><loc>{{ "/terms.html" | absolute_url }}</loc></url>
+{% for d in site.docs %}  <url><loc>{{ d.url | absolute_url }}</loc></url>
+{% endfor %}{% for p in site.posts %}  <url><loc>{{ p.url | absolute_url }}</loc><lastmod>{{ p.date | date_to_xmlschema }}</lastmod></url>
+{% endfor %}</urlset>

@@ -4,11 +4,6 @@
  "Moss, with the tagline The notes app that knows what’s due, above the app's week schedule": "Moss وشعاره «The notes app that knows what’s due» فوق الجدول الأسبوعي في التطبيق",
  "Skip to content": "الانتقال إلى المحتوى",
  "Main": "القائمة الرئيسية",
- "Features": "المزايا",
- "Focus": "التركيز",
- "Your files": "ملفاتك",
- "Scenes": "المناظر",
- "FAQ": "الأسئلة",
  "Blog": "المدونة",
  "Feedback": "رأيك",
  "Language": "اللغة",
@@ -145,5 +140,8 @@
  ", free, for Macs with Apple silicon.": "، مجاني، لأجهزة Mac بمعالج Apple silicon.",
  "Privacy Policy": "سياسة الخصوصية",
  "Terms of Service": "شروط الخدمة",
- "Made with love in Kraków, Poland <img src=\"images/poland.svg\" width=\"16\" height=\"10\" alt=\"\">": "صُنع بحب في كراكوف، بولندا <img src=\"images/poland.svg\" width=\"16\" height=\"10\" alt=\"\">"
+ "Made with love in Kraków, Poland <img src=\"images/poland.svg\" width=\"16\" height=\"10\" alt=\"\">": "صُنع بحب في كراكوف، بولندا <img src=\"images/poland.svg\" width=\"16\" height=\"10\" alt=\"\">",
+ "Docs": "الدليل",
+ "Q&amp;A": "أسئلة وأجوبة",
+ "See all questions and answers": "عرض كل الأسئلة والأجوبة"
 }

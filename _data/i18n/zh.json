@@ -4,11 +4,6 @@
  "Moss, with the tagline The notes app that knows what’s due, above the app's week schedule": "Moss 和标语“The notes app that knows what’s due”，下方是应用里的一周日程",
  "Skip to content": "跳到正文",
  "Main": "主菜单",
- "Features": "功能",
- "Focus": "专注",
- "Your files": "你的文件",
- "Scenes": "场景",
- "FAQ": "常见问题",
  "Blog": "博客",
  "Feedback": "反馈",
  "Language": "语言",
@@ -145,5 +140,8 @@
  ", free, for Macs with Apple silicon.": "，免费，适用于配备 Apple 芯片的 Mac。",
  "Privacy Policy": "隐私政策",
  "Terms of Service": "服务条款",
- "Made with love in Kraków, Poland <img src=\"images/poland.svg\" width=\"16\" height=\"10\" alt=\"\">": "用爱制作于波兰克拉科夫 <img src=\"images/poland.svg\" width=\"16\" height=\"10\" alt=\"\">"
+ "Made with love in Kraków, Poland <img src=\"images/poland.svg\" width=\"16\" height=\"10\" alt=\"\">": "用爱制作于波兰克拉科夫 <img src=\"images/poland.svg\" width=\"16\" height=\"10\" alt=\"\">",
+ "Docs": "使用指南",
+ "Q&amp;A": "常见问答",
+ "See all questions and answers": "查看全部问题与解答"
 }

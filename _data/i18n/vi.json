@@ -4,11 +4,6 @@
  "Moss, with the tagline The notes app that knows what’s due, above the app's week schedule": "Moss với khẩu hiệu “The notes app that knows what’s due” phía trên lịch tuần của ứng dụng",
  "Skip to content": "Đến nội dung chính",
  "Main": "Menu chính",
- "Features": "Tính năng",
- "Focus": "Tập trung",
- "Your files": "Tệp của bạn",
- "Scenes": "Khung cảnh",
- "FAQ": "Hỏi đáp",
  "Feedback": "Góp ý",
  "Language": "Ngôn ngữ",
  "Download": "Tải về",
@@ -141,5 +136,8 @@
  ", free, for Macs with Apple silicon.": ", miễn phí, cho máy Mac có Apple silicon.",
  "Privacy Policy": "Chính sách quyền riêng tư",
  "Terms of Service": "Điều khoản dịch vụ",
- "Made with love in Kraków, Poland <img src=\"images/poland.svg\" width=\"16\" height=\"10\" alt=\"\">": "Làm bằng cả tình yêu tại Kraków, Ba Lan <img src=\"images/poland.svg\" width=\"16\" height=\"10\" alt=\"\">"
+ "Made with love in Kraków, Poland <img src=\"images/poland.svg\" width=\"16\" height=\"10\" alt=\"\">": "Làm bằng cả tình yêu tại Kraków, Ba Lan <img src=\"images/poland.svg\" width=\"16\" height=\"10\" alt=\"\">",
+ "Docs": "Hướng dẫn",
+ "Q&amp;A": "Hỏi đáp",
+ "See all questions and answers": "Xem tất cả câu hỏi và câu trả lời"
 }

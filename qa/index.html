@@ -1,0 +1,25 @@
+---
+layout: window
+section: qa
+title: Questions and answers about Moss
+heading: "Moss Q&A: answers about the free Mac notes app"
+description: "Is Moss free? Does it work with Google Calendar? Where are your notes saved? Clear answers to the most common questions about the Moss app for Mac."
+---
+<header class="bar"><span class="crumbs"><b>Q&amp;A</b></span><a class="get" href="{{ '/#download' | relative_url }}">Download Moss</a></header>
+<article class="note qa">
+  <h1>Questions and answers about Moss</h1>
+  <p>Moss is a free notes app for Mac with a calendar and a to-do list. These are the questions people ask most. For step-by-step help, see the <a href="{{ '/docs/' | relative_url }}">docs</a>.</p>
+  <ul class="jump">{% for g in site.data.qa %}<li><a href="#{{ g.group | slugify }}">{{ g.group }}</a></li>{% endfor %}</ul>
+  {% for g in site.data.qa %}<section>
+    <h2 id="{{ g.group | slugify }}">{{ g.group }}</h2>
+    {% for i in g.questions %}<h3 id="{{ i.q | slugify }}">{{ i.q | smartify }}</h3>
+    {{ i.a | markdownify }}{% endfor %}
+  </section>
+  {% endfor %}
+  <p class="ask">Is your question missing? Ask it on the <a href="https://give-feedback-to-adam.canny.io/moss">feedback board</a>.</p>
+</article>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","url":{{ page.url | absolute_url | jsonify }},"inLanguage":"en","mainEntity":[{% for g in site.data.qa %}{% assign last = forloop.last %}{% for i in g.questions %}
+{"@type":"Question","name":{{ i.q | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ i.a | markdownify | strip_html | normalize_whitespace | jsonify }}}}{% unless last and forloop.last %},{% endunless %}{% endfor %}{% endfor %}
+]}
+</script>

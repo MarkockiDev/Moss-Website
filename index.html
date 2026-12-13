@@ -54,6 +54,7 @@
       // the site a visitor came from, when lang.js sent them on to their language
       before_send: e => { const from = new URLSearchParams(location.search).get('from'); if (e && from) e.properties.$referring_domain = from; return e; } });
   </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Moss", "url": "https://markockidev.github.io/Moss-Website/", "description": "A free notes app for Mac with a calendar and a to-do list in the same window. Notes are kept as files on your computer.", "operatingSystem": "macOS 13 or later", "applicationCategory": "ProductivityApplication", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}, "image": "https://markockidev.github.io/Moss-Website/images/share.png", "screenshot": "https://markockidev.github.io/Moss-Website/images/moss-week.webp", "downloadUrl": "https://markockidev.github.io/Moss-Website/downloads/Moss.dmg"}</script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -61,11 +62,8 @@
   <nav class="nav" aria-label="Main">
     <a class="brand" href="#top"><img src="images/app-icon.png" width="36" height="36" alt=""> Moss</a>
     <div class="nav-links">
-      <a href="#features">Features</a>
-      <a href="#focus">Focus</a>
-      <a href="#files">Your files</a>
-      <a href="#scenes">Scenes</a>
-      <a href="#faq">FAQ</a>
+      <a href="docs/">Docs</a>
+      <a href="qa/">Q&amp;A</a>
       <a href="blog/">Blog</a>
       <a href="https://give-feedback-to-adam.canny.io/moss">Feedback</a>
     </div>
@@ -317,6 +315,7 @@
         <summary>How do I suggest a feature or report a bug?</summary>
         <p>Post it on the <a href="https://give-feedback-to-adam.canny.io/moss">feedback board</a>. You can also vote on what other people have posted.</p>
       </details>
+      <p class="more-questions reveal"><a href="qa/">See all questions and answers</a></p>
     </section>
 
     <section class="feedback" id="feedback" aria-labelledby="feedback-title">
@@ -348,6 +347,8 @@
   </section>
 
   <footer class="site-footer">
+    <a href="docs/">Docs</a>
+    <a href="qa/">Q&amp;A</a>
     <a href="blog/">Blog</a>
     <a href="privacy.html">Privacy Policy</a>
     <a href="terms.html">Terms of Service</a>

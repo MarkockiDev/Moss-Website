@@ -66,6 +66,33 @@ svg { width: 17px; height: 17px; flex: none; stroke-width: 1.75; }
 .more small { display: block; color: var(--soft); } .newer { margin-left: auto; text-align: right; }
 .count { position: sticky; bottom: 14px; align-self: flex-end; margin: auto 16px 14px; padding: 4px 12px; border-radius: 99px; background: rgba(244, 245, 246, .94); color: var(--soft); font-size: 12px; line-height: 18px; box-shadow: 0 0 0 .5px rgba(0, 0, 0, .12); }
 
+.row[data-in] { color: #111; font-weight: 500; }
+.notes p:not(:first-child) { margin-top: 14px; }
+.notes .row:not(:has(svg)) { min-height: 28px; padding-block: 3px; }
+.site { flex: none; }
+/* a long list runs over the darker part of the scene: frost it so it stays readable */
+.notes:not([aria-label="Latest posts"]) { margin-bottom: 10px; padding: 10px 4px; border-radius: 13px; background: rgba(255, 255, 255, .66); scrollbar-width: thin; scrollbar-color: rgba(0, 0, 0, .25) transparent; }
+.notes .row[aria-current]:not(:has(svg)) { background: #fff; }
+
+/* ---------- docs and Q&A ---------- */
+.get { flex: none; padding: 5px 14px; border-radius: 99px; background: #2f4a22; color: #fff; font-weight: 500; text-decoration: none; } .get:hover { background: #3d5f2d; }
+.doc, .qa { padding-bottom: 12px; }
+.doc h1, .qa h1 { margin-bottom: 18px; }
+.doc :is(h2, h3), .qa :is(h2, h3) { scroll-margin-top: 64px; }
+.doc img { box-shadow: 0 0 0 1px rgba(0, 0, 0, .1), 0 14px 30px -16px rgba(0, 0, 0, .3); }
+.doc kbd { white-space: nowrap; }
+.ask { margin: 40px 0 0 !important; padding-top: 18px; border-top: 1px solid var(--line); color: var(--soft); font-size: 15px; }
+.qa h3 { margin: 26px 0 4px; } .qa h2 { margin-top: 48px; }
+.note .jump { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 20px 0 0; } .note .jump li { margin: 0; }
+.jump a { display: block; padding: 5px 13px; border-radius: 99px; background: #f1f2f4; color: var(--ink); font-size: 14px; text-decoration: none; } .jump a:hover { background: #e4e6e9; }
+.hub { width: 100%; max-width: 964px; margin: 0 auto; padding: 36px 32px 24px; }
+.hub h1 { margin: 0 0 8px; font-size: 36px; line-height: 1.22; letter-spacing: -.022em; font-weight: 600; }
+.lead { margin: 0; max-width: 60ch; color: var(--soft); }
+.hub h2 { margin: 40px 0 14px; font-size: 20px; font-weight: 600; letter-spacing: -.01em; }
+.hub ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 22px 32px; }
+.hub li a { font-weight: 600; text-decoration: none; } .hub li a:hover { text-decoration: underline; }
+.hub li p { margin: 2px 0 0; font-size: 14px; line-height: 1.5; color: var(--soft); }
+
 /* ---------- the footer, as on the homepage ---------- */
 .foot { flex: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 28px; margin-top: auto; padding: 28px 24px 30px; font-size: 14px; line-height: 1.6; color: var(--soft); text-align: center; }
 .count + .foot { margin-top: 0; }
@@ -95,10 +122,10 @@ svg { width: 17px; height: 17px; flex: none; stroke-width: 1.75; }
   body { background: #c9c9df; }
   .window { display: block; width: 100%; height: auto; min-height: 100vh; margin: 0; padding: 0 var(--gap) var(--gap); border-radius: 0; box-shadow: none; overflow: visible; }
   .window::before { bottom: auto; height: 190px; background-size: auto, cover; -webkit-mask: linear-gradient(#000 60%, transparent); mask: linear-gradient(#000 60%, transparent); }
-  .side { padding: 10px 4px 12px; } .side nav { display: flex; gap: 4px; } .lights, .side .notes, .about { display: none; } .row { min-height: 44px; padding: 5px 11px; } .row small { display: none; }
+  .side { padding: 10px 4px 12px; } .side .site { display: flex; gap: 2px; overflow-x: auto; } .site svg { display: none; } .site .row { flex: 1 0 auto; justify-content: center; } .site .row span { flex: none; } .site .row:first-child span { font-size: 0; line-height: 0; } .site .row:first-child span::before { content: "Home"; font-size: 14px; line-height: 20px; } .lights, .side .notes, .about { display: none; } .row { min-height: 44px; padding: 5px 9px; } .row small { display: none; }
   .page { overflow: visible; min-height: calc(100vh - 80px); }
   .bar { border-radius: var(--r) var(--r) 0 0; padding-left: 18px; }
-  .note, .more { padding-left: 20px; padding-right: 20px; } .note { padding-top: 24px; } .note h1 { font-size: 30px; }
+  .note, .more { padding-left: 20px; padding-right: 20px; } .note { padding-top: 24px; } .note h1, .hub h1 { font-size: 30px; } .hub { padding: 20px 20px 12px; }
   .folder { padding: 8px 16px 28px; } .card { min-height: 0; }
   .focus .window { min-height: 100vh; height: auto; }
 }
@@ -106,4 +133,4 @@ svg { width: 17px; height: 17px; flex: none; stroke-width: 1.75; }
   .window::before { background-image: linear-gradient(rgba(244, 238, 243, .5), rgba(244, 238, 243, .5)), url("../images/scenes/lake-still.webp"); transition: none; }
   .card, .card:hover { transition: none; transform: none; }
 }
-@media print { body { background: none; } .side, .bar, .more, .count, .foot { display: none; } .window, .page { display: block; height: auto; overflow: visible; box-shadow: none; margin: 0; width: 100%; } .window::before { display: none; } }
+@media print { body { background: none; } .side, .bar, .more, .count, .foot, .ask, .jump { display: none; } .window, .page { display: block; height: auto; overflow: visible; box-shadow: none; margin: 0; width: 100%; } .window::before { display: none; } }

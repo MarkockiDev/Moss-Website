@@ -4,10 +4,6 @@
  "Moss, with the tagline The notes app that knows what’s due, above the app's week schedule": "Moss met de slogan “The notes app that knows what’s due” boven het weekrooster van de app",
  "Skip to content": "Naar de inhoud",
  "Main": "Hoofdmenu",
- "Features": "Functies",
- "Your files": "Je bestanden",
- "Scenes": "Achtergronden",
- "FAQ": "Vragen",
  "Language": "Taal",
  "The notes app that knows what’s due.": "De notitie-app die weet wat je moet inleveren.",
  "Write in Moss and your calendar and to-do list are in the same window. It knows about Tuesday’s lecture, the essay due on Friday and which notes belong to each.": "Je schrijft in Moss met je agenda en takenlijst in hetzelfde venster. Moss kent het college van dinsdag, het essay voor vrijdag en de notities die erbij horen.",
@@ -138,5 +134,8 @@
  ", free, for Macs with Apple silicon.": ", gratis, voor Macs met Apple silicon.",
  "Privacy Policy": "Privacybeleid",
  "Terms of Service": "Servicevoorwaarden",
- "Made with love in Kraków, Poland <img src=\"images/poland.svg\" width=\"16\" height=\"10\" alt=\"\">": "Met liefde gemaakt in Krakau, Polen <img src=\"images/poland.svg\" width=\"16\" height=\"10\" alt=\"\">"
+ "Made with love in Kraków, Poland <img src=\"images/poland.svg\" width=\"16\" height=\"10\" alt=\"\">": "Met liefde gemaakt in Krakau, Polen <img src=\"images/poland.svg\" width=\"16\" height=\"10\" alt=\"\">",
+ "Docs": "Uitleg",
+ "Q&amp;A": "Vragen",
+ "See all questions and answers": "Bekijk alle vragen en antwoorden"
 }

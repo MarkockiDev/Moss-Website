@@ -1,4 +1,4 @@
-# GitHub Pages builds the blog with Jekyll; the other pages are plain HTML and are copied as they are.
+# GitHub Pages builds the blog, the docs and the Q&A with Jekyll; the other pages are plain HTML and are copied as they are.
 title: Moss blog
 description: What's new in Moss, and notes on making it.
 url: https://markockidev.github.io
@@ -7,7 +7,11 @@ author: Adam
 permalink: /blog/:title/
 markdown: kramdown
 plugins: [jekyll-feed]
+collections:
+  docs: { output: true, permalink: "/docs/:name/" }
 defaults:
   - scope: { path: "", type: posts }
     values: { layout: post }
-exclude: [POSTING.md, TRANSLATING.md]
+  - scope: { path: "", type: docs }
+    values: { layout: doc, section: docs }
+exclude: [POSTING.md, TRANSLATING.md, DOCS.md]

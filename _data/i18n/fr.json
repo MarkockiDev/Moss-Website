@@ -4,11 +4,6 @@
  "Moss, with the tagline The notes app that knows what’s due, above the app's week schedule": "Moss et sa devise « The notes app that knows what’s due » au-dessus de l’emploi du temps de l’app",
  "Skip to content": "Aller au contenu",
  "Main": "Principal",
- "Features": "Fonctions",
- "Focus": "Concentration",
- "Your files": "Vos fichiers",
- "Scenes": "Décors",
- "FAQ": "Questions",
  "Feedback": "Votre avis",
  "Language": "Langue",
  "Download": "Télécharger",
@@ -140,5 +135,8 @@
  "Privacy Policy": "Politique de confidentialité",
  "Terms of Service": "Conditions d’utilisation",
  "Made with love in Kraków, Poland <img src=\"images/poland.svg\" width=\"16\" height=\"10\" alt=\"\">": "Fait avec amour à Cracovie, en Pologne <img src=\"images/poland.svg\" width=\"16\" height=\"10\" alt=\"\">",
- ", free, for Macs with Apple silicon.": ", gratuite, pour les Mac avec Apple silicon."
+ ", free, for Macs with Apple silicon.": ", gratuite, pour les Mac avec Apple silicon.",
+ "Docs": "Guides",
+ "Q&amp;A": "Questions",
+ "See all questions and answers": "Voir toutes les questions et réponses"
 }

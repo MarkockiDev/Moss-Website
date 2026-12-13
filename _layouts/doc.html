@@ -1,0 +1,23 @@
+---
+layout: window
+---
+{% assign docs = site.docs | sort: "order" %}{% for d in docs %}{% if d.url == page.url %}{% assign at = forloop.index0 %}{% endif %}{% endfor %}{% assign before = at | minus: 1 %}{% assign after = at | plus: 1 %}
+<header class="bar">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/docs/' | relative_url }}">Docs</a>{% include icons/chevron-right.svg %}<b>{{ page.nav }}</b></nav>
+  <a class="get" href="{{ '/#download' | relative_url }}">Download Moss</a>
+</header>
+<article class="note doc">
+  <h1>{{ page.title | smartify }}</h1>
+  {{ content }}
+  <p class="ask">Still stuck? Look in the <a href="{{ '/qa/' | relative_url }}">Q&amp;A</a> or ask on the <a href="https://give-feedback-to-adam.canny.io/moss">feedback board</a>.</p>
+</article>
+<nav class="more" aria-label="More guides">
+  {% if before >= 0 %}<a href="{{ docs[before].url | relative_url }}"><small>Previous</small>{{ docs[before].nav }}</a>{% endif %}
+  {% if docs[after] %}<a class="newer" href="{{ docs[after].url | relative_url }}"><small>Next</small>{{ docs[after].nav }}</a>{% endif %}
+</nav>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"TechArticle","headline":{{ page.title | jsonify }},"description":{{ page.description | jsonify }},"url":{{ page.url | absolute_url | jsonify }},"image":{{ '/images/share.png' | absolute_url | jsonify }},"inLanguage":"en","about":{"@type":"SoftwareApplication","name":"Moss","operatingSystem":"macOS 13 or later","applicationCategory":"ProductivityApplication"},"publisher":{"@type":"Organization","name":"Moss","url":{{ '/' | absolute_url | jsonify }}}},
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Moss","item":{{ '/' | absolute_url | jsonify }}},{"@type":"ListItem","position":2,"name":"Docs","item":{{ '/docs/' | absolute_url | jsonify }}},{"@type":"ListItem","position":3,"name":{{ page.nav | jsonify }},"item":{{ page.url | absolute_url | jsonify }}}]}
+]}
+</script>

@@ -4,11 +4,6 @@
  "Moss, with the tagline The notes app that knows what’s due, above the app's week schedule": "アプリの週間スケジュールの上に、Mossのロゴとキャッチコピー「The notes app that knows what’s due」",
  "Skip to content": "本文へ移動",
  "Main": "メインメニュー",
- "Features": "機能",
- "Focus": "集中",
- "Your files": "ファイル",
- "Scenes": "背景",
- "FAQ": "よくある質問",
  "Blog": "ブログ",
  "Feedback": "フィードバック",
  "Language": "言語",
@@ -145,5 +140,8 @@
  ", free, for Macs with Apple silicon.": "、無料、Appleシリコン搭載Mac用。",
  "Privacy Policy": "プライバシーポリシー",
  "Terms of Service": "利用規約",
- "Made with love in Kraków, Poland <img src=\"images/poland.svg\" width=\"16\" height=\"10\" alt=\"\">": "ポーランドのクラクフで、愛を込めて作りました <img src=\"images/poland.svg\" width=\"16\" height=\"10\" alt=\"\">"
+ "Made with love in Kraków, Poland <img src=\"images/poland.svg\" width=\"16\" height=\"10\" alt=\"\">": "ポーランドのクラクフで、愛を込めて作りました <img src=\"images/poland.svg\" width=\"16\" height=\"10\" alt=\"\">",
+ "Docs": "ガイド",
+ "Q&amp;A": "Q&amp;A",
+ "See all questions and answers": "すべての質問と回答を見る"
 }
