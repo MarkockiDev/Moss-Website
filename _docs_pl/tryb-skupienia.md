@@ -11,7 +11,11 @@ Naciśnij <kbd>⌘</kbd> <kbd>.</kbd>, a notatka wypełni ekran. Panel boczny, k
 
 ![Notatka w trybie skupienia, sama na ekranie, z liczbą słów na dole](/Moss-Website/images/moss-focus.webp)
 
-Możesz też kliknąć **Skupienie** u góry notatki.
+Możesz też kliknąć **Skupienie** u góry notatki i wybrać **Głębokie skupienie**. Za notatką widać obraz wybrany do paska bocznego, łagodnie rozmyty.
+
+## Pisz jak na maszynie
+
+Kliknij **Skupienie** u góry notatki i wybierz **Biurko pisarza**. Notatka staje się kartką w maszynie do pisania. Karetka idzie za słowami i wraca przy każdym nowym wierszu, a klawiszom towarzyszą stukanie i dzwonek. Przycisk u góry wycisza dźwięk. Naciśnij <kbd>Esc</kbd>, żeby wyjść: to wciąż Twoja notatka, ze wszystkim, co w niej napiszesz.
 
 ## Co nadal widać
 
@@ -19,7 +23,7 @@ W lewym górnym rogu jest tytuł notatki i informacja, czy jest zapisana. W praw
 
 ## Trzymaj wiersz na środku
 
-Naciśnij <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>T</kbd>, żeby włączyć tryb maszyny do pisania. Wiersz, który piszesz, zostaje na środku okna, więc wzrok nie musi wędrować w dół strony.
+Naciśnij <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>T</kbd>, żeby włączyć tryb maszyny do pisania w zwykłym oknie. Wiersz, który piszesz, zostaje na środku okna, więc wzrok nie musi wędrować w dół strony.
 
 ## Przygaś wszystko poza jednym akapitem
 

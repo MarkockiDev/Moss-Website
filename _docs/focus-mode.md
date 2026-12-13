@@ -11,7 +11,11 @@ Press <kbd>⌘</kbd> <kbd>.</kbd> and your note fills the screen. The sidebar, t
 
 ![A note in Focus mode, alone on the screen with the word count at the bottom](/Moss-Website/images/moss-focus.webp)
 
-You can also click **Focus** at the top of a note.
+You can also click **Focus** at the top of a note and pick **Deep Focus**. Behind the note is the picture you chose for the sidebar, softly out of focus.
+
+## Write at a typewriter
+
+Click **Focus** at the top of a note and pick **Writing Desk**. Your note becomes a sheet of paper in a typewriter. The carriage follows your words and slides back at each new line, with the sound of the keys and a bell. A button at the top mutes the sound. Press <kbd>Esc</kbd> to leave: it's still the same note, with everything you wrote in it.
 
 ## What you still see
 
@@ -19,7 +23,7 @@ The note's title and whether it's saved are at the top left. The number of words
 
 ## Keep the line in the middle
 
-Press <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>T</kbd> for typewriter mode. The line you're writing stays in the middle of the window, so your eyes don't follow it down the page.
+Press <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>T</kbd> for typewriter mode, without leaving the normal window. The line you're writing stays in the middle of the window, so your eyes don't follow it down the page.
 
 ## Fade everything but one paragraph
 
