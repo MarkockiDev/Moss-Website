@@ -25,6 +25,24 @@ Wpisz LaTeX między znakami dolara albo wpisz `/` i wybierz **Równanie**. Klikn
 
 Równania działają w zdaniu, w osobnym wierszu i w komórkach tabeli. Przy eksporcie do Markdowna zostają w LaTeX-u, więc odczytają je inne aplikacje.
 
+### Szybsze pisanie równań
+
+Jeśli znasz LaTeX Suite z Obsidiana, główne skróty działają też tutaj. Zamieniają się w LaTeX, gdy piszesz równanie.
+
+| Wpisz | Otrzymasz |
+|---|---|
+| `mk` | Równanie w zdaniu |
+| `dm` lub `$$` na końcu wiersza | Równanie w osobnym wierszu |
+| `@a`, `@b` | α, β |
+| `x1` | x₁ |
+| `a/b` | Ułamek |
+| `sum`, potem <kbd>Tab</kbd> | Suma z granicami |
+| `pmat` | Macierz |
+
+<kbd>Tab</kbd> przechodzi do następnego pustego miejsca, a z ostatniego wraca do tekstu. Jeśli chodziło Ci o same litery `mk` lub `dm`, naciśnij <kbd>spację</kbd> albo <kbd>Esc</kbd>.
+
+Jeśli wolisz pisać czysty LaTeX, wyłącz **Szybkie pisanie równań** w **Ustawienia › Edycja › Pisanie**.
+
 ## Tabele
 
 Naciśnij <kbd>⌘</kbd> <kbd>⌥</kbd> <kbd>A</kbd>, żeby wstawić tabelę 3 × 3, albo wpisz `/table`, żeby wybrać rozmiar. Możesz też wkleić tabelę ze strony internetowej, Excela lub Markdowna.

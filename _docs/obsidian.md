@@ -22,7 +22,7 @@ To work on a copy and leave the vault alone, choose **File › Import from Anoth
 - **Pictures:** attachments go into the folder you set in Obsidian.
 - **Front matter:** it shows as properties under the title.
 - **New notes:** <kbd>⌘</kbd> <kbd>N</kbd> makes a Markdown file when you're in a vault.
-- **Equations and Mermaid diagrams:** Moss draws them too.
+- **Equations and Mermaid diagrams:** Moss draws them too. The main LaTeX Suite shortcuts are [built in](/Moss-Website/docs/tables-equations-code/).
 
 Moss rewrites only the parts of a file you change. The rest stays exactly as it was.
 

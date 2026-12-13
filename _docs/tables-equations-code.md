@@ -25,6 +25,24 @@ Put LaTeX between dollar signs, or type `/` and choose **Equation**. Click an eq
 
 Equations work in a sentence, on their own line and in table cells. When you export to Markdown they stay as LaTeX, so other apps can read them.
 
+### Type equations faster
+
+If you know LaTeX Suite from Obsidian, the main shortcuts work here too. They turn into LaTeX while you write an equation.
+
+| Type | You get |
+|---|---|
+| `mk` | An equation in the sentence |
+| `dm` or `$$` at the end of a line | An equation on its own line |
+| `@a`, `@b` | α, β |
+| `x1` | x₁ |
+| `a/b` | A fraction |
+| `sum`, then <kbd>Tab</kbd> | A sum with its limits |
+| `pmat` | A matrix |
+
+<kbd>Tab</kbd> goes to the next blank, and from the last one back to your text. If you meant the letters `mk` or `dm`, press <kbd>Space</kbd> or <kbd>Esc</kbd>.
+
+To write plain LaTeX only, turn off **Fast math typing** in **Settings › Editing › Typing**.
+
 ## Tables
 
 Press <kbd>⌘</kbd> <kbd>⌥</kbd> <kbd>A</kbd> for a 3 × 3 table, or type `/table` to pick a size. You can also paste a table from a web page, Excel or Markdown.
