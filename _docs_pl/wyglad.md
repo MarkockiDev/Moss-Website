@@ -4,7 +4,7 @@ nav: Tła, motywy i czcionki
 group: Po swojemu
 order: 19
 en: appearance
-description: 'Wybierz jedno z dwudziestu ruchomych pikselowych teł, przełącz jasny i ciemny wygląd, zmień rozmiar tekstu albo użyj czcionki OpenDyslexic.'
+description: 'Wybierz jedno z 34 ruchomych pikselowych teł, przełącz jasny i ciemny wygląd, zmień rozmiar tekstu albo użyj czcionki OpenDyslexic.'
 ---
 
 Wszystko, co dotyczy wyglądu Moss, jest w **Ustawienia › Wygląd**. Zmienisz tam tło, kolory, styl strony, rozmiar tekstu i czcionkę.
@@ -13,7 +13,7 @@ Wszystko, co dotyczy wyglądu Moss, jest w **Ustawienia › Wygląd**. Zmienisz 
 
 ## Tła
 
-Jest dwadzieścia pikselowych teł, od leśnej polany po bibliotekę w deszczu, Kraków i Tokio. Wybierz jedno w części **Sceneria**. Jeśli ruch Cię rozprasza, **Tapeta** go zatrzyma albo wyłączy tło.
+Są 34 pikselowe tła: krajobrazy, od leśnej polany po rafę koralową, i miejsca, od Krakowa po Tokio i Wenecję. Wybierz jedno w części **Sceneria**. Jeśli ruch Cię rozprasza, **Tapeta** go zatrzyma albo wyłączy tło.
 
 Każda [przestrzeń](/Moss-Website/pl/docs/foldery-i-przestrzenie/) może mieć własne tło.
 
@@ -43,4 +43,4 @@ blockquote { border-left: 3px solid #5f8a3f; }
 
 ## Sama strona
 
-**Pływająca strona** pokazuje notatkę jako kartkę na tle. Wyłącz ją, a notatka wypełni okno od krawędzi do krawędzi. W tym samym miejscu jest domyślna szerokość strony.
+**Pływająca strona** pokazuje notatkę jako kartkę na tle. Wybierz **Od krawędzi do krawędzi**, a notatka wypełni całe okno. Domyślną szerokość strony ustawisz na karcie **Dokumenty**.

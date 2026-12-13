@@ -66,7 +66,7 @@
  "They’re files in a folder on your Mac, <code>~/Documents/Moss</code> unless you choose another. Choose Markdown for a note and any text editor can open it; otherwise Moss uses its own XML format. Back the folder up, or put it in iCloud Drive or Git to use it on another Mac. Your tasks are in one SQLite file in the same folder.": "এগুলো আপনার Mac-এর একটি ফোল্ডারে রাখা ফাইল: <code>~/Documents/Moss</code>, যদি না অন্যটি বেছে নেন। নোটের জন্য Markdown বাছলে যেকোনো টেক্সট এডিটর তা খুলতে পারে; নাহলে Moss নিজের XML ফরম্যাট ব্যবহার করে। ফোল্ডারটির ব্যাকআপ রাখুন, বা অন্য Mac-এ ব্যবহার করতে iCloud Drive কিংবা Git-এ রাখুন। আপনার কাজগুলো একই ফোল্ডারের একটি SQLite ফাইলে থাকে।",
  "An example of the folders and files Moss keeps": "Moss যে ফোল্ডার ও ফাইল রাখে তার উদাহরণ",
  "Pick a view for your sidebar": "সাইডবারের জন্য দৃশ্য বেছে নিন",
- "Rain on a library window, snow falling on a cabin, Kraków in the evening. There are twenty moving pixel scenes, and these are nine of them.": "লাইব্রেরির জানালায় বৃষ্টি, কেবিনের ওপর তুষার, সন্ধ্যার ক্রাকুফ। চলমান পিক্সেল দৃশ্য আছে বিশটি, এখানে তার নয়টি।",
+ "Rain on a library window, snow falling on a cabin, Kraków in the evening. There are thirty-four moving pixel scenes, and these are nine of them.": "লাইব্রেরির জানালায় বৃষ্টি, কেবিনের ওপর তুষার, সন্ধ্যার ক্রাকুফ। চলমান পিক্সেল দৃশ্য আছে চৌত্রিশটি, এখানে তার নয়টি।",
  "Pixel scene: a forest clearing in the morning, with Mossy sitting by a stream": "পিক্সেল দৃশ্য: সকালের বন, ঝরনার পাশে বসে মসি",
  "Moss Glade": "শ্যাওলার বন",
  "Pixel scene: snowy mountains reflected in a lake": "পিক্সেল দৃশ্য: হ্রদে তুষারঢাকা পাহাড়ের ছায়া",

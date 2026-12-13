@@ -4,7 +4,7 @@ nav: Backgrounds, themes and fonts
 group: Make it yours
 pl: wyglad
 order: 19
-description: 'Pick one of twenty moving pixel-art backgrounds, switch between light and dark, change the text size or use the OpenDyslexic font in your notes.'
+description: 'Pick one of 34 moving pixel-art backgrounds, switch between light and dark, change the text size or use the OpenDyslexic font in your notes.'
 ---
 
 Everything about how Moss looks is in **Settings › Appearance**. You can change the background, the colours, the page style, the text size and the font.
@@ -13,7 +13,7 @@ Everything about how Moss looks is in **Settings › Appearance**. You can chang
 
 ## Backgrounds
 
-There are twenty pixel-art scenes, from a forest clearing to a library in the rain, Kraków and Tokyo. Pick one under **Scene**. If the movement distracts you, **Wallpaper** holds it still or turns it off.
+There are 34 pixel-art scenes: landscapes, from a forest clearing to a coral reef, and places, from Kraków to Tokyo and Venice. Pick one under **Scene**. If the movement distracts you, **Wallpaper** holds it still or turns it off.
 
 Each [space](/Moss-Website/docs/folders-and-spaces/) can have its own scene.
 
@@ -43,4 +43,4 @@ blockquote { border-left: 3px solid #5f8a3f; }
 
 ## The page itself
 
-**Floating page** shows the note as a card on the background. Turn it off and the note fills the window from edge to edge. The default page width is in the same place.
+**Floating page** shows the note as a card on the background. Choose **Edge to edge** and the note fills the window. The default page width is on the **Document** tab.

@@ -65,7 +65,7 @@
  "They’re files in a folder on your Mac, <code>~/Documents/Moss</code> unless you choose another. Choose Markdown for a note and any text editor can open it; otherwise Moss uses its own XML format. Back the folder up, or put it in iCloud Drive or Git to use it on another Mac. Your tasks are in one SQLite file in the same folder.": "To pliki w folderze na Twoim Macu: <code>~/Documents/Moss</code>, chyba że wybierzesz inny. Wybierz Markdown, a notatkę otworzysz w każdym edytorze tekstu. W innym wypadku Moss używa własnego formatu XML. Zrób kopię folderu albo trzymaj go w iCloud Drive lub Git, żeby korzystać z niego na drugim Macu. Zadania są w jednym pliku SQLite w tym samym folderze.",
  "An example of the folders and files Moss keeps": "Przykład folderów i plików, które trzyma Moss",
  "Pick a view for your sidebar": "Wybierz widok do panelu bocznego",
- "Rain on a library window, snow falling on a cabin, Kraków in the evening. There are twenty moving pixel scenes, and these are nine of them.": "Deszcz za oknem biblioteki, śnieg padający na chatę, Kraków wieczorem. Jest dwadzieścia ruchomych pikselowych teł, a to dziewięć z nich.",
+ "Rain on a library window, snow falling on a cabin, Kraków in the evening. There are thirty-four moving pixel scenes, and these are nine of them.": "Deszcz za oknem biblioteki, śnieg padający na chatę, Kraków wieczorem. Są trzydzieści cztery ruchome pikselowe tła, a to dziewięć z nich.",
  "Pixel scene: a forest clearing in the morning, with Mossy sitting by a stream": "Pikselowe tło: leśna polana o poranku, Mossy siedzi nad strumieniem",
  "Moss Glade": "Mszysta polana",
  "Pixel scene: snowy mountains reflected in a lake": "Pikselowe tło: ośnieżone góry odbite w jeziorze",

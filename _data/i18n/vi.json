@@ -65,7 +65,7 @@
  "They’re files in a folder on your Mac, <code>~/Documents/Moss</code> unless you choose another. Choose Markdown for a note and any text editor can open it; otherwise Moss uses its own XML format. Back the folder up, or put it in iCloud Drive or Git to use it on another Mac. Your tasks are in one SQLite file in the same folder.": "Ghi chú là các tệp trong một thư mục trên máy Mac: <code>~/Documents/Moss</code>, trừ khi bạn chọn chỗ khác. Chọn Markdown thì trình soạn thảo nào cũng mở được; nếu không, Moss dùng định dạng XML riêng. Hãy sao lưu thư mục, hoặc đặt nó vào iCloud Drive hay Git để dùng trên máy Mac khác. Các việc cần làm nằm trong một tệp SQLite ở cùng thư mục.",
  "An example of the folders and files Moss keeps": "Ví dụ về thư mục và tệp mà Moss lưu",
  "Pick a view for your sidebar": "Chọn khung cảnh cho thanh bên",
- "Rain on a library window, snow falling on a cabin, Kraków in the evening. There are twenty moving pixel scenes, and these are nine of them.": "Mưa trên cửa sổ thư viện, tuyết rơi trên căn nhà gỗ, Kraków lúc chiều tối. Có hai mươi khung cảnh pixel chuyển động, và đây là chín trong số đó.",
+ "Rain on a library window, snow falling on a cabin, Kraków in the evening. There are thirty-four moving pixel scenes, and these are nine of them.": "Mưa trên cửa sổ thư viện, tuyết rơi trên căn nhà gỗ, Kraków lúc chiều tối. Có ba mươi tư khung cảnh pixel chuyển động, và đây là chín trong số đó.",
  "Pixel scene: a forest clearing in the morning, with Mossy sitting by a stream": "Khung cảnh pixel: khoảng rừng trống buổi sáng, Mossy ngồi bên dòng suối",
  "Moss Glade": "Rừng Rêu",
  "Pixel scene: snowy mountains reflected in a lake": "Khung cảnh pixel: núi tuyết in bóng xuống hồ",

@@ -66,7 +66,7 @@
  "They’re files in a folder on your Mac, <code>~/Documents/Moss</code> unless you choose another. Choose Markdown for a note and any text editor can open it; otherwise Moss uses its own XML format. Back the folder up, or put it in iCloud Drive or Git to use it on another Mac. Your tasks are in one SQLite file in the same folder.": "Це файли в папці на вашому Mac: <code>~/Documents/Moss</code>, якщо ви не виберете іншу. Виберіть для нотатки Markdown, і її відкриє будь-який текстовий редактор; інакше Moss використовує власний формат XML. Зробіть резервну копію папки або покладіть її в iCloud Drive чи Git, щоб користуватися на іншому Mac. Завдання зберігаються в одному файлі SQLite у тій самій папці.",
  "An example of the folders and files Moss keeps": "Приклад папок і файлів, які зберігає Moss",
  "Pick a view for your sidebar": "Виберіть краєвид для бічної панелі",
- "Rain on a library window, snow falling on a cabin, Kraków in the evening. There are twenty moving pixel scenes, and these are nine of them.": "Дощ за вікном бібліотеки, сніг над хатинкою, вечірній Краків. Є двадцять рухомих піксельних краєвидів, і ось дев’ять із них.",
+ "Rain on a library window, snow falling on a cabin, Kraków in the evening. There are thirty-four moving pixel scenes, and these are nine of them.": "Дощ за вікном бібліотеки, сніг над хатинкою, вечірній Краків. Є тридцять чотири рухомі піксельні краєвиди, і ось дев’ять із них.",
  "Pixel scene: a forest clearing in the morning, with Mossy sitting by a stream": "Піксельний краєвид: лісова галявина вранці, Моссі сидить біля струмка",
  "Moss Glade": "Мохова галявина",
  "Pixel scene: snowy mountains reflected in a lake": "Піксельний краєвид: засніжені гори відбиваються в озері",

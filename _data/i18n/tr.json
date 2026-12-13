@@ -65,7 +65,7 @@
  "They’re files in a folder on your Mac, <code>~/Documents/Moss</code> unless you choose another. Choose Markdown for a note and any text editor can open it; otherwise Moss uses its own XML format. Back the folder up, or put it in iCloud Drive or Git to use it on another Mac. Your tasks are in one SQLite file in the same folder.": "Notlar Mac’inizde bir klasördeki dosyalardır: başka bir yer seçmediyseniz <code>~/Documents/Moss</code>. Bir not için Markdown’ı seçerseniz her metin düzenleyici açabilir; aksi hâlde Moss kendi XML biçimini kullanır. Klasörü yedekleyin ya da başka bir Mac’te kullanmak için iCloud Drive’a veya Git’e koyun. Görevleriniz aynı klasörde tek bir SQLite dosyasındadır.",
  "An example of the folders and files Moss keeps": "Moss’un tuttuğu klasör ve dosyalardan bir örnek",
  "Pick a view for your sidebar": "Kenar çubuğunuza bir manzara seçin",
- "Rain on a library window, snow falling on a cabin, Kraków in the evening. There are twenty moving pixel scenes, and these are nine of them.": "Kütüphane camında yağmur, kulübenin üstüne yağan kar, akşam vakti Krakov. Yirmi hareketli piksel manzara var; bunlar dokuz tanesi.",
+ "Rain on a library window, snow falling on a cabin, Kraków in the evening. There are thirty-four moving pixel scenes, and these are nine of them.": "Kütüphane camında yağmur, kulübenin üstüne yağan kar, akşam vakti Krakov. Otuz dört hareketli piksel manzara var; bunlar dokuz tanesi.",
  "Pixel scene: a forest clearing in the morning, with Mossy sitting by a stream": "Piksel manzara: sabah vakti orman açıklığı, derenin yanında oturan Mossy",
  "Moss Glade": "Yosunlu Orman",
  "Pixel scene: snowy mountains reflected in a lake": "Piksel manzara: göle yansıyan karlı dağlar",

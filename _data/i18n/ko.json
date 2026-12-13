@@ -66,7 +66,7 @@
  "They’re files in a folder on your Mac, <code>~/Documents/Moss</code> unless you choose another. Choose Markdown for a note and any text editor can open it; otherwise Moss uses its own XML format. Back the folder up, or put it in iCloud Drive or Git to use it on another Mac. Your tasks are in one SQLite file in the same folder.": "노트는 Mac 폴더에 있는 파일이에요. 다른 곳을 고르지 않으면 <code>~/Documents/Moss</code>에 있어요. 노트를 Markdown으로 정하면 어떤 텍스트 편집기에서도 열 수 있고, 그렇지 않으면 Moss의 XML 형식을 써요. 폴더를 백업하거나 iCloud Drive나 Git에 넣어 다른 Mac에서 쓰세요. 할 일은 같은 폴더의 SQLite 파일 하나에 들어 있어요.",
  "An example of the folders and files Moss keeps": "Moss가 보관하는 폴더와 파일의 예",
  "Pick a view for your sidebar": "사이드바 풍경을 고르세요",
- "Rain on a library window, snow falling on a cabin, Kraków in the evening. There are twenty moving pixel scenes, and these are nine of them.": "도서관 창에 내리는 비, 오두막에 쌓이는 눈, 저녁의 크라쿠프. 움직이는 픽셀 배경이 스무 개 있고, 여기 있는 건 그중 아홉 개예요.",
+ "Rain on a library window, snow falling on a cabin, Kraków in the evening. There are thirty-four moving pixel scenes, and these are nine of them.": "도서관 창에 내리는 비, 오두막에 쌓이는 눈, 저녁의 크라쿠프. 움직이는 픽셀 배경이 서른네 개 있고, 여기 있는 건 그중 아홉 개예요.",
  "Pixel scene: a forest clearing in the morning, with Mossy sitting by a stream": "픽셀 배경: 아침 숲속 빈터와 시냇가에 앉은 모시",
  "Moss Glade": "이끼 숲",
  "Pixel scene: snowy mountains reflected in a lake": "픽셀 배경: 호수에 비친 눈 덮인 산",

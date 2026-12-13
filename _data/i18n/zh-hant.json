@@ -66,7 +66,7 @@
  "They’re files in a folder on your Mac, <code>~/Documents/Moss</code> unless you choose another. Choose Markdown for a note and any text editor can open it; otherwise Moss uses its own XML format. Back the folder up, or put it in iCloud Drive or Git to use it on another Mac. Your tasks are in one SQLite file in the same folder.": "它們是 Mac 上一個資料夾裡的檔案，預設在 <code>~/Documents/Moss</code>，你也可以換地方。筆記選用 Markdown，任何文字編輯器都能開啟；否則 Moss 使用自己的 XML 格式。你可以備份這個資料夾，或者把它放進 iCloud Drive 或 Git，在另一台 Mac 上使用。任務儲存在同一資料夾的一個 SQLite 檔案裡。",
  "An example of the folders and files Moss keeps": "Moss 儲存的資料夾和檔案示例",
  "Pick a view for your sidebar": "給側邊欄挑一片風景",
- "Rain on a library window, snow falling on a cabin, Kraków in the evening. There are twenty moving pixel scenes, and these are nine of them.": "圖書館窗上的雨、小屋上的雪、傍晚的克拉科夫。一共有二十個會動的像素場景，這裡是其中九個。",
+ "Rain on a library window, snow falling on a cabin, Kraków in the evening. There are thirty-four moving pixel scenes, and these are nine of them.": "圖書館窗上的雨、小屋上的雪、傍晚的克拉科夫。一共有三十四個會動的像素場景，這裡是其中九個。",
  "Pixel scene: a forest clearing in the morning, with Mossy sitting by a stream": "像素場景：清晨的林間空地，Mossy 坐在小溪邊",
  "Moss Glade": "苔蘚林地",
  "Pixel scene: snowy mountains reflected in a lake": "像素場景：倒映在湖中的雪山",

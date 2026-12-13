@@ -66,7 +66,7 @@
  "They’re files in a folder on your Mac, <code>~/Documents/Moss</code> unless you choose another. Choose Markdown for a note and any text editor can open it; otherwise Moss uses its own XML format. Back the folder up, or put it in iCloud Drive or Git to use it on another Mac. Your tasks are in one SQLite file in the same folder.": "ノートはMacのフォルダにあるファイルです。別の場所を選ばなければ <code>~/Documents/Moss</code> に保存されます。Markdownを選んだノートは、どのテキストエディタでも開けます。それ以外は、Moss独自のXML形式です。フォルダをバックアップしたり、iCloud DriveやGitに置いて別のMacで使ったりできます。タスクは同じフォルダの1つのSQLiteファイルに入っています。",
  "An example of the folders and files Moss keeps": "Mossが保存するフォルダとファイルの例",
  "Pick a view for your sidebar": "サイドバーの景色を選ぶ",
- "Rain on a library window, snow falling on a cabin, Kraków in the evening. There are twenty moving pixel scenes, and these are nine of them.": "図書室の窓を打つ雨、山小屋に降る雪、夕暮れのクラクフ。動くドット絵の背景は20種類あります。これはそのうちの9つです。",
+ "Rain on a library window, snow falling on a cabin, Kraków in the evening. There are thirty-four moving pixel scenes, and these are nine of them.": "図書室の窓を打つ雨、山小屋に降る雪、夕暮れのクラクフ。動くドット絵の背景は34種類あります。これはそのうちの9つです。",
  "Pixel scene: a forest clearing in the morning, with Mossy sitting by a stream": "ドット絵：朝の森の空き地と、小川のそばに座るモッシー",
  "Moss Glade": "苔の森",
  "Pixel scene: snowy mountains reflected in a lake": "ドット絵：湖に映る雪山",
