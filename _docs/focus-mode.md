@@ -2,6 +2,7 @@
 title: How to write without distractions on a Mac
 nav: Focus mode
 group: Writing
+pl: tryb-skupienia
 order: 13
 description: 'Press ⌘ . in Moss and your note fills the whole screen. The Dock, the menu bar and every other panel go away until you are finished.'
 ---

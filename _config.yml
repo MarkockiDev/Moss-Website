@@ -9,9 +9,12 @@ markdown: kramdown
 plugins: [jekyll-feed]
 collections:
   docs: { output: true, permalink: "/docs/:name/" }
+  docs_pl: { output: true, permalink: "/pl/docs/:name/" }
 defaults:
   - scope: { path: "", type: posts }
     values: { layout: post }
   - scope: { path: "", type: docs }
     values: { layout: doc, section: docs }
+  - scope: { path: "", type: docs_pl }
+    values: { layout: doc, section: docs, lang: pl }
 exclude: [POSTING.md, TRANSLATING.md, DOCS.md]

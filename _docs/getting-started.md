@@ -2,6 +2,7 @@
 title: How to install Moss on your Mac
 nav: Getting started
 group: Start here
+pl: pierwsze-kroki
 order: 1
 description: 'Download Moss, put it in Applications and write your first note. It’s free, needs no account, and takes about two minutes on a Mac with Apple silicon.'
 ---

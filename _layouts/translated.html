@@ -8,6 +8,7 @@
 {%- assign tag = 'rel="canonical" href="' | append: here -%}{%- assign html = html | replace: 'rel="canonical" href="https://markockidev.github.io/Moss-Website/', tag -%}
 {%- assign tag = 'og:url" content="' | append: here -%}{%- assign html = html | replace: 'og:url" content="https://markockidev.github.io/Moss-Website/', tag -%}
 {%- assign tag = '<html lang="' | append: page.lang -%}{%- if page.lang == "ar" -%}{%- assign tag = tag | append: '" dir="rtl' -%}{%- endif -%}{%- assign html = html | replace: '<html lang="en', tag -%}
+{%- if site.data.ui[page.data] -%}{%- assign html = html | replace: '="docs/', '="./docs/' | replace: '="qa/', '="./qa/' -%}{%- endif -%}
 {%- assign files = "images/ media/ downloads/ docs/ qa/ blog/ privacy.html terms.html style.css lang.js" | split: " " -%}
 {%- for f in files -%}{%- assign text = '="' | append: f -%}{%- assign new = '="../' | append: f -%}{%- assign html = html | replace: text, new -%}{%- endfor -%}
 {{ html | strip }}

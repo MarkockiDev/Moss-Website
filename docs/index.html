@@ -4,16 +4,6 @@ section: docs
 title: Moss docs
 heading: "Moss docs: guides to every feature of the Mac app"
 description: "Learn how to use Moss on your Mac: add your class schedule, connect Google Calendar, plan tasks, write notes and equations, and sync your files."
+pair: /pl/docs/
 ---
-<header class="bar"><span class="crumbs"><b>Docs</b></span><a class="get" href="{{ '/#download' | relative_url }}">Download Moss</a></header>
-<div class="hub">
-  <h1>Moss docs</h1>
-  <p class="lead">Short guides to everything in Moss. New here? Begin with <a href="{{ '/docs/getting-started/' | relative_url }}">Getting started</a>. For quick answers, see the <a href="{{ '/qa/' | relative_url }}">Q&amp;A</a>.</p>
-  {% assign docs = site.docs | sort: "order" %}{% assign groups = docs | map: "group" | uniq %}{% for group in groups %}<section>
-    <h2>{{ group }}</h2>
-    <ul>{% for d in docs %}{% if d.group == group %}
-      <li><a href="{{ d.url | relative_url }}">{{ d.nav }}</a><p>{{ d.description | smartify }}</p></li>{% endif %}{% endfor %}
-    </ul>
-  </section>
-  {% endfor %}
-</div>
+{% include hub.html %}

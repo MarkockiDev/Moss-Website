@@ -2,6 +2,7 @@
 title: How to see Google Calendar in your notes app
 nav: Google and iCloud calendars
 group: Your week
+pl: kalendarz-google
 order: 3
 description: 'Connect Google, iCloud or Exchange calendars to Moss through your Mac. See the events beside your notes and edit them there, with no extra sign-in.'
 ---

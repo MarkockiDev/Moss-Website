@@ -1,0 +1,55 @@
+# The words around the docs and the Q&A, in each language they're in.
+en:
+  root: ""
+  home: Moss home
+  short_home: Home
+  docs: Docs
+  qa: Q&A
+  blog: Blog
+  feedback: Feedback
+  privacy: Privacy Policy
+  terms: Terms of Service
+  questions: Questions
+  on_page: On this page
+  skip: Skip to the page
+  tagline: The notes app that knows what’s due
+  made: Made with love in Kraków, Poland
+  download: Download Moss
+  suffix: " — Moss docs"
+  breadcrumb: Breadcrumb
+  more: More guides
+  previous: Previous
+  next: Next
+  stuck: 'Still stuck? Look in the <a href="/Moss-Website/qa/">Q&amp;A</a> or ask on the <a href="https://give-feedback-to-adam.canny.io/moss">feedback board</a>.'
+  hub_title: Moss docs
+  hub_lead: 'Short guides to everything in Moss. New here? Begin with <a href="/Moss-Website/docs/getting-started/">Getting started</a>. For quick answers, see the <a href="/Moss-Website/qa/">Q&amp;A</a>.'
+  qa_title: Questions and answers about Moss
+  qa_lead: 'Moss is a free notes app for Mac with a calendar and a to-do list. These are the questions people ask most. For step-by-step help, see the <a href="/Moss-Website/docs/">docs</a>.'
+  qa_missing: 'Is your question missing? Ask it on the <a href="https://give-feedback-to-adam.canny.io/moss">feedback board</a>.'
+pl:
+  root: /pl
+  home: Strona Moss
+  short_home: Start
+  docs: Poradnik
+  qa: Pytania
+  blog: Blog
+  feedback: Opinie
+  privacy: Polityka prywatności
+  terms: Regulamin
+  questions: Pytania
+  on_page: Na tej stronie
+  skip: Przejdź do treści
+  tagline: Notatnik, który wie, co masz na kiedy
+  made: Stworzone z miłością w Krakowie
+  download: Pobierz Moss
+  suffix: " — poradnik Moss"
+  breadcrumb: Ścieżka
+  more: Więcej poradników
+  previous: Poprzedni
+  next: Następny
+  stuck: 'Nadal coś nie działa? Zajrzyj do <a href="/Moss-Website/pl/qa/">pytań i odpowiedzi</a> albo zapytaj na <a href="https://give-feedback-to-adam.canny.io/moss">tablicy opinii</a>.'
+  hub_title: Poradnik Moss
+  hub_lead: 'Krótkie poradniki do wszystkiego w Moss. Dopiero zaczynasz? Otwórz <a href="/Moss-Website/pl/docs/pierwsze-kroki/">Pierwsze kroki</a>. Szybkie odpowiedzi znajdziesz w <a href="/Moss-Website/pl/qa/">pytaniach</a>.'
+  qa_title: Pytania i odpowiedzi o Moss
+  qa_lead: 'Moss to darmowa aplikacja do notatek na Maca, z kalendarzem i listą zadań. Oto najczęstsze pytania. Instrukcje krok po kroku są w <a href="/Moss-Website/pl/docs/">poradniku</a>.'
+  qa_missing: 'Nie ma tu Twojego pytania? Zadaj je na <a href="https://give-feedback-to-adam.canny.io/moss">tablicy opinii</a>.'

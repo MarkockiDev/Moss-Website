@@ -2,6 +2,7 @@
 title: How to organise notes with folders and spaces
 nav: Folders and spaces
 group: Organise
+pl: foldery-i-przestrzenie
 order: 14
 description: 'Use folders for courses or projects and spaces to keep university, work and private notes apart. Each space has its own icon and background.'
 ---

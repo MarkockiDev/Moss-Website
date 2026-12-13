@@ -2,6 +2,7 @@
 title: How to add LaTeX equations, tables and code to notes
 nav: Tables, equations and code
 group: Writing
+pl: tabele-rownania-kod
 order: 10
 description: 'Write LaTeX equations between dollar signs, build tables, add code in over 70 languages and draw Mermaid diagrams in your notes in Moss.'
 ---

@@ -1,0 +1,13 @@
+{% assign l = page.lang | default: "en" %}{% assign t = site.data.ui[l] %}{% if l == "pl" %}{% assign docs = site.docs_pl | sort: "order" %}{% else %}{% assign docs = site.docs | sort: "order" %}{% endif %}
+<header class="bar"><span class="crumbs"><b>{{ t.docs | escape }}</b></span><span class="right">{% include switch.html %}<a class="get" href="{{ t.root | append: '/#download' | relative_url }}">{{ t.download }}</a></span></header>
+<div class="hub">
+  <h1>{{ t.hub_title }}</h1>
+  <p class="lead">{{ t.hub_lead }}</p>
+  {% assign groups = docs | map: "group" | uniq %}{% for group in groups %}<section>
+    <h2>{{ group }}</h2>
+    <ul>{% for d in docs %}{% if d.group == group %}
+      <li><a href="{{ d.url | relative_url }}">{{ d.nav }}</a><p>{{ d.description | smartify }}</p></li>{% endif %}{% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
+</div>

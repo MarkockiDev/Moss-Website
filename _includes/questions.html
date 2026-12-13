@@ -1,0 +1,19 @@
+{% assign l = page.lang | default: "en" %}{% assign t = site.data.ui[l] %}{% if l == "pl" %}{% assign qa = site.data.qa_pl %}{% else %}{% assign qa = site.data.qa %}{% endif %}
+<header class="bar"><span class="crumbs"><b>{{ t.qa | escape }}</b></span><span class="right">{% include switch.html %}<a class="get" href="{{ t.root | append: '/#download' | relative_url }}">{{ t.download }}</a></span></header>
+<article class="note qa">
+  <h1>{{ t.qa_title }}</h1>
+  <p>{{ t.qa_lead }}</p>
+  <ul class="jump">{% for g in qa %}<li><a href="#{{ g.group | slugify }}">{{ g.group }}</a></li>{% endfor %}</ul>
+  {% for g in qa %}<section>
+    <h2 id="{{ g.group | slugify }}">{{ g.group }}</h2>
+    {% for i in g.questions %}<h3 id="{{ i.q | slugify }}">{{ i.q | smartify }}</h3>
+    {{ i.a | markdownify }}{% endfor %}
+  </section>
+  {% endfor %}
+  <p class="ask">{{ t.qa_missing }}</p>
+</article>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","url":{{ page.url | absolute_url | jsonify }},"inLanguage":{{ l | jsonify }},"mainEntity":[{% for g in qa %}{% assign last = forloop.last %}{% for i in g.questions %}
+{"@type":"Question","name":{{ i.q | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ i.a | markdownify | strip_html | normalize_whitespace | jsonify }}}}{% unless last and forloop.last %},{% endunless %}{% endfor %}{% endfor %}
+]}
+</script>

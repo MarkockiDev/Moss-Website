@@ -1,13 +1,16 @@
 <!doctype html>
-<html lang="en">
+{% assign l = page.lang | default: "en" %}{% assign t = site.data.ui[l] %}{% assign pair = page.pair %}{% if page.pl %}{% assign pair = "/pl/docs/" | append: page.pl | append: "/" %}{% elsif page.en %}{% assign pair = "/docs/" | append: page.en | append: "/" %}{% endif %}{% if l == "pl" %}{% assign docs = site.docs_pl | sort: "order" %}{% assign qa = site.data.qa_pl %}{% else %}{% assign docs = site.docs | sort: "order" %}{% assign qa = site.data.qa %}{% endif %}<html lang="{{ l }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  {% assign docs = site.docs | sort: "order" %}{% assign summary = page.description | default: page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 170 %}
-  <title>{% if page.date and page.section != "docs" %}{{ page.title | append: " — Moss blog" | escape }}{% elsif page.collection == "docs" %}{{ page.title | append: " — Moss docs" | escape }}{% else %}{{ page.heading | default: page.title | escape }}{% endif %}</title>
+  {% assign summary = page.description | default: page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 170 %}
+  <title>{% if page.date and page.section != "docs" %}{{ page.title | append: " — Moss blog" | escape }}{% elsif page.layout == "doc" %}{{ page.title | append: t.suffix | escape }}{% else %}{{ page.heading | default: page.title | escape }}{% endif %}</title>
   <meta name="description" content="{{ summary | escape }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
-  <meta property="og:type" content="{% if page.layout == "post" or page.layout == "doc" %}article{% else %}website{% endif %}">
+{% if pair %}{% if l == "pl" %}{% assign en = pair %}{% assign pl = page.url %}{% else %}{% assign en = page.url %}{% assign pl = pair %}{% endif %}  <link rel="alternate" hreflang="en" href="{{ en | absolute_url }}">
+  <link rel="alternate" hreflang="pl" href="{{ pl | absolute_url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ en | absolute_url }}">
+{% endif %}  <meta property="og:type" content="{% if page.layout == "post" or page.layout == "doc" %}article{% else %}website{% endif %}">
   <meta property="og:site_name" content="Moss">
   <meta property="og:title" content="{{ page.heading | default: page.title | escape }}">
   <meta property="og:description" content="{{ summary | escape }}">
@@ -19,43 +22,44 @@
   <link rel="stylesheet" href="{{ '/blog/blog.css' | relative_url }}">
 {% include analytics.html %}</head>
 <body>
-  <a class="skip" href="#page">Skip to the page</a>
+  <a class="skip" href="#page">{{ t.skip }}</a>
   <div class="window">
     <aside class="side">
       <div class="lights" aria-hidden="true"><i></i><i></i><i></i></div>
       <nav class="site" aria-label="Moss">
-        <a class="row" href="{{ '/' | relative_url }}">{% include icons/home.svg %}<span>Moss home</span></a>
-        <a class="row" href="{{ '/docs/' | relative_url }}"{% if page.url == "/docs/" %} aria-current="page"{% elsif page.section == "docs" %} data-in{% endif %}>{% include icons/folder-open.svg %}<span>Docs</span></a>
-        <a class="row" href="{{ '/qa/' | relative_url }}"{% if page.section == "qa" %} aria-current="page"{% endif %}>{% include icons/question.svg %}<span>Q&amp;A</span></a>
+        <a class="row" href="{{ t.root | append: '/' | relative_url }}">{% include icons/home.svg %}<span data-short="{{ t.short_home }}">{{ t.home }}</span></a>
+        <a class="row" href="{{ t.root | append: '/docs/' | relative_url }}"{% if page.layout == "window" and page.section == "docs" %} aria-current="page"{% elsif page.section == "docs" %} data-in{% endif %}>{% include icons/folder-open.svg %}<span>{{ t.docs }}</span></a>
+        <a class="row" href="{{ t.root | append: '/qa/' | relative_url }}"{% if page.section == "qa" %} aria-current="page"{% endif %}>{% include icons/question.svg %}<span>{{ t.qa | escape }}</span></a>
         <a class="row" href="{{ '/blog/' | relative_url }}"{% if page.url == "/blog/" %} aria-current="page"{% elsif page.layout == "post" %} data-in{% endif %}>{% include icons/pen.svg %}<span>Blog</span></a>
-        <a class="row" href="https://give-feedback-to-adam.canny.io/moss">{% include icons/mail.svg %}<span>Feedback</span></a>
+        <a class="row" href="https://give-feedback-to-adam.canny.io/moss">{% include icons/mail.svg %}<span>{{ t.feedback }}</span></a>
       </nav>
-      {% if page.section == "docs" %}<nav class="notes" aria-label="Docs">
+      {% if page.section == "docs" %}<nav class="notes" aria-label="{{ t.docs }}" data-list>
         {% assign group = "" %}{% for d in docs %}{% if d.group != group %}{% assign group = d.group %}<p>{{ group }}</p>
         {% endif %}<a class="row" href="{{ d.url | relative_url }}"{% if d.url == page.url %} aria-current="page"{% endif %}><span>{{ d.nav }}</span></a>
         {% endfor %}
-      </nav>{% elsif page.section == "qa" %}<nav class="notes" aria-label="Questions">
-        <p>On this page</p>
-        {% for g in site.data.qa %}<a class="row" href="#{{ g.group | slugify }}"><span>{{ g.group }}</span></a>
+      </nav>{% elsif page.section == "qa" %}<nav class="notes" aria-label="{{ t.questions }}" data-list>
+        <p>{{ t.on_page }}</p>
+        {% for g in qa %}<a class="row" href="#{{ g.group | slugify }}"><span>{{ g.group }}</span></a>
         {% endfor %}
       </nav>{% else %}<nav class="notes" aria-label="Latest posts">
         <p>Blog</p>
         {% for post in site.posts limit: 12 %}<a class="row" href="{{ post.url | relative_url }}"{% if post.url == page.url %} aria-current="page"{% endif %}>{% include icons/file-text.svg %}<span>{{ post.title | smartify }}</span></a>
         {% endfor %}
       </nav>{% endif %}
-      <a class="about" href="{{ '/' | relative_url }}"><img src="{{ '/images/app-icon.png' | relative_url }}" width="40" height="40" alt=""><span><b>Moss</b>The notes app that knows what’s due</span></a>
+      <a class="about" href="{{ t.root | append: '/' | relative_url }}"><img src="{{ '/images/app-icon.png' | relative_url }}" width="40" height="40" alt=""><span><b>Moss</b>{{ t.tagline }}</span></a>
     </aside>
     <main class="page" id="page" tabindex="-1">
       {{ content }}
       <footer class="foot">
-        <a href="{{ '/' | relative_url }}">Moss home</a>
-        <a href="{{ '/docs/' | relative_url }}">Docs</a>
-        <a href="{{ '/qa/' | relative_url }}">Q&amp;A</a>
+        <a href="{{ t.root | append: '/' | relative_url }}">{{ t.home }}</a>
+        <a href="{{ t.root | append: '/docs/' | relative_url }}">{{ t.docs }}</a>
+        <a href="{{ t.root | append: '/qa/' | relative_url }}">{{ t.qa | escape }}</a>
         <a href="{{ '/blog/' | relative_url }}">Blog</a>
-        <a href="{{ '/privacy.html' | relative_url }}">Privacy Policy</a>
-        <a href="{{ '/terms.html' | relative_url }}">Terms of Service</a>
-        <a href="https://give-feedback-to-adam.canny.io/moss">Feedback</a>
-        <p>Made with love in Kraków, Poland <img src="{{ '/images/poland.svg' | relative_url }}" width="16" height="10" alt=""></p>
+        <a href="{{ '/privacy.html' | relative_url }}">{{ t.privacy }}</a>
+        <a href="{{ '/terms.html' | relative_url }}">{{ t.terms }}</a>
+        <a href="https://give-feedback-to-adam.canny.io/moss">{{ t.feedback }}</a>
+        {% if pair %}<a href="{{ pair | relative_url }}" hreflang="{% if l == "pl" %}en{% else %}pl{% endif %}" lang="{% if l == "pl" %}en{% else %}pl{% endif %}">{% if l == "pl" %}English{% else %}Polski{% endif %}</a>{% endif %}
+        <p>{{ t.made }} <img src="{{ '/images/poland.svg' | relative_url }}" width="16" height="10" alt=""></p>
       </footer>
     </main>
   </div>

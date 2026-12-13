@@ -2,6 +2,7 @@
 title: How to import notes to Moss and export them as PDF
 nav: Import and export
 group: Your files
+pl: import-i-eksport
 order: 18
 description: 'Bring notes into Moss from Obsidian, Typora or any folder of Markdown files, turn a CSV into a database, and export your notes as PDF or Markdown.'
 ---

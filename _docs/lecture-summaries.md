@@ -2,6 +2,7 @@
 title: How to turn a Wispr Flow summary into lecture notes
 nav: Wispr Flow summaries
 group: Your week
+pl: podsumowania-wykladow
 order: 7
 description: 'Copy a lecture summary from Wispr Flow and Moss lays it out as a study page with the key idea, topics, next steps and room for your own notes.'
 ---

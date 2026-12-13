@@ -2,6 +2,7 @@
 title: How to change backgrounds, themes and fonts
 nav: Backgrounds, themes and fonts
 group: Make it yours
+pl: wyglad
 order: 19
 description: 'Pick one of twenty moving pixel-art backgrounds, switch between light and dark, change the text size or use the OpenDyslexic font in your notes.'
 ---

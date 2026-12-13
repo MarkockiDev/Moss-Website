@@ -9,3 +9,6 @@
 - One guide answers one thing people search for. Say the answer in the first two sentences, then the steps.
 - Don't rename a file once it's live: links and search results point at its address.
 - Links inside start with `/Moss-Website/`. Write `{% raw %}` round any `{{ }}`.
+- **Polish:** `_docs_pl` and `_data/qa_pl.yml` say the same in Polish, at `/pl/docs/` and `/pl/qa/`. Change both languages together.
+  `pl:` in an English guide and `en:` in a Polish one name each other's files. Use the app's own Polish names for buttons
+  and menus (`src/l10n/pl.rs` in the app). The words around the pages (menu, footer, buttons) are in `_data/ui.yml`.

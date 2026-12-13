@@ -2,6 +2,7 @@
 title: How to link notes to lectures and meetings
 nav: Lecture and meeting notes
 group: Your week
+pl: notatki-z-wykladow
 order: 6
 description: 'Start a note from a class or a calendar event in Moss and the two stay connected, so you can find October’s lecture notes by going back to that day.'
 ---

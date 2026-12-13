@@ -71,11 +71,12 @@ svg { width: 17px; height: 17px; flex: none; stroke-width: 1.75; }
 .notes .row:not(:has(svg)) { min-height: 28px; padding-block: 3px; }
 .site { flex: none; }
 /* a long list runs over the darker part of the scene: frost it so it stays readable */
-.notes:not([aria-label="Latest posts"]) { margin-bottom: 10px; padding: 10px 4px; border-radius: 13px; background: rgba(255, 255, 255, .66); scrollbar-width: thin; scrollbar-color: rgba(0, 0, 0, .25) transparent; }
+.notes[data-list] { margin-bottom: 10px; padding: 10px 4px; border-radius: 13px; background: rgba(255, 255, 255, .66); scrollbar-width: thin; scrollbar-color: rgba(0, 0, 0, .25) transparent; }
 .notes .row[aria-current]:not(:has(svg)) { background: #fff; }
 
 /* ---------- docs and Q&A ---------- */
 .get { flex: none; padding: 5px 14px; border-radius: 99px; background: #2f4a22; color: #fff; font-weight: 500; text-decoration: none; } .get:hover { background: #3d5f2d; }
+.right { display: flex; align-items: center; gap: 14px; flex: none; } .switch { color: var(--soft); text-decoration: none; } .switch:hover { color: var(--ink); text-decoration: underline; }
 .doc, .qa { padding-bottom: 12px; }
 .doc h1, .qa h1 { margin-bottom: 18px; }
 .doc :is(h2, h3), .qa :is(h2, h3) { scroll-margin-top: 64px; }
@@ -122,7 +123,7 @@ svg { width: 17px; height: 17px; flex: none; stroke-width: 1.75; }
   body { background: #c9c9df; }
   .window { display: block; width: 100%; height: auto; min-height: 100vh; margin: 0; padding: 0 var(--gap) var(--gap); border-radius: 0; box-shadow: none; overflow: visible; }
   .window::before { bottom: auto; height: 190px; background-size: auto, cover; -webkit-mask: linear-gradient(#000 60%, transparent); mask: linear-gradient(#000 60%, transparent); }
-  .side { padding: 10px 4px 12px; } .side .site { display: flex; gap: 2px; overflow-x: auto; } .site svg { display: none; } .site .row { flex: 1 0 auto; justify-content: center; } .site .row span { flex: none; } .site .row:first-child span { font-size: 0; line-height: 0; } .site .row:first-child span::before { content: "Home"; font-size: 14px; line-height: 20px; } .lights, .side .notes, .about { display: none; } .row { min-height: 44px; padding: 5px 9px; } .row small { display: none; }
+  .side { padding: 10px 4px 12px; } .side .site { display: flex; gap: 2px; overflow-x: auto; } .site svg { display: none; } .site .row { flex: 1 0 auto; justify-content: center; } .site .row span { flex: none; } .site .row:first-child span { font-size: 0; line-height: 0; } .site .row:first-child span::before { content: attr(data-short); font-size: 14px; line-height: 20px; } .lights, .side .notes, .about { display: none; } .row { min-height: 44px; padding: 5px 9px; } .row small { display: none; }
   .page { overflow: visible; min-height: calc(100vh - 80px); }
   .bar { border-radius: var(--r) var(--r) 0 0; padding-left: 18px; }
   .note, .more { padding-left: 20px; padding-right: 20px; } .note { padding-top: 24px; } .note h1, .hub h1 { font-size: 30px; } .hub { padding: 20px 20px 12px; }
