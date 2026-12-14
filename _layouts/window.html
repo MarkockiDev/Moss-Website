@@ -59,6 +59,14 @@
         <a href="{{ '/terms.html' | relative_url }}">{{ t.terms }}</a>
         <a href="https://give-feedback-to-adam.canny.io/moss">{{ t.feedback }}</a>
         {% if pair %}<a href="{{ pair | relative_url }}" hreflang="{% if l == "pl" %}en{% else %}pl{% endif %}" lang="{% if l == "pl" %}en{% else %}pl{% endif %}">{% if l == "pl" %}English{% else %}Polski{% endif %}</a>{% endif %}
+        <div class="also">
+          <p>{{ t.also }}</p>
+          <a href="https://ilovebookworm.com/"><img src="{{ '/images/also/bookworm.webp' | relative_url }}" width="56" height="56" alt="" loading="lazy">BookWorm</a>
+          <a href="https://easelfocus.app/"><img src="{{ '/images/also/easel.webp' | relative_url }}" width="56" height="56" alt="" loading="lazy">Easel</a>
+          <a href="https://warashi.app/"><img src="{{ '/images/also/warashi.webp' | relative_url }}" width="56" height="56" alt="" loading="lazy">Warashi</a>
+          <a href="https://markockiadam.github.io/One-Tool/"><img src="{{ '/images/also/one-tool.webp' | relative_url }}" width="56" height="56" alt="" loading="lazy">One Tool</a>
+          <a href="https://markockiadam.com/"><img src="{{ '/images/also/adam.webp' | relative_url }}" width="56" height="56" alt="" loading="lazy">Adam</a>
+        </div>
         <p>{{ t.made }} <img src="{{ '/images/poland.svg' | relative_url }}" width="16" height="10" alt=""></p>
       </footer>
     </main>

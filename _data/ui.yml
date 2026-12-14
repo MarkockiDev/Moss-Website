@@ -13,6 +13,7 @@ en:
   on_page: On this page
   skip: Skip to the page
   tagline: The notes app that knows what’s due
+  also: Also by Adam
   made: Made with love in Kraków, Poland
   download: Download Moss
   suffix: " — Moss docs"
@@ -40,6 +41,7 @@ pl:
   on_page: Na tej stronie
   skip: Przejdź do treści
   tagline: Notatnik, który wie, co masz na kiedy
+  also: Inne projekty Adama
   made: Stworzone z miłością w Krakowie
   download: Pobierz Moss
   suffix: " — poradnik Moss"
