@@ -192,6 +192,14 @@
       <img class="shot reveal" src="images/moss-desk.webp" width="2460" height="1575" loading="lazy" alt="The Writing Desk in Moss: an essay on a sheet of paper in a typewriter, with autumn trees behind it">
     </section>
 
+    <section class="film" id="focus-film" aria-labelledby="focus-film-title">
+      <h2 id="focus-film-title" class="section-title reveal">See them both in action</h2>
+      <p class="film-note reveal">Turn the sound on to hear the typewriter.</p>
+      <figure class="reveal">
+        <video class="shot" src="media/moss-focus-modes.mp4" poster="media/moss-focus-modes.webp" width="1920" height="1080" controls muted loop playsinline preload="none" aria-label="Moss video: a note goes into Deep Focus as the background blurs, then into the Writing Desk, where it’s typed on a typewriter"></video>
+      </figure>
+    </section>
+
     <section class="feature">
       <div class="feature-copy reveal">
         <h2>Leave coursework out of your weekend</h2>
@@ -387,10 +395,10 @@
       later(1800);
       mossy.addEventListener('pointerenter', () => face('wink'));
     }
-    // The film plays, muted, while it's on screen (not for readers who prefer less motion); its controls turn the sound on.
-    const film = document.querySelector('.film video');
-    if (film && 'IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? film.play().catch(() => {}) : film.pause()), { threshold: .5 }).observe(film);
+    // Each film plays, muted, while it's on screen (not for readers who prefer less motion); its controls turn the sound on.
+    if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const films = new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? e.target.play().catch(() => {}) : e.target.pause()), { threshold: .5 });
+      document.querySelectorAll('.film video').forEach(v => films.observe(v));
     }
     // The language menu: show the language of this page, open the one that's picked.
     const lang = document.querySelector('.lang select');

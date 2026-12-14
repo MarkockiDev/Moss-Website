@@ -173,6 +173,7 @@ main { max-width: var(--wrap); margin: 0 auto; padding: 0 24px; }
 .cards { margin-top: 140px; }
 .film { margin-top: 120px; text-align: center; }
 .film figure { margin: 0; }
+.film-note { color: var(--ink-soft); margin: -20px 0 36px; }
 .film video { background: var(--moss-night); }
 .card-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .card {
