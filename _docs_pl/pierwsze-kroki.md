@@ -48,4 +48,4 @@ Gdy pojawi się nowa wersja, Moss pokaże wiadomość na dole okna i zielony prz
 
 ## Zmień język aplikacji
 
-Moss działa po polsku, angielsku, hiszpańsku, francusku, turecku, arabsku, chińsku, japońsku i koreańsku. Język zmienisz w **Ustawienia › Ogólne › Język interfejsu**. W tym poradniku podajemy polskie nazwy przycisków i menu.
+Moss działa po polsku, angielsku, hiszpańsku, francusku, włosku, turecku, arabsku, chińsku, japońsku i koreańsku. Język zmienisz w **Ustawienia › Ogólne › Język interfejsu**. W tym poradniku podajemy polskie nazwy przycisków i menu.

@@ -48,4 +48,4 @@ To check yourself, open **Settings › About**.
 
 ## Use Moss in another language
 
-Moss is in English, Polish, Spanish, French, Turkish, Arabic, Chinese, Japanese and Korean. Change it in **Settings › General › Language**.
+Moss is in English, Polish, Spanish, French, Italian, Turkish, Arabic, Chinese, Japanese and Korean. Change it in **Settings › General › Language**.

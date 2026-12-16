@@ -12,7 +12,7 @@
     - q: Czy Moss jest tylko dla studentów?
       a: Nie. Notatki, kalendarz i zadania działają tak samo dla każdego. Jeśli nie masz zajęć, zostaw plan pusty i korzystaj z kalendarza Google lub iCloud.
     - q: W jakich językach działa Moss?
-      a: Po polsku, angielsku, hiszpańsku, francusku, turecku, arabsku, chińsku, japońsku i koreańsku. Język zmienisz w Ustawienia › Ogólne › Język interfejsu. Notatki możesz pisać w dowolnym języku.
+      a: Po polsku, angielsku, hiszpańsku, francusku, włosku, turecku, arabsku, chińsku, japońsku i koreańsku. Język zmienisz w Ustawienia › Ogólne › Język interfejsu. Notatki możesz pisać w dowolnym języku.
 - group: Na początek
   questions:
     - q: Jak zainstalować Moss?
