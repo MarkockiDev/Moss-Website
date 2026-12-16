@@ -9,7 +9,7 @@ description: 'Naciśnij ⌘ . w Moss, a notatka wypełni cały ekran. Dock, pase
 
 Naciśnij <kbd>⌘</kbd> <kbd>.</kbd>, a notatka wypełni ekran. Panel boczny, karty, Dock i pasek menu znikną. Żeby wrócić, naciśnij te same klawisze albo <kbd>Esc</kbd>.
 
-![Notatka w trybie skupienia, sama na ekranie, z liczbą słów na dole](/Moss-Website/images/moss-focus.webp)
+![Notatka w trybie skupienia, sama na ekranie, z liczbą słów na dole](/images/moss-focus.webp)
 
 Możesz też kliknąć **Skupienie** u góry notatki i wybrać **Głębokie skupienie**. Za notatką widać obraz wybrany do paska bocznego, łagodnie rozmyty.
 

@@ -16,7 +16,7 @@
 - group: Na początek
   questions:
     - q: Jak zainstalować Moss?
-      a: "[Pobierz Moss](/Moss-Website/downloads/Moss.dmg), otwórz plik i przeciągnij Moss do folderu Aplikacje. Co dalej, przeczytasz w [Pierwszych krokach](/Moss-Website/pl/docs/pierwsze-kroki/)."
+      a: "[Pobierz Moss](/downloads/Moss.dmg), otwórz plik i przeciągnij Moss do folderu Aplikacje. Co dalej, przeczytasz w [Pierwszych krokach](/pl/docs/pierwsze-kroki/)."
     - q: Czy można bezpiecznie otworzyć Moss na Macu?
       a: Tak. Plik jest podpisany i sprawdzony przez Apple, więc macOS otworzy go bez ostrzeżenia, które trzeba obchodzić.
     - q: Jak zaktualizować Moss?
@@ -26,49 +26,49 @@
 - group: Kalendarz i zadania
   questions:
     - q: Czy Moss działa z Kalendarzem Google?
-      a: Tak. Dodaj konto Google na Macu w Ustawienia systemowe › Konta internetowe, a potem kliknij w planie Moss przycisk Połącz kalendarze. Możesz tam czytać i zmieniać wydarzenia. [Zobacz wszystkie kroki](/Moss-Website/pl/docs/kalendarz-google/).
+      a: Tak. Dodaj konto Google na Macu w Ustawienia systemowe › Konta internetowe, a potem kliknij w planie Moss przycisk Połącz kalendarze. Możesz tam czytać i zmieniać wydarzenia. [Zobacz wszystkie kroki](/pl/docs/kalendarz-google/).
     - q: Czy Moss działa z Kalendarzem Apple i iCloud?
       a: Tak. Moss pokazuje każdy kalendarz, który synchronizuje Twój Mac, także iCloud i Exchange. Jeśli zmienisz wydarzenie w Moss, zmieni się też w Kalendarzu Apple.
     - q: Czy mogę dodać do Moss plan zajęć ze studiów?
-      a: Tak. Każde zajęcia dodajesz raz i powtarzają się co tydzień, z salą i godzinami. Egzaminy i terminy są w tym samym widoku. [Jak dodać plan zajęć](/Moss-Website/pl/docs/plan-zajec/).
+      a: Tak. Każde zajęcia dodajesz raz i powtarzają się co tydzień, z salą i godzinami. Egzaminy i terminy są w tym samym widoku. [Jak dodać plan zajęć](/pl/docs/plan-zajec/).
     - q: Jak dodać zadanie z terminem?
-      a: Otwórz Zadania i wpisz je jednym zdaniem, na przykład „Esej piątek 17:00”. Moss sam ustawi datę i godzinę. [Więcej przykładów](/Moss-Website/pl/docs/zadania/).
+      a: Otwórz Zadania i wpisz je jednym zdaniem, na przykład „Esej piątek 17:00”. Moss sam ustawi datę i godzinę. [Więcej przykładów](/pl/docs/zadania/).
     - q: Czy Moss przypomni mi o terminach?
-      a: Tak. Dostaniesz powiadomienie o 9:00 w dniu terminu, a jeśli zadanie ma godzinę, także godzinę wcześniej. O zajęciach i egzaminach Moss przypomina 10 minut przed. Musi być wtedy włączony. [Jak zmienić przypomnienia](/Moss-Website/pl/docs/przypomnienia/).
+      a: Tak. Dostaniesz powiadomienie o 9:00 w dniu terminu, a jeśli zadanie ma godzinę, także godzinę wcześniej. O zajęciach i egzaminach Moss przypomina 10 minut przed. Musi być wtedy włączony. [Jak zmienić przypomnienia](/pl/docs/przypomnienia/).
     - q: Czy Moss może pilnować subskrypcji i okresów próbnych?
-      a: Tak. Wpisz „Netflix 13,99 miesięcznie od 3 stycznia”, a Moss policzy, ile płacisz miesięcznie i rocznie. Trzy dni przed końcem okresu próbnego dostaniesz przypomnienie. Moss nie łączy się z Twoim bankiem. [Jak działają subskrypcje](/Moss-Website/pl/docs/subskrypcje/).
+      a: Tak. Wpisz „Netflix 13,99 miesięcznie od 3 stycznia”, a Moss policzy, ile płacisz miesięcznie i rocznie. Trzy dni przed końcem okresu próbnego dostaniesz przypomnienie. Moss nie łączy się z Twoim bankiem. [Jak działają subskrypcje](/pl/docs/subskrypcje/).
 - group: Pisanie notatek
   questions:
     - q: Czy Moss obsługuje Markdown?
-      a: Tak. Możesz formatować tekst w Markdownie podczas pisania, a Moss edytuje zwykłe pliki `.md`. Ma też własny rodzaj dokumentu na to, czego Markdown nie potrafi, na przykład kolorowy tekst i kolumny. [Pisanie i formatowanie](/Moss-Website/pl/docs/pisanie/).
+      a: Tak. Możesz formatować tekst w Markdownie podczas pisania, a Moss edytuje zwykłe pliki `.md`. Ma też własny rodzaj dokumentu na to, czego Markdown nie potrafi, na przykład kolorowy tekst i kolumny. [Pisanie i formatowanie](/pl/docs/pisanie/).
     - q: Czy w Moss można pisać równania matematyczne?
-      a: Tak. Wpisz LaTeX między znakami dolara, na przykład `$a^2+b^2$`, a Moss pokaże równanie. Działa to w tekście i w tabelach. [Równania, tabele i kod](/Moss-Website/pl/docs/tabele-rownania-kod/).
+      a: Tak. Wpisz LaTeX między znakami dolara, na przykład `$a^2+b^2$`, a Moss pokaże równanie. Działa to w tekście i w tabelach. [Równania, tabele i kod](/pl/docs/tabele-rownania-kod/).
     - q: Czy mogę połączyć notatkę z wykładem lub spotkaniem?
-      a: Tak. Kliknij wykład lub wydarzenie w planie i wybierz Nowa notatka. Później wróć do tego dnia, żeby ją znaleźć. [Jak działają połączone notatki](/Moss-Website/pl/docs/notatki-z-wykladow/).
+      a: Tak. Kliknij wykład lub wydarzenie w planie i wybierz Nowa notatka. Później wróć do tego dnia, żeby ją znaleźć. [Jak działają połączone notatki](/pl/docs/notatki-z-wykladow/).
     - q: Czy Moss nagrywa lub spisuje wykłady?
-      a: Nie. Jeśli jednak nagrywasz wykład w Wispr Flow, Moss zmieni skopiowane podsumowanie w uporządkowaną stronę notatek. [Jak zrobić podsumowanie wykładu](/Moss-Website/pl/docs/podsumowania-wykladow/).
+      a: Nie. Jeśli jednak nagrywasz wykład w Wispr Flow, Moss zmieni skopiowane podsumowanie w uporządkowaną stronę notatek. [Jak zrobić podsumowanie wykładu](/pl/docs/podsumowania-wykladow/).
     - q: Czy w Moss można rysować?
-      a: Tak, na tablicy z kształtami, strzałkami, karteczkami i odręcznymi liniami. Tablice używają formatu Excalidraw, więc otworzysz je też na excalidraw.com. [Jak działają tablice](/Moss-Website/pl/docs/tablice/).
+      a: Tak, na tablicy z kształtami, strzałkami, karteczkami i odręcznymi liniami. Tablice używają formatu Excalidraw, więc otworzysz je też na excalidraw.com. [Jak działają tablice](/pl/docs/tablice/).
     - q: Czy jest tryb pisania bez rozpraszania?
-      a: Tak. Naciśnij ⌘ ., a notatka wypełni cały ekran, bez Docka i paska menu. Inne aplikacje i strony nie są blokowane. [Więcej o trybie skupienia](/Moss-Website/pl/docs/tryb-skupienia/).
+      a: Tak. Naciśnij ⌘ ., a notatka wypełni cały ekran, bez Docka i paska menu. Inne aplikacje i strony nie są blokowane. [Więcej o trybie skupienia](/pl/docs/tryb-skupienia/).
     - q: Czy jest czcionka dla osób z dysleksją?
       a: Tak. Moss ma wbudowaną czcionkę OpenDyslexic. Możesz używać jej w notatkach, w reszcie aplikacji albo w obu miejscach. Wybierzesz ją w Ustawienia › Wygląd.
 - group: Pliki i synchronizacja
   questions:
     - q: Gdzie Moss zapisuje notatki?
-      a: W `~/Documents/Moss` na Twoim Macu, chyba że wybierzesz inny folder. Każda notatka to plik, a foldery w panelu bocznym to foldery na dysku. [Co jest w folderze](/Moss-Website/pl/docs/pliki-i-synchronizacja/).
+      a: W `~/Documents/Moss` na Twoim Macu, chyba że wybierzesz inny folder. Każda notatka to plik, a foldery w panelu bocznym to foldery na dysku. [Co jest w folderze](/pl/docs/pliki-i-synchronizacja/).
     - q: Czy mogę synchronizować notatki między dwoma Macami?
-      a: Tak, przez usługę, z której już korzystasz. Moss nie ma własnej synchronizacji, więc umieść folder z notatkami w iCloud Drive, Dropboxie lub Git i otwórz go na obu Macach. [Jak to ustawić](/Moss-Website/pl/docs/pliki-i-synchronizacja/).
+      a: Tak, przez usługę, z której już korzystasz. Moss nie ma własnej synchronizacji, więc umieść folder z notatkami w iCloud Drive, Dropboxie lub Git i otwórz go na obu Macach. [Jak to ustawić](/pl/docs/pliki-i-synchronizacja/).
     - q: Czy Moss działa bez internetu?
       a: Tak. Bez internetu możesz czytać, pisać i przeszukiwać notatki. Jest potrzebny tylko do pobierania aktualizacji, wczytywania obrazów ze stron i synchronizacji kalendarzy przez Maca.
     - q: Jak odzyskać usuniętą notatkę?
       a: Otwórz Ustawienia › Kosz i ją przywróć. Usunięte notatki czekają tam 30 dni. Żeby cofnąć zmianę w samej notatce, otwórz jej historię wersji z menu ⋯.
     - q: Czy mogę przenieść notatki z Moss gdzie indziej?
-      a: Tak. Już są plikami na Twoim Macu. Notatki Markdown otworzy każdy edytor tekstu, a każdą notatkę możesz wyeksportować jako Markdown lub PDF. [Import i eksport](/Moss-Website/pl/docs/import-i-eksport/).
+      a: Tak. Już są plikami na Twoim Macu. Notatki Markdown otworzy każdy edytor tekstu, a każdą notatkę możesz wyeksportować jako Markdown lub PDF. [Import i eksport](/pl/docs/import-i-eksport/).
 - group: Inne aplikacje
   questions:
     - q: Czy mogę używać Moss z vaultem Obsidiana?
-      a: Tak. Moss otworzy vault tam, gdzie jest, więc obie aplikacje edytują te same pliki Markdown. Wtyczki Obsidiana nie działają w Moss. [Jak używać obu](/Moss-Website/pl/docs/obsidian/).
+      a: Tak. Moss otworzy vault tam, gdzie jest, więc obie aplikacje edytują te same pliki Markdown. Wtyczki Obsidiana nie działają w Moss. [Jak używać obu](/pl/docs/obsidian/).
     - q: Czym Moss różni się od Obsidiana?
       a: Moss ma wbudowany kalendarz, plan zajęć, zadania i przypomnienia, więc nie trzeba konfigurować wtyczek. Obsidian ma aplikacje na telefon i bardzo duży wybór wtyczek. Obie aplikacje trzymają pliki Markdown na Twoim komputerze i mogą korzystać z tego samego folderu.
     - q: Czym Moss różni się od Notion?
@@ -76,15 +76,15 @@
     - q: Czym Moss różni się od Notatek Apple?
       a: Moss pokazuje kalendarz i zadania obok notatek, a każdą notatkę zapisuje jako plik, który otworzysz gdzie indziej. Jeśli piszesz głównie na iPhonie, lepsze będą Notatki Apple, bo Moss nie ma aplikacji na telefon.
     - q: Czy mogę zaimportować notatki z Notion lub Notatek Apple?
-      a: Nie bezpośrednio. Wyeksportuj je jako pliki Markdown, jeśli aplikacja na to pozwala, a potem zaimportuj folder do Moss. Bezpośrednio Moss importuje z Obsidiana, Typory i SiYuan. [Jak importować notatki](/Moss-Website/pl/docs/import-i-eksport/).
+      a: Nie bezpośrednio. Wyeksportuj je jako pliki Markdown, jeśli aplikacja na to pozwala, a potem zaimportuj folder do Moss. Bezpośrednio Moss importuje z Obsidiana, Typory i SiYuan. [Jak importować notatki](/pl/docs/import-i-eksport/).
     - q: Czy mogę używać Moss z Claude Code lub Codex?
-      a: Tak. Moss ma polecenie `moss`, dzięki któremu agent AI może czytać, przeszukiwać i pisać notatki. Jest wyłączone, dopóki nie skonfigurujesz go w Ustawienia › Agent. [Jak je skonfigurować](/Moss-Website/pl/docs/agenci-ai/).
+      a: Tak. Moss ma polecenie `moss`, dzięki któremu agent AI może czytać, przeszukiwać i pisać notatki. Jest wyłączone, dopóki nie skonfigurujesz go w Ustawienia › Agent. [Jak je skonfigurować](/pl/docs/agenci-ai/).
 - group: Prywatność i pomoc
   questions:
     - q: Czy ktoś inny może czytać moje notatki?
       a: My nie. Notatki zostają na Twoim Macu i nigdy nie są do nas wysyłane. Jeśli umieścisz folder w usłudze takiej jak iCloud Drive, ona też będzie je przechowywać.
     - q: Czy Moss zbiera jakieś dane?
-      a: Tak, anonimowe statystyki użycia. Obejmują to, z których funkcji i stron korzystasz i jak długo, ale nigdy notatki, tytuły, nazwy plików ani kalendarz. Wszystko, razem ze sposobem wyłączenia, opisuje [Polityka prywatności](/Moss-Website/privacy.html) (po angielsku).
+      a: Tak, anonimowe statystyki użycia. Obejmują to, z których funkcji i stron korzystasz i jak długo, ale nigdy notatki, tytuły, nazwy plików ani kalendarz. Wszystko, razem ze sposobem wyłączenia, opisuje [Polityka prywatności](/privacy.html) (po angielsku).
     - q: Czy Moss używa AI albo uczy je na moich notatkach?
       a: Nie. Moss nie ma własnej AI i nigdzie nie wysyła notatek. Jeśli samodzielnie podłączysz agenta AI, notatki, które przeczyta, trafią do firmy, która go prowadzi.
     - q: Jak zgłosić błąd lub poprosić o funkcję?

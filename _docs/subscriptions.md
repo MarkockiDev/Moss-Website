@@ -9,7 +9,7 @@ description: 'Type “Netflix 13.99 monthly on the 3rd” and Moss shows what yo
 
 Open **Subscriptions** in Moss and type what you pay for in one line. Moss adds up the cost, shows what renews next and reminds you before a free trial turns into a payment. It doesn't connect to your bank.
 
-![Subscriptions in Moss with the cost and the renewals, and a free trial marked in red](/Moss-Website/images/moss-subscriptions.webp)
+![Subscriptions in Moss with the cost and the renewals, and a free trial marked in red](/images/moss-subscriptions.webp)
 
 ## Add a subscription
 

@@ -9,7 +9,7 @@ description: 'Type “Essay friday 5pm” and Moss sets the date and time. One t
 
 Open **Tasks**, type what you have to do with a day or time at the end, and press Enter. "Essay friday 5pm" becomes a task called Essay, due on Friday at 17:00.
 
-![The task list in Moss, grouped into overdue, today, tomorrow and later, each task with a countdown](/Moss-Website/images/moss-tasks.webp)
+![The task list in Moss, grouped into overdue, today, tomorrow and later, each task with a countdown](/images/moss-tasks.webp)
 
 ## Dates and times you can type
 
@@ -35,7 +35,7 @@ Tasks are grouped by when they're due: Overdue, Today, Tomorrow, Next 7 days, La
 - **A folder:** the task also shows at the top of that folder's page, above its notes. This is how you see everything left to do for one course.
 - **A class or an event:** the task shows on that class's card in the schedule.
 
-![A course folder in Moss with its open tasks listed above the notes](/Moss-Website/images/moss-folders.webp)
+![A course folder in Moss with its open tasks listed above the notes](/images/moss-folders.webp)
 
 ## Tasks and to-dos in a note
 
@@ -43,7 +43,7 @@ A task has a place in the Tasks list and can have a due date. A to-do is a check
 
 ## Get a reminder
 
-Moss can notify you on the morning a task is due, and again an hour before if it has a time. See [Reminders](/Moss-Website/docs/reminders/).
+Moss can notify you on the morning a task is due, and again an hour before if it has a time. See [Reminders](/docs/reminders/).
 
 ## Where tasks are kept
 

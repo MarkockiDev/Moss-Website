@@ -18,7 +18,7 @@ Moss importuje pliki Markdown, całe foldery, pliki CSV i notatki z kilku innych
 | Obsidian, Typora lub SiYuan | **Plik › Importuj z innej aplikacji…** |
 | Plik CSV lub TSV | **Importuj › Nowa baza danych z CSV…** w menu pod plusem folderu |
 
-Import tworzy kopię i nie rusza oryginałów. Żeby używać folderu tam, gdzie jest, [dodaj go do panelu bocznego](/Moss-Website/pl/docs/foldery-i-przestrzenie/).
+Import tworzy kopię i nie rusza oryginałów. Żeby używać folderu tam, gdzie jest, [dodaj go do panelu bocznego](/pl/docs/foldery-i-przestrzenie/).
 
 ## Przenieś notatki z Notion, Notatek Apple lub innej aplikacji
 
@@ -34,4 +34,4 @@ Kliknij notatkę w panelu bocznym prawym przyciskiem, wybierz **Pobierz jako** i
 
 ## Co, jeśli przestanę używać Moss?
 
-Twoje notatki już są plikami na Macu, więc nie musisz ich eksportować. Notatki Markdown otworzy każdy edytor tekstu. Dokumenty Moss wyeksportuj wcześniej do Markdowna, jeśli chcesz czytać je w innej aplikacji. Zobacz [Pliki, synchronizacja i kopia](/Moss-Website/pl/docs/pliki-i-synchronizacja/).
+Twoje notatki już są plikami na Macu, więc nie musisz ich eksportować. Notatki Markdown otworzy każdy edytor tekstu. Dokumenty Moss wyeksportuj wcześniej do Markdowna, jeśli chcesz czytać je w innej aplikacji. Zobacz [Pliki, synchronizacja i kopia](/pl/docs/pliki-i-synchronizacja/).

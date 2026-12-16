@@ -17,7 +17,7 @@ I added a calendar, tasks, a subscription tracker, reminders, twenty new backgro
 
 ### My calendar moved in
 
-![The week in Moss, with classes, deadlines and calendar events](/Moss-Website/images/moss-week.webp)
+![The week in Moss, with classes, deadlines and calendar events](/images/moss-week.webp)
 
 Moss has a full schedule now. You add a class once and it comes back every week, next to your exams, deadlines and everything from your iCloud or Google calendar. You can edit those events in Moss too.
 
@@ -25,7 +25,7 @@ Start a note from a lecture or a meeting and the two stay linked, so you can fin
 
 ### Then my tasks
 
-![Tasks in Moss, grouped by when they are due](/Moss-Website/images/moss-tasks.webp)
+![Tasks in Moss, grouped by when they are due](/images/moss-tasks.webp)
 
 Everything I have to do is in one list, sorted by when it's due. Type "Essay friday 5pm" and Moss works out the date. You can keep a task with a folder, a class or an event, and it shows up there too.
 
@@ -33,13 +33,13 @@ Moss also reminds you. You get a notification before a class, exam or event star
 
 ### And a subscription tracker
 
-![Subscriptions in Moss, with a free trial about to end](/Moss-Website/images/moss-subscriptions.webp)
+![Subscriptions in Moss, with a free trial about to end](/images/moss-subscriptions.webp)
 
 Type "Netflix 13.99 monthly on the 3rd" and Moss keeps track of it. You can see what you pay each month and what renews next. It tells you two days before a renewal and three days before a free trial ends, so there's time to cancel. It doesn't connect to your bank.
 
 ### I wanted fewer distractions
 
-![A note in Deep Focus, alone on the screen](/Moss-Website/images/moss-focus.webp)
+![A note in Deep Focus, alone on the screen](/images/moss-focus.webp)
 
 In Deep Focus your note fills the whole screen and everything else goes away.
 
@@ -47,7 +47,7 @@ When you need another note while you're writing, search can open it right beside
 
 ### And I wanted it to look nice
 
-![Choosing a pixel scene in Moss](/Moss-Website/images/moss-scenes.webp)
+![Choosing a pixel scene in Moss](/images/moss-scenes.webp)
 
 I added twenty pixel-art scenes to put behind your notes. There's Kraków, Tokyo, a library in the rain and a forest clearing where Mossy lives. Your note floats on top like a sheet of paper.
 
@@ -65,7 +65,7 @@ I added twenty pixel-art scenes to put behind your notes. There's Kraków, Tokyo
 
 ## Try it
 
-All of this is in Moss 0.3.0, which you can [download now](/Moss-Website/#download). It's free, and you don't need an account.
+All of this is in Moss 0.3.0, which you can [download now](/#download). It's free, and you don't need an account.
 
 I made Moss for myself, but I hope it's useful to you too. If something is missing or annoying, tell me on the [feedback board](https://give-feedback-to-adam.canny.io/moss).
 

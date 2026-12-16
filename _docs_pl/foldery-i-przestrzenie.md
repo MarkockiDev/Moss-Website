@@ -9,7 +9,7 @@ description: 'Używaj folderów na przedmioty, projekty i całą resztę. Nadawa
 
 W folderach są notatki: osobny na każdy przedmiot, projekt czy część życia. Wszystkie widać w panelu bocznym i na ekranie startowym.
 
-![Folder przedmiotu w Moss z otwartymi zadaniami nad notatkami](/Moss-Website/images/moss-folders.webp)
+![Folder przedmiotu w Moss z otwartymi zadaniami nad notatkami](/images/moss-folders.webp)
 
 ## Foldery
 

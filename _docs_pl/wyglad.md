@@ -9,7 +9,7 @@ description: 'Wybierz jedno z 34 ruchomych pikselowych teł, przełącz jasny i 
 
 Wszystko, co dotyczy wyglądu Moss, jest w **Ustawienia › Wygląd**. Zmienisz tam tło, kolory, styl strony, rozmiar tekstu i czcionkę.
 
-![Wybór pikselowego tła w Moss](/Moss-Website/images/moss-scenes.webp)
+![Wybór pikselowego tła w Moss](/images/moss-scenes.webp)
 
 ## Tła
 

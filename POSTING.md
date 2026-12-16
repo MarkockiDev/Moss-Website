@@ -9,7 +9,7 @@ Each post is one Markdown file in `_posts`, named `YYYY-MM-DD-short-title.md`:
 
     Write here. `## Heading`, `- [ ] to-do`, `> quote`, links and tables all work.
 
-    ![What the picture shows](/Moss-Website/images/blog/picture.webp)
+    ![What the picture shows](/images/blog/picture.webp)
 
 - **With Claude:** "write a blog post about …" in this project; it goes live when pushed.
 - **On GitHub:** open `_posts`, Add file › Create new file, paste the lines above, commit. It's live in about a minute.

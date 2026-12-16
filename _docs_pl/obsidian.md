@@ -22,7 +22,7 @@ Jeśli wolisz pracować na kopii i nie ruszać vaulta, wybierz **Plik › Import
 - **Obrazy:** załączniki trafiają do folderu ustawionego w Obsidianie.
 - **Front matter:** widać go jako właściwości pod tytułem.
 - **Nowe notatki:** w vaulcie <kbd>⌘</kbd> <kbd>N</kbd> tworzy plik Markdown.
-- **Równania i diagramy Mermaid:** Moss też je rysuje. Główne skróty LaTeX Suite są już [wbudowane](/Moss-Website/pl/docs/tabele-rownania-kod/).
+- **Równania i diagramy Mermaid:** Moss też je rysuje. Główne skróty LaTeX Suite są już [wbudowane](/pl/docs/tabele-rownania-kod/).
 
 Moss zapisuje na nowo tylko te fragmenty pliku, które zmienisz. Reszta zostaje dokładnie taka, jaka była.
 

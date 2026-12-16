@@ -39,5 +39,5 @@
   var from = document.referrer && new URL(document.referrer).host;
   if (from && from !== location.host && !/[?&]from=/.test(q)) q += (q ? '&' : '?') + 'from=' + encodeURIComponent(from);
   root.style.visibility = 'hidden';
-  location.replace('/Moss-Website/' + to + '/' + q + location.hash);
+  location.replace('/' + to + '/' + q + location.hash);
 })();

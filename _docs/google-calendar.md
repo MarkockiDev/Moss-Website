@@ -42,4 +42,4 @@ The list of calendars beside the schedule lets you show or hide each one.
 
 ## Is my calendar sent anywhere?
 
-Moss reads your calendars on your Mac and doesn't send them to us. The [Privacy Policy](/Moss-Website/privacy.html) has the details.
+Moss reads your calendars on your Mac and doesn't send them to us. The [Privacy Policy](/privacy.html) has the details.

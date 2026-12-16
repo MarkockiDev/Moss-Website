@@ -4,9 +4,9 @@
   {%- assign text = pair[0] | prepend: ">" | append: "<" -%}{%- assign new = pair[1] | prepend: ">" | append: "<" -%}{%- assign html = html | replace: text, new -%}
   {%- assign text = pair[0] | prepend: '="' | append: '"' -%}{%- assign new = pair[1] | prepend: '="' | append: '"' -%}{%- assign html = html | replace: text, new -%}
 {%- endfor -%}
-{%- assign here = "https://markockidev.github.io/Moss-Website/" | append: page.data | append: "/" -%}
-{%- assign tag = 'rel="canonical" href="' | append: here -%}{%- assign html = html | replace: 'rel="canonical" href="https://markockidev.github.io/Moss-Website/', tag -%}
-{%- assign tag = 'og:url" content="' | append: here -%}{%- assign html = html | replace: 'og:url" content="https://markockidev.github.io/Moss-Website/', tag -%}
+{%- assign here = "https://writemoss.com/" | append: page.data | append: "/" -%}
+{%- assign tag = 'rel="canonical" href="' | append: here -%}{%- assign html = html | replace: 'rel="canonical" href="https://writemoss.com/', tag -%}
+{%- assign tag = 'og:url" content="' | append: here -%}{%- assign html = html | replace: 'og:url" content="https://writemoss.com/', tag -%}
 {%- assign tag = '<html lang="' | append: page.lang -%}{%- if page.lang == "ar" -%}{%- assign tag = tag | append: '" dir="rtl' -%}{%- endif -%}{%- assign html = html | replace: '<html lang="en', tag -%}
 {%- if site.data.ui[page.data] -%}{%- assign html = html | replace: '="docs/', '="./docs/' | replace: '="qa/', '="./qa/' -%}{%- endif -%}
 {%- assign files = "images/ media/ downloads/ docs/ qa/ blog/ privacy.html terms.html style.css lang.js" | split: " " -%}

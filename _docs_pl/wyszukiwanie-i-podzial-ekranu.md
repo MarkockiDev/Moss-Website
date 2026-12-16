@@ -9,7 +9,7 @@ description: 'Naciśnij ⌘ J, żeby przeszukać wszystkie notatki na Macu, a po
 
 Naciśnij <kbd>⌘</kbd> <kbd>J</kbd>, żeby przeszukać wszystkie notatki. Naciśnij <kbd>↵</kbd>, żeby otworzyć wynik, albo <kbd>⌘</kbd> <kbd>↵</kbd>, żeby otworzyć go obok notatki, w której jesteś.
 
-![Dwie notatki obok siebie w Moss: po lewej wykład, po prawej zestaw zadań](/Moss-Website/images/moss-split.webp)
+![Dwie notatki obok siebie w Moss: po lewej wykład, po prawej zestaw zadań](/images/moss-split.webp)
 
 ## Przeszukaj notatki
 

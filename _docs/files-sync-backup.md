@@ -48,7 +48,7 @@ Syncing isn't a backup, because a deletion syncs too. Time Machine backs up the 
 
 1. Quit Moss on the old Mac.
 2. Copy the whole notes folder to the same place on the new one.
-3. [Install Moss](/Moss-Website/docs/getting-started/) there and open it.
+3. [Install Moss](/docs/getting-started/) there and open it.
 
 ## Get something back
 

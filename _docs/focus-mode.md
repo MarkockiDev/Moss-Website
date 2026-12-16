@@ -9,7 +9,7 @@ description: 'Press ⌘ . in Moss and your note fills the whole screen. The Dock
 
 Press <kbd>⌘</kbd> <kbd>.</kbd> and your note fills the screen. The sidebar, the tabs, the Dock and the menu bar go away. Press the same keys or <kbd>Esc</kbd> to come back.
 
-![A note in Focus mode, alone on the screen with the word count at the bottom](/Moss-Website/images/moss-focus.webp)
+![A note in Focus mode, alone on the screen with the word count at the bottom](/images/moss-focus.webp)
 
 You can also click **Focus** at the top of a note and pick **Deep Focus**. Behind the note is the picture you chose for the sidebar, softly out of focus.
 

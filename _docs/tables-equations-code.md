@@ -52,7 +52,7 @@ Press <kbd>⌘</kbd> <kbd>⌥</kbd> <kbd>A</kbd> for a 3 × 3 table, or type `/t
 - **Merge cells:** select them and use the toolbar.
 - **Continue a series:** drag the small square at the corner of the selection. Numbers, weekdays and months carry on.
 
-If you need sorting, filters and dates, use a [database](/Moss-Website/docs/databases/) instead.
+If you need sorting, filters and dates, use a [database](/docs/databases/) instead.
 
 ## Code
 
@@ -71,4 +71,4 @@ flowchart LR
   B -- No --> A
 ```
 
-Moss draws 13 kinds, including flowcharts, sequence diagrams, Gantt charts, mind maps and timelines. If you'd rather draw by hand, use a [whiteboard](/Moss-Website/docs/whiteboards/).
+Moss draws 13 kinds, including flowcharts, sequence diagrams, Gantt charts, mind maps and timelines. If you'd rather draw by hand, use a [whiteboard](/docs/whiteboards/).

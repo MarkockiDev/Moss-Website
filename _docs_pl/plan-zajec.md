@@ -9,7 +9,7 @@ description: 'Wpisz plan zajęć ze studiów lub szkoły raz, a będzie wracał 
 
 W Moss wpisujesz zajęcia raz i wracają co tydzień. Plan widzisz razem z egzaminami, terminami i kalendarzami, które Twój Mac już synchronizuje.
 
-![Widok tygodnia w Moss: zajęcia w kolorach, terminy u góry, a z boku najbliższe zajęcia](/Moss-Website/images/moss-week.webp)
+![Widok tygodnia w Moss: zajęcia w kolorach, terminy u góry, a z boku najbliższe zajęcia](/images/moss-week.webp)
 
 ## Dodaj zajęcia
 
@@ -36,8 +36,8 @@ Zrób w panelu bocznym folder dla każdego przedmiotu i nadaj mu kolor. Ten sam 
 - **Panel boczny** pokazuje, co będzie dalej i ile zostało czasu. Termin robi się czerwony, gdy zostało mniej niż 24 godziny.
 - **Dzień** i **Tydzień** u góry planu zmieniają to, ile widzisz naraz.
 
-Moss może też przypomnieć Ci o zajęciach, zanim się zaczną. Zobacz [Przypomnienia](/Moss-Website/pl/docs/przypomnienia/).
+Moss może też przypomnieć Ci o zajęciach, zanim się zaczną. Zobacz [Przypomnienia](/pl/docs/przypomnienia/).
 
 ## Rób notatki z każdego wykładu
 
-Kliknij zajęcia w planie, żeby zrobić do nich notatkę albo podpiąć taką, którą już masz. Później znajdziesz ją, wracając do tego dnia. Zobacz [Notatki z wykładów](/Moss-Website/pl/docs/notatki-z-wykladow/).
+Kliknij zajęcia w planie, żeby zrobić do nich notatkę albo podpiąć taką, którą już masz. Później znajdziesz ją, wracając do tego dnia. Zobacz [Notatki z wykładów](/pl/docs/notatki-z-wykladow/).

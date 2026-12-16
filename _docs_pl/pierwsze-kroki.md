@@ -18,7 +18,7 @@ Nie ma jeszcze wersji na Windowsa, Linuksa, iPhone'a ani iPada. Wersje na Window
 
 ## Zainstaluj Moss
 
-1. [Pobierz Moss](/Moss-Website/downloads/Moss.dmg).
+1. [Pobierz Moss](/downloads/Moss.dmg).
 2. Otwórz pobrany plik i przeciągnij Moss do folderu Aplikacje.
 3. Otwórz Moss z Aplikacji.
 
@@ -26,7 +26,7 @@ Plik jest podpisany i sprawdzony przez Apple, więc otworzy się bez ostrzeżeni
 
 ## Wybierz miejsce na notatki
 
-Przy pierwszym uruchomieniu Moss zapyta, gdzie trzymać notatki. Domyślnie jest to `~/Documents/Moss`, czyli folder Moss w Dokumentach. Możesz też wskazać folder, który już masz, na przykład [vault Obsidiana](/Moss-Website/pl/docs/obsidian/). Moss będzie z niego korzystać tam, gdzie jest.
+Przy pierwszym uruchomieniu Moss zapyta, gdzie trzymać notatki. Domyślnie jest to `~/Documents/Moss`, czyli folder Moss w Dokumentach. Możesz też wskazać folder, który już masz, na przykład [vault Obsidiana](/pl/docs/obsidian/). Moss będzie z niego korzystać tam, gdzie jest.
 
 Na tych samych ekranach przeniesiesz notatki z innej aplikacji i wybierzesz tło. Żeby zobaczyć je ponownie, naciśnij <kbd>⌘</kbd> <kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>O</kbd>.
 
@@ -34,8 +34,8 @@ Na tych samych ekranach przeniesiesz notatki z innej aplikacji i wybierzesz tło
 
 1. Naciśnij <kbd>⌘</kbd> <kbd>N</kbd>, żeby utworzyć notatkę, i nadaj jej tytuł.
 2. Wpisz `/` w pustym wierszu, żeby zobaczyć wszystko, co możesz wstawić.
-3. Otwórz **Zadania** w panelu bocznym i wpisz „Esej piątek 17:00”. Moss sam ustali datę. [Więcej o zadaniach](/Moss-Website/pl/docs/zadania/).
-4. Otwórz **Plan** i wybierz **Połącz kalendarze**, żeby zobaczyć [wydarzenia z Google i iCloud](/Moss-Website/pl/docs/kalendarz-google/).
+3. Otwórz **Zadania** w panelu bocznym i wpisz „Esej piątek 17:00”. Moss sam ustali datę. [Więcej o zadaniach](/pl/docs/zadania/).
+4. Otwórz **Plan** i wybierz **Połącz kalendarze**, żeby zobaczyć [wydarzenia z Google i iCloud](/pl/docs/kalendarz-google/).
 5. Naciśnij <kbd>⌘</kbd> <kbd>J</kbd>, żeby przeszukać notatki.
 
 Zmiany zapisują się same, chwilę po tym, jak przestaniesz pisać.

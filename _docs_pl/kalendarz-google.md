@@ -42,4 +42,4 @@ Na liście kalendarzy obok planu możesz pokazać albo ukryć każdy z nich.
 
 ## Czy mój kalendarz jest gdzieś wysyłany?
 
-Moss czyta kalendarze na Twoim Macu i nam ich nie wysyła. Szczegóły są w [Polityce prywatności](/Moss-Website/privacy.html) (po angielsku).
+Moss czyta kalendarze na Twoim Macu i nam ich nie wysyła. Szczegóły są w [Polityce prywatności](/privacy.html) (po angielsku).

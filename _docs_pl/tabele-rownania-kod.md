@@ -52,7 +52,7 @@ Naciśnij <kbd>⌘</kbd> <kbd>⌥</kbd> <kbd>A</kbd>, żeby wstawić tabelę 3 �
 - **Scal komórki:** zaznacz je i użyj paska narzędzi.
 - **Kontynuuj serię:** przeciągnij mały kwadrat w rogu zaznaczenia. Liczby, dni tygodnia i miesiące ułożą się dalej same.
 
-Jeśli potrzebujesz sortowania, filtrów i dat, użyj [bazy danych](/Moss-Website/pl/docs/bazy-danych/).
+Jeśli potrzebujesz sortowania, filtrów i dat, użyj [bazy danych](/pl/docs/bazy-danych/).
 
 ## Kod
 
@@ -71,4 +71,4 @@ flowchart LR
   B -- Nie --> A
 ```
 
-Moss rysuje 13 rodzajów, w tym schematy blokowe, diagramy sekwencji, wykresy Gantta, mapy myśli i osie czasu. Jeśli wolisz rysować ręcznie, użyj [tablicy](/Moss-Website/pl/docs/tablice/).
+Moss rysuje 13 rodzajów, w tym schematy blokowe, diagramy sekwencji, wykresy Gantta, mapy myśli i osie czasu. Jeśli wolisz rysować ręcznie, użyj [tablicy](/pl/docs/tablice/).

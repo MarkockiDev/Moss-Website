@@ -69,4 +69,4 @@ Naciśnij w Moss <kbd>⌘</kbd> <kbd>/</kbd>, żeby zobaczyć wszystkie skróty.
 | Powrót do edycji | <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>E</kbd> |
 | Tryb Vim | <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>J</kbd> |
 
-Tablice mają [własne klawisze](/Moss-Website/pl/docs/tablice/).
+Tablice mają [własne klawisze](/pl/docs/tablice/).

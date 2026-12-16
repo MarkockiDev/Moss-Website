@@ -9,7 +9,7 @@ description: 'Wpisz „Esej piątek 17:00”, a Moss ustali datę i godzinę. Je
 
 Otwórz **Zadania**, wpisz, co masz zrobić, na końcu dodaj dzień lub godzinę i naciśnij Enter. „Esej piątek 17:00” zmieni się w zadanie Esej z terminem w piątek o 17:00.
 
-![Lista zadań w Moss z podziałem na zaległe, dzisiejsze, jutrzejsze i późniejsze, każde z odliczaniem](/Moss-Website/images/moss-tasks.webp)
+![Lista zadań w Moss z podziałem na zaległe, dzisiejsze, jutrzejsze i późniejsze, każde z odliczaniem](/images/moss-tasks.webp)
 
 ## Jakie daty i godziny możesz wpisać
 
@@ -35,7 +35,7 @@ Zadania są pogrupowane według terminu: Po terminie, Dziś, Jutro, Następne 7 
 - **Z folderem:** zadanie widać też u góry strony folderu, nad notatkami. Tak zobaczysz wszystko, co zostało do zrobienia z jednego przedmiotu.
 - **Z zajęciami lub wydarzeniem:** zadanie widać na karcie tych zajęć w planie.
 
-![Folder przedmiotu w Moss z otwartymi zadaniami nad notatkami](/Moss-Website/images/moss-folders.webp)
+![Folder przedmiotu w Moss z otwartymi zadaniami nad notatkami](/images/moss-folders.webp)
 
 ## Zadanie a rzecz do zrobienia w notatce
 
@@ -43,7 +43,7 @@ Zadanie ma swoje miejsce na liście zadań i może mieć termin. Rzecz do zrobie
 
 ## Ustaw przypomnienie
 
-Moss może powiadomić Cię rano w dniu terminu, a jeśli zadanie ma godzinę, także godzinę przed. Zobacz [Przypomnienia](/Moss-Website/pl/docs/przypomnienia/).
+Moss może powiadomić Cię rano w dniu terminu, a jeśli zadanie ma godzinę, także godzinę przed. Zobacz [Przypomnienia](/pl/docs/przypomnienia/).
 
 ## Gdzie są zadania
 

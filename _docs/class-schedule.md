@@ -9,7 +9,7 @@ description: 'Put your university or school timetable in Moss once and it repeat
 
 In Moss you enter a class once and it comes back every week. Your timetable sits in the same view as your exams, your deadlines and the calendars your Mac already syncs.
 
-![The week view in Moss, with classes in colour, deadlines along the top and the next class at the side](/Moss-Website/images/moss-week.webp)
+![The week view in Moss, with classes in colour, deadlines along the top and the next class at the side](/images/moss-week.webp)
 
 ## Add a class
 
@@ -36,8 +36,8 @@ Make a folder for each course in the sidebar and give the folder a colour. The s
 - **The sidebar** lists what's coming up, each with a countdown. A deadline turns red when less than a day is left.
 - **Day** and **Week** at the top of the schedule change how much you see.
 
-Moss can also remind you before a class starts. See [Reminders](/Moss-Website/docs/reminders/).
+Moss can also remind you before a class starts. See [Reminders](/docs/reminders/).
 
 ## Keep notes for each lecture
 
-Click a class in the schedule to make a note for it, or link one you already have. You can find that note later by going back to the day. See [Lecture notes](/Moss-Website/docs/lecture-notes/).
+Click a class in the schedule to make a note for it, or link one you already have. You can find that note later by going back to the day. See [Lecture notes](/docs/lecture-notes/).

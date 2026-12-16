@@ -69,4 +69,4 @@ Press <kbd>⌘</kbd> <kbd>/</kbd> in Moss to see all shortcuts. You can change a
 | Back to editing | <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>E</kbd> |
 | Vim mode | <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>J</kbd> |
 
-Whiteboards have [keys of their own](/Moss-Website/docs/whiteboards/).
+Whiteboards have [keys of their own](/docs/whiteboards/).

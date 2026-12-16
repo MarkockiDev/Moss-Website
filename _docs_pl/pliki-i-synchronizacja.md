@@ -48,7 +48,7 @@ Synchronizacja to nie kopia zapasowa, bo usunięcie też się synchronizuje. Tim
 
 1. Zamknij Moss na starym Macu.
 2. Skopiuj cały folder z notatkami w to samo miejsce na nowym.
-3. [Zainstaluj tam Moss](/Moss-Website/pl/docs/pierwsze-kroki/) i otwórz go.
+3. [Zainstaluj tam Moss](/pl/docs/pierwsze-kroki/) i otwórz go.
 
 ## Odzyskaj notatkę
 

@@ -9,7 +9,7 @@ description: 'Use folders for courses, projects and everything else. Give them c
 
 Folders hold your notes: one for each course, project or part of your life. They are all in the sidebar and on Home.
 
-![A course folder in Moss with its open tasks listed above the notes](/Moss-Website/images/moss-folders.webp)
+![A course folder in Moss with its open tasks listed above the notes](/images/moss-folders.webp)
 
 ## Folders
 

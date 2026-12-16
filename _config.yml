@@ -1,8 +1,8 @@
 # GitHub Pages builds the blog, the docs and the Q&A with Jekyll; the other pages are plain HTML and are copied as they are.
 title: Moss blog
 description: What's new in Moss, and notes on making it.
-url: https://markockidev.github.io
-baseurl: /Moss-Website
+url: https://writemoss.com
+baseurl: ""
 author: Adam
 permalink: /blog/:title/
 markdown: kramdown

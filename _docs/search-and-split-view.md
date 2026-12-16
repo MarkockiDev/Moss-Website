@@ -9,7 +9,7 @@ description: 'Press ⌘ J to search every note on your Mac, then ⌘ ↵ to open
 
 Press <kbd>⌘</kbd> <kbd>J</kbd> to search all your notes. Press <kbd>↵</kbd> to open a result, or <kbd>⌘</kbd> <kbd>↵</kbd> to open it beside the note you're in.
 
-![Two notes side by side in Moss, a lecture on the left and a problem set on the right](/Moss-Website/images/moss-split.webp)
+![Two notes side by side in Moss, a lecture on the left and a problem set on the right](/images/moss-split.webp)
 
 ## Search your notes
 

@@ -9,7 +9,7 @@ description: 'Pick one of 34 moving pixel-art backgrounds, switch between light 
 
 Everything about how Moss looks is in **Settings › Appearance**. You can change the background, the colours, the page style, the text size and the font.
 
-![Choosing a pixel-art background in Moss](/Moss-Website/images/moss-scenes.webp)
+![Choosing a pixel-art background in Moss](/images/moss-scenes.webp)
 
 ## Backgrounds
 

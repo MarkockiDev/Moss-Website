@@ -9,7 +9,7 @@ description: 'Wpisz „Netflix 13,99 miesięcznie od 3 stycznia”, a Moss poka�
 
 Otwórz w Moss **Subskrypcje** i wpisz jednym zdaniem, za co płacisz. Moss zsumuje koszty, pokaże, co odnowi się następne, i przypomni Ci, zanim okres próbny zmieni się w opłatę. Nie łączy się z Twoim bankiem.
 
-![Subskrypcje w Moss z kosztem i odnowieniami, a okres próbny zaznaczony na czerwono](/Moss-Website/images/moss-subscriptions.webp)
+![Subskrypcje w Moss z kosztem i odnowieniami, a okres próbny zaznaczony na czerwono](/images/moss-subscriptions.webp)
 
 ## Dodaj subskrypcję
 

@@ -18,7 +18,7 @@ Moss imports Markdown files, whole folders, CSV files and notes from a few other
 | Obsidian, Typora or SiYuan | **File › Import from Another App…** |
 | A CSV or TSV file | **Import › New Database from CSV…** in a folder's plus menu |
 
-Importing makes a copy and leaves the originals alone. To use a folder where it is, [add it to the sidebar](/Moss-Website/docs/folders-and-spaces/) instead.
+Importing makes a copy and leaves the originals alone. To use a folder where it is, [add it to the sidebar](/docs/folders-and-spaces/) instead.
 
 ## Bring notes from Notion, Apple Notes or another app
 
@@ -34,4 +34,4 @@ Right-click the note in the sidebar, choose **Download as** and pick PDF or Mark
 
 ## What happens if I stop using Moss?
 
-Your notes are already files on your Mac, so you don't have to export them. Markdown notes open in any text editor. Export Moss documents as Markdown first if you want to read them in another app. See [Files, sync and backup](/Moss-Website/docs/files-sync-backup/).
+Your notes are already files on your Mac, so you don't have to export them. Markdown notes open in any text editor. Export Moss documents as Markdown first if you want to read them in another app. See [Files, sync and backup](/docs/files-sync-backup/).

@@ -17,7 +17,7 @@
 - group: Getting started
   questions:
     - q: How do I install Moss?
-      a: "[Download Moss](/Moss-Website/downloads/Moss.dmg), open the file and drag Moss to your Applications folder. [Getting started](/Moss-Website/docs/getting-started/) has the first steps after that."
+      a: "[Download Moss](/downloads/Moss.dmg), open the file and drag Moss to your Applications folder. [Getting started](/docs/getting-started/) has the first steps after that."
     - q: Is it safe to open Moss on my Mac?
       a: Yes. The download is signed and checked by Apple, so macOS opens it without a security warning you have to work around.
     - q: How do I update Moss?
@@ -27,49 +27,49 @@
 - group: Calendar and tasks
   questions:
     - q: Does Moss work with Google Calendar?
-      a: Yes. Add your Google account to your Mac in System Settings › Internet Accounts, then click Connect calendars in the Moss schedule. You can read and change your events there. [See all the steps](/Moss-Website/docs/google-calendar/).
+      a: Yes. Add your Google account to your Mac in System Settings › Internet Accounts, then click Connect calendars in the Moss schedule. You can read and change your events there. [See all the steps](/docs/google-calendar/).
     - q: Does Moss work with Apple Calendar and iCloud?
       a: Yes. Moss shows every calendar that your Mac syncs, including iCloud and Exchange. If you change an event in Moss, it changes in Apple's Calendar app too.
     - q: Can I put my university timetable in Moss?
-      a: Yes. You add each class once and it repeats every week, with its room and times. Exams and deadlines sit in the same view. [How to add your class schedule](/Moss-Website/docs/class-schedule/).
+      a: Yes. You add each class once and it repeats every week, with its room and times. Exams and deadlines sit in the same view. [How to add your class schedule](/docs/class-schedule/).
     - q: How do I add a task with a due date?
-      a: Open Tasks and type it in one line, such as "Essay friday 5pm". Moss sets the date and the time from what you typed. [More examples](/Moss-Website/docs/tasks/).
+      a: Open Tasks and type it in one line, such as "Essay friday 5pm". Moss sets the date and the time from what you typed. [More examples](/docs/tasks/).
     - q: Will Moss remind me about deadlines?
-      a: Yes. You get a notification at 9:00 on the day a task is due, and another an hour before if it has a time. Classes and exams remind you 10 minutes before. Moss has to be running. [How to change reminders](/Moss-Website/docs/reminders/).
+      a: Yes. You get a notification at 9:00 on the day a task is due, and another an hour before if it has a time. Classes and exams remind you 10 minutes before. Moss has to be running. [How to change reminders](/docs/reminders/).
     - q: Can Moss keep track of my subscriptions and free trials?
-      a: Yes. Type "Netflix 13.99 monthly on the 3rd" and Moss adds up what you pay each month and year. It reminds you three days before a free trial ends. It doesn't connect to your bank. [How subscriptions work](/Moss-Website/docs/subscriptions/).
+      a: Yes. Type "Netflix 13.99 monthly on the 3rd" and Moss adds up what you pay each month and year. It reminds you three days before a free trial ends. It doesn't connect to your bank. [How subscriptions work](/docs/subscriptions/).
 - group: Writing notes
   questions:
     - q: Does Moss support Markdown?
-      a: Yes. You can format with Markdown as you type, and Moss edits ordinary `.md` files. It also has its own document type for things Markdown can't hold, such as coloured text and columns. [Writing and formatting](/Moss-Website/docs/writing/).
+      a: Yes. You can format with Markdown as you type, and Moss edits ordinary `.md` files. It also has its own document type for things Markdown can't hold, such as coloured text and columns. [Writing and formatting](/docs/writing/).
     - q: Can I write maths equations in Moss?
-      a: Yes. Type LaTeX between dollar signs, such as `$a^2+b^2$`, and Moss shows the equation. It works in text and in tables. [Equations, tables and code](/Moss-Website/docs/tables-equations-code/).
+      a: Yes. Type LaTeX between dollar signs, such as `$a^2+b^2$`, and Moss shows the equation. It works in text and in tables. [Equations, tables and code](/docs/tables-equations-code/).
     - q: Can I link a note to a lecture or a meeting?
-      a: Yes. Click the lecture or event in the schedule and choose New note. Later, go back to that day to find the note. [How linked notes work](/Moss-Website/docs/lecture-notes/).
+      a: Yes. Click the lecture or event in the schedule and choose New note. Later, go back to that day to find the note. [How linked notes work](/docs/lecture-notes/).
     - q: Can Moss record or transcribe lectures?
-      a: No. If you record a lecture with Wispr Flow, though, Moss can turn the summary you copied into a tidy page of notes. [How to make a lecture summary](/Moss-Website/docs/lecture-summaries/).
+      a: No. If you record a lecture with Wispr Flow, though, Moss can turn the summary you copied into a tidy page of notes. [How to make a lecture summary](/docs/lecture-summaries/).
     - q: Can I draw in Moss?
-      a: Yes, on a whiteboard with shapes, arrows, sticky notes and freehand lines. Whiteboards use the Excalidraw format, so they open at excalidraw.com too. [How whiteboards work](/Moss-Website/docs/whiteboards/).
+      a: Yes, on a whiteboard with shapes, arrows, sticky notes and freehand lines. Whiteboards use the Excalidraw format, so they open at excalidraw.com too. [How whiteboards work](/docs/whiteboards/).
     - q: Is there a distraction-free mode?
-      a: Yes. Press ⌘ . and your note fills the whole screen, without the Dock or the menu bar. It doesn't block other apps or websites. [More about Focus mode](/Moss-Website/docs/focus-mode/).
+      a: Yes. Press ⌘ . and your note fills the whole screen, without the Dock or the menu bar. It doesn't block other apps or websites. [More about Focus mode](/docs/focus-mode/).
     - q: Is there a font for dyslexia?
       a: Yes. Moss comes with OpenDyslexic. You can use it in your notes, in the rest of the app or in both. Choose it in Settings › Appearance.
 - group: Files and sync
   questions:
     - q: Where does Moss save my notes?
-      a: In `~/Documents/Moss` on your Mac, unless you choose another folder. Each note is a file, and the folders in the sidebar are the folders on your disk. [What's in the folder](/Moss-Website/docs/files-sync-backup/).
+      a: In `~/Documents/Moss` on your Mac, unless you choose another folder. Each note is a file, and the folders in the sidebar are the folders on your disk. [What's in the folder](/docs/files-sync-backup/).
     - q: Can I sync my notes between two Macs?
-      a: Yes, with a service you already use. Moss has no sync of its own, so put your notes folder in iCloud Drive, Dropbox or Git and open it on both Macs. [How to set it up](/Moss-Website/docs/files-sync-backup/).
+      a: Yes, with a service you already use. Moss has no sync of its own, so put your notes folder in iCloud Drive, Dropbox or Git and open it on both Macs. [How to set it up](/docs/files-sync-backup/).
     - q: Does Moss work offline?
       a: Yes. You can read, write and search your notes without the internet. You only need it to download updates, to load pictures from websites and for your Mac to sync your calendars.
     - q: How do I get a deleted note back?
       a: Open Settings › Trash and restore it. Deleted notes stay there for 30 days. To undo a change inside a note, open its version history from the ⋯ menu.
     - q: Can I move my notes out of Moss?
-      a: Yes. They're already files on your Mac. Markdown notes open in any text editor, and you can export any note as Markdown or PDF. [Import and export](/Moss-Website/docs/import-export/).
+      a: Yes. They're already files on your Mac. Markdown notes open in any text editor, and you can export any note as Markdown or PDF. [Import and export](/docs/import-export/).
 - group: Other apps
   questions:
     - q: Can I use Moss with my Obsidian vault?
-      a: Yes. Moss can open the vault where it is, so both apps edit the same Markdown files. Obsidian plugins don't run in Moss. [How to use both](/Moss-Website/docs/obsidian/).
+      a: Yes. Moss can open the vault where it is, so both apps edit the same Markdown files. Obsidian plugins don't run in Moss. [How to use both](/docs/obsidian/).
     - q: How is Moss different from Obsidian?
       a: Moss has the calendar, class timetable, tasks and reminders built in, so there are no plugins to set up. Obsidian has phone apps and a very large choice of plugins. Both keep Markdown files on your computer, and you can use them on the same folder.
     - q: How is Moss different from Notion?
@@ -77,15 +77,15 @@
     - q: How is Moss different from Apple Notes?
       a: Moss puts your calendar and tasks beside your notes and saves each note as a file you can open elsewhere. Apple Notes is the better choice if you mostly write on your iPhone, since Moss has no phone app.
     - q: Can I import notes from Notion or Apple Notes?
-      a: Not directly. Export them as Markdown files if the app lets you, then import the folder into Moss. Moss can import straight from Obsidian, Typora and SiYuan. [How to import notes](/Moss-Website/docs/import-export/).
+      a: Not directly. Export them as Markdown files if the app lets you, then import the folder into Moss. Moss can import straight from Obsidian, Typora and SiYuan. [How to import notes](/docs/import-export/).
     - q: Can I use Moss with Claude Code or Codex?
-      a: Yes. Moss comes with a `moss` command that lets an AI agent read, search and write your notes. It's off until you set it up in Settings › Agent. [How to set it up](/Moss-Website/docs/ai-agents/).
+      a: Yes. Moss comes with a `moss` command that lets an AI agent read, search and write your notes. It's off until you set it up in Settings › Agent. [How to set it up](/docs/ai-agents/).
 - group: Privacy and help
   questions:
     - q: Can anyone else read my notes?
       a: We can't. Your notes stay on your Mac and are never sent to us. If you put the folder in a sync service such as iCloud Drive, that service stores them too.
     - q: Does Moss collect any data?
-      a: Yes, anonymous usage counts. They include which features and pages are used and for how long, never your notes, titles, file names or calendar. The [Privacy Policy](/Moss-Website/privacy.html) lists everything and how to turn it off.
+      a: Yes, anonymous usage counts. They include which features and pages are used and for how long, never your notes, titles, file names or calendar. The [Privacy Policy](/privacy.html) lists everything and how to turn it off.
     - q: Does Moss use AI or train on my notes?
       a: No. Moss has no AI of its own and doesn't send your notes anywhere. If you connect an AI agent yourself, the notes it reads go to the company behind that agent.
     - q: How do I report a bug or ask for a feature?
