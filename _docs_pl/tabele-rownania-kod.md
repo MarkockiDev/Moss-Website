@@ -45,7 +45,7 @@ Jeśli wolisz pisać czysty LaTeX, wyłącz **Szybkie pisanie równań** w **Ust
 
 ## Tabele
 
-Naciśnij <kbd>⌘</kbd> <kbd>⌥</kbd> <kbd>A</kbd>, żeby wstawić tabelę 3 × 3, albo wpisz `/table`, żeby wybrać rozmiar. Możesz też wkleić tabelę ze strony internetowej, Excela lub Markdowna.
+Naciśnij <kbd>⌘</kbd> <kbd>⌥</kbd> <kbd>A</kbd>, żeby wstawić tabelę 3 × 3, albo wpisz `/tabela`, żeby wybrać rozmiar. Możesz też wkleić tabelę ze strony internetowej, Excela lub Markdowna.
 
 - **Dodaj wiersz lub kolumnę:** najedź między dwie z nich i kliknij plus.
 - **Zmień szerokość:** przeciągnij linię między kolumnami.

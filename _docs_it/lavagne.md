@@ -7,11 +7,11 @@ order: 11
 description: 'Disegna forme, frecce e note adesive su una lavagna dentro le note del Mac. Le lavagne di Moss sono file Excalidraw e si aprono anche su excalidraw.com.'
 ---
 
-Scrivi `/board` in una nota per aggiungere una lavagna. Va bene per uno schema veloce, un piano o tutto quello che è più facile disegnare che scrivere. Le lavagne si basano su Excalidraw e usano lo stesso formato di file.
+Scrivi `/lavagna` in una nota per aggiungere una lavagna. Va bene per uno schema veloce, un piano o tutto quello che è più facile disegnare che scrivere. Le lavagne si basano su Excalidraw e usano lo stesso formato di file.
 
 ## Crea una lavagna
 
-- **In una nota:** scrivi `/board`. Fai doppio clic sulla lavagna per aprirla e premi <kbd>Esc</kbd> per tornare alla nota.
+- **In una nota:** scrivi `/lavagna`. Fai doppio clic sulla lavagna per aprirla e premi <kbd>Esc</kbd> per tornare alla nota.
 - **Come file a sé:** fai clic sul più accanto a una cartella e scegli **Lavagna**. Viene salvata come file `.excalidraw`.
 
 ## Disegna

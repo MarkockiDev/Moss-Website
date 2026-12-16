@@ -26,7 +26,7 @@ Se volevi proprio quei caratteri, premi <kbd>⌘</kbd> <kbd>Z</kbd> una volta pe
 
 ## Inserisci qualsiasi cosa con il menu /
 
-Scrivi `/` su una riga vuota. Continua a scrivere per restringere l’elenco, con i nomi in inglese: `/table` trova la tabella, `/code` il codice e `/callout` il riquadro evidenziato. Nel menu ci sono titoli, elenchi, immagini, file, tabelle, colonne, equazioni, lavagne, promemoria e conti alla rovescia.
+Scrivi `/` su una riga vuota. Continua a scrivere per restringere l’elenco: `/tabella` trova la tabella, `/codice` il blocco di codice e `/riquadro` il riquadro evidenziato. Funzionano anche i nomi in inglese. Nel menu ci sono titoli, elenchi, immagini, file, tabelle, colonne, equazioni, lavagne, promemoria e conti alla rovescia.
 
 ## Sposta le cose
 

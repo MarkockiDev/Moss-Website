@@ -30,7 +30,7 @@ Jeśli nagrania nie ma w planie, wybierz **Plik › Nowe podsumowanie wykładu**
 
 ## Języki
 
-Moss rozpoznaje podsumowania po polsku i po angielsku. Nagłówki na stronie są w języku podsumowania.
+Moss rozpoznaje podsumowania po polsku, angielsku, hiszpańsku, francusku, włosku, turecku, arabsku, chińsku, japońsku i koreańsku. Nagłówki na stronie są w języku podsumowania, a na pustej stronie w języku interfejsu.
 
 ## Czy Moss nagrywa wykład?
 

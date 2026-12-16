@@ -7,11 +7,11 @@ en: whiteboards
 description: 'Rysuj kształty, strzałki i karteczki na tablicy w notatkach na Macu. Tablice w Moss to pliki Excalidraw, więc otworzysz je też na excalidraw.com.'
 ---
 
-Wpisz `/board` w notatce, żeby dodać tablicę. Sprawdza się przy szybkim schemacie, planie i wszystkim, co łatwiej narysować niż opisać. Tablice są oparte na Excalidraw i używają tego samego formatu plików.
+Wpisz `/tablica` w notatce, żeby dodać tablicę. Sprawdza się przy szybkim schemacie, planie i wszystkim, co łatwiej narysować niż opisać. Tablice są oparte na Excalidraw i używają tego samego formatu plików.
 
 ## Utwórz tablicę
 
-- **W notatce:** wpisz `/board`. Kliknij tablicę dwa razy, żeby ją otworzyć, i naciśnij <kbd>Esc</kbd>, żeby wrócić do notatki.
+- **W notatce:** wpisz `/tablica`. Kliknij tablicę dwa razy, żeby ją otworzyć, i naciśnij <kbd>Esc</kbd>, żeby wrócić do notatki.
 - **Jako osobny plik:** kliknij plus obok folderu i wybierz **Tablica**. Zapisze się jako plik `.excalidraw`.
 
 ## Rysuj

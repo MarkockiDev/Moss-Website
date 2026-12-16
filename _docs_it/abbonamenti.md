@@ -26,7 +26,7 @@ I prezzi nella tabella sono solo esempi.
 
 ## Aggiungi una prova gratuita
 
-Usa la parola “trial”: è quella da cui Moss riconosce una prova. Scrivi quando finisce e quanto costa dopo: “Duolingo trial 17 dicembre 83,99 all’anno”. Puoi anche indicare quanto dura: “Apple TV+ 7 giorni trial 9,99”.
+Scrivi quando finisce e quanto costa dopo: “Duolingo prova gratuita fino al 17 dicembre poi 83,99 all’anno”. Puoi anche indicare quanto dura: “Apple TV+ 7 giorni di prova 9,99”.
 
 Una prova che sta per diventare a pagamento si colora di rosso e Moss ti avvisa tre giorni prima, così hai il tempo di disdire.
 

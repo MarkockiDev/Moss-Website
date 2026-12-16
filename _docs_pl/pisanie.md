@@ -26,7 +26,7 @@ Jeśli chodziło Ci o same znaki, naciśnij raz <kbd>⌘</kbd> <kbd>Z</kbd>, że
 
 ## Wstaw cokolwiek ukośnikiem
 
-Wpisz `/` w pustym wierszu. Pisz dalej, żeby zawęzić listę: `/table` znajdzie tabelę, `/code` kod, a `/callout` wyróżnienie. W menu są nagłówki, listy, obrazy, pliki, tabele, kolumny, równania, tablice, przypomnienia i odliczanie.
+Wpisz `/` w pustym wierszu. Pisz dalej, żeby zawęzić listę: `/tabela` znajdzie tabelę, `/kod` blok kodu, a `/wyróżnienie` wyróżnienie. Angielskie nazwy też działają. W menu są nagłówki, listy, obrazy, pliki, tabele, kolumny, równania, tablice, przypomnienia i odliczanie.
 
 ## Przestawiaj fragmenty
 

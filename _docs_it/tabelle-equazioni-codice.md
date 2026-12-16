@@ -45,7 +45,7 @@ Per scrivere solo in LaTeX, disattiva **Scrittura rapida delle equazioni** in **
 
 ## Tabelle
 
-Premi <kbd>⌘</kbd> <kbd>⌥</kbd> <kbd>A</kbd> per una tabella 3 × 3, oppure scrivi `/table` per scegliere le dimensioni. Puoi anche incollare una tabella da una pagina web, da Excel o da Markdown.
+Premi <kbd>⌘</kbd> <kbd>⌥</kbd> <kbd>A</kbd> per una tabella 3 × 3, oppure scrivi `/tabella` per scegliere le dimensioni. Puoi anche incollare una tabella da una pagina web, da Excel o da Markdown.
 
 - **Aggiungere una riga o una colonna:** porta il puntatore tra due di esse e fai clic sul più.
 - **Cambiare una larghezza:** trascina la linea tra le colonne.

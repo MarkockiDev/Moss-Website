@@ -31,7 +31,7 @@ For a recording that isn't in your schedule, choose **File › New Lecture Summa
 
 ## Languages
 
-Moss recognises Polish and English summaries. The headings on the page follow the summary's language.
+Moss recognises summaries in English, Polish, Spanish, French, Italian, Turkish, Arabic, Chinese, Japanese and Korean. The headings on the page follow the summary's language. An empty page is in the language Moss is in.
 
 ## Does Moss record the lecture?
 

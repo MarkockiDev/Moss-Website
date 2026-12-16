@@ -12,7 +12,7 @@ Baza danych to tabela, w której każda kolumna ma swój typ, na przykład datę
 ## Utwórz bazę danych
 
 - **Osobno:** kliknij plus obok folderu i wybierz **Baza danych**.
-- **W notatce:** wpisz `/database` i wybierz **Baza danych**.
+- **W notatce:** wpisz `/baza` i wybierz **Baza danych**.
 - **Z arkusza:** zapisz go jako CSV, a potem w menu pod plusem wybierz **Importuj › Nowa baza danych z CSV…**. Pierwszy wiersz stanie się nazwami kolumn.
 
 ## Dodaj rekordy i pola

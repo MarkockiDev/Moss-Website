@@ -26,7 +26,7 @@ Ceny w tabeli to przykłady.
 
 ## Dodaj okres próbny
 
-Użyj słowa „trial”, bo po nim Moss rozpoznaje okres próbny. Wpisz, kiedy się kończy i ile potem kosztuje: „Duolingo trial do 17 grudnia 83,99 rocznie”. Możesz też podać liczbę dni: „Apple TV+ 7 dni trial 9,99”.
+Wpisz, kiedy się kończy i ile potem kosztuje: „Duolingo darmowy okres próbny do 17 grudnia, potem 83,99 rocznie”. Możesz też podać liczbę dni: „Apple TV+ 7 dni na próbę 9,99”.
 
 Okres próbny, który zaraz zmieni się w opłatę, robi się czerwony. Moss da Ci znać trzy dni wcześniej, żeby był czas na rezygnację.
 

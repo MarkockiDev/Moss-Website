@@ -13,7 +13,7 @@ Copia un riassunto da Wispr Flow, scegli **Riassunto della lezione** in Moss e o
 
 1. In Wispr Flow, copia il riassunto della lezione.
 2. In Moss apri **Orario**, fai clic sulla lezione e scegli **Riassunto della lezione** sulla sua scheda.
-3. In fondo alla pagina scrivi le tue osservazioni sotto **My notes** e quello che vuoi ancora chiedere sotto **Questions**.
+3. In fondo alla pagina scrivi le tue osservazioni sotto **I miei appunti** e quello che vuoi ancora chiedere sotto **Domande**.
 
 La pagina prende il titolo della lezione ed è collegata a essa. Se hai una cartella con il nome del corso, la pagina finisce lì.
 
@@ -30,7 +30,7 @@ Per una registrazione che non è nell’orario, scegli **File › Nuovo riassunt
 
 ## Lingue
 
-Per ora Moss riconosce i riassunti in inglese e in polacco. Con un riassunto in italiano la pagina si crea lo stesso, ma i titoli aggiunti da Moss sono in inglese, e i prossimi passi e le decisioni restano argomenti normali, a meno che il loro titolo non sia in inglese, come “Next steps”.
+Moss riconosce i riassunti in italiano, inglese, polacco, spagnolo, francese, turco, arabo, cinese, giapponese e coreano. I titoli della pagina seguono la lingua del riassunto; quelli di una pagina vuota sono nella lingua dell’interfaccia.
 
 ## Moss registra la lezione?
 
