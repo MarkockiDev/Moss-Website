@@ -14,7 +14,7 @@ Moss to darmowa aplikacja do notatek na Maca, z kalendarzem i listą zadań w ś
 - Maca z Apple silicon (M1 lub nowszy)
 - macOS 13 Ventura lub nowszego
 
-Nie ma jeszcze wersji na Windowsa, Linuksa, iPhone'a ani iPada. Wersje na Windowsa i Linuksa są w planach.
+Używasz Linuksa? Zobacz [Moss na Linuksie](#linux). Nie ma jeszcze wersji na Windowsa, iPhone'a ani iPada. Wersja na Windowsa jest w planach.
 
 ## Zainstaluj Moss
 
@@ -23,6 +23,17 @@ Nie ma jeszcze wersji na Windowsa, Linuksa, iPhone'a ani iPada. Wersje na Window
 3. Otwórz Moss z Aplikacji.
 
 Plik jest podpisany i sprawdzony przez Apple, więc otworzy się bez ostrzeżenia, które trzeba obchodzić.
+
+## Zainstaluj Moss na Linuksie (beta) {#linux}
+
+Potrzebujesz komputera z 64-bitowym procesorem Intel lub AMD i systemu Ubuntu 22.04, Debian 12 albo równie nowego.
+
+- **Ubuntu i Debian:** [pobierz plik .deb](/downloads/moss_amd64.deb) i w folderze, w którym jest, uruchom `sudo apt install ./moss_amd64.deb`.
+- **Inne systemy:** [pobierz AppImage](/downloads/Moss-x86_64.AppImage), pozwól go uruchomić poleceniem `chmod +x Moss-x86_64.AppImage` i otwórz.
+
+Tam, gdzie w poradniku jest <kbd>⌘</kbd>, na Linuksie naciśnij <kbd>Ctrl</kbd>. Synchronizacja kalendarza, skróty działające z każdej aplikacji, dźwięki maszyny do pisania, drukowanie i eksport do PDF są na razie tylko na Macu. Żeby zaktualizować Moss, pobierz nowy plik i zainstaluj go tak samo.
+
+To wersja beta: jeśli coś nie działa, [daj nam znać](https://give-feedback-to-adam.canny.io/moss).
 
 ## Wybierz miejsce na notatki
 
