@@ -3,6 +3,7 @@ title: Moss keyboard shortcuts for Mac
 nav: Keyboard shortcuts
 group: Make it yours
 pl: skroty-klawiszowe
+it: scorciatoie-da-tastiera
 order: 20
 description: 'Every keyboard shortcut worth knowing in Moss for Mac: notes, search, tabs, headings, lists and Focus mode, and how to change them.'
 ---

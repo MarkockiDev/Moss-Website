@@ -55,3 +55,31 @@ pl:
   qa_title: Pytania i odpowiedzi o Moss
   qa_lead: 'Moss to darmowa aplikacja do notatek na Maca, z kalendarzem i listą zadań. Oto najczęstsze pytania. Instrukcje krok po kroku są w <a href="/pl/docs/">poradniku</a>.'
   qa_missing: 'Nie ma tu Twojego pytania? Zadaj je na <a href="https://give-feedback-to-adam.canny.io/moss">tablicy opinii</a>.'
+it:
+  root: /it
+  home: Sito di Moss
+  short_home: Home
+  docs: Guide
+  qa: Domande
+  blog: Blog
+  feedback: Opinioni
+  privacy: Informativa sulla privacy
+  terms: Termini di servizio
+  questions: Domande
+  on_page: In questa pagina
+  skip: Vai al contenuto
+  tagline: L’app di note che sa cosa hai in scadenza
+  also: Altri progetti di Adam
+  made: Fatto con amore a Cracovia, in Polonia
+  download: Scarica Moss
+  suffix: " — guida di Moss"
+  breadcrumb: Percorso
+  more: Altre guide
+  previous: Precedente
+  next: Successiva
+  stuck: 'Qualcosa non funziona ancora? Guarda tra le <a href="/it/qa/">domande e risposte</a> o chiedi nella <a href="https://give-feedback-to-adam.canny.io/moss">bacheca delle opinioni</a>.'
+  hub_title: Guide di Moss
+  hub_lead: 'Brevi guide a tutto quello che c’è in Moss. È la prima volta? Parti da <a href="/it/docs/primi-passi/">Primi passi</a>. Per risposte veloci, vedi le <a href="/it/qa/">domande</a>.'
+  qa_title: Domande e risposte su Moss
+  qa_lead: 'Moss è un’app di note gratuita per Mac, con il calendario e una lista di attività. Queste sono le domande più frequenti. Le istruzioni passo per passo sono nelle <a href="/it/docs/">guide</a>.'
+  qa_missing: 'Manca la tua domanda? Scrivila nella <a href="https://give-feedback-to-adam.canny.io/moss">bacheca delle opinioni</a>.'

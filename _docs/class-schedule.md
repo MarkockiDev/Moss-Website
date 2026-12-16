@@ -3,6 +3,7 @@ title: How to add your class schedule on a Mac
 nav: Class schedule
 group: Your week
 pl: plan-zajec
+it: orario-delle-lezioni
 order: 2
 description: 'Put your university or school timetable in Moss once and it repeats every week, next to exams, deadlines and your Google or iCloud calendar.'
 ---

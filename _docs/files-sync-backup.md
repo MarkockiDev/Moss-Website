@@ -3,6 +3,7 @@ title: How to sync and back up your notes
 nav: Files, sync and backup
 group: Your files
 pl: pliki-i-synchronizacja
+it: file-e-sincronizzazione
 order: 16
 description: 'Moss keeps notes as files in a folder on your Mac. See where they are, how to use them on two Macs with iCloud Drive or Git, and how to back them up.'
 ---

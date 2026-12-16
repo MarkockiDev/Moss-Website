@@ -3,6 +3,7 @@ title: How to add tasks and deadlines by typing one line
 nav: Tasks and deadlines
 group: Your week
 pl: zadania
+it: attivita
 order: 4
 description: 'Type “Essay friday 5pm” and Moss sets the date and time. One to-do list for your Mac, sorted by when things are due, linked to your notes and classes.'
 ---

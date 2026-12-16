@@ -8,5 +8,6 @@ layout: null
   <url><loc>{{ "/terms.html" | absolute_url }}</loc></url>
 {% for d in site.docs %}  <url><loc>{{ d.url | absolute_url }}</loc></url>
 {% endfor %}{% for d in site.docs_pl %}  <url><loc>{{ d.url | absolute_url }}</loc></url>
+{% endfor %}{% for d in site.docs_it %}  <url><loc>{{ d.url | absolute_url }}</loc></url>
 {% endfor %}{% for p in site.posts %}  <url><loc>{{ p.url | absolute_url }}</loc><lastmod>{{ p.date | date_to_xmlschema }}</lastmod></url>
 {% endfor %}</urlset>

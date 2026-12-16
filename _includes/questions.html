@@ -1,4 +1,4 @@
-{% assign l = page.lang | default: "en" %}{% assign t = site.data.ui[l] %}{% if l == "pl" %}{% assign qa = site.data.qa_pl %}{% else %}{% assign qa = site.data.qa %}{% endif %}
+{% assign l = page.lang | default: "en" %}{% assign t = site.data.ui[l] %}{% if l == "pl" %}{% assign qa = site.data.qa_pl %}{% elsif l == "it" %}{% assign qa = site.data.qa_it %}{% else %}{% assign qa = site.data.qa %}{% endif %}
 <header class="bar"><span class="crumbs"><b>{{ t.qa | escape }}</b></span><span class="right">{% include switch.html %}<a class="get" href="{{ t.root | append: '/#download' | relative_url }}">{{ t.download }}</a></span></header>
 <article class="note qa">
   <h1>{{ t.qa_title }}</h1>

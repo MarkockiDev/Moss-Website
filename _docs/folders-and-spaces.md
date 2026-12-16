@@ -3,6 +3,7 @@ title: How to organise notes with folders
 nav: Folders
 group: Organise
 pl: foldery-i-przestrzenie
+it: cartelle
 order: 14
 description: 'Use folders for courses, projects and everything else. Give them colours, change how they look and use folders already on your Mac.'
 ---

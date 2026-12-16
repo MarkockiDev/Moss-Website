@@ -1,7 +1,7 @@
 ---
 layout: window
 ---
-{% assign l = page.lang | default: "en" %}{% assign t = site.data.ui[l] %}{% if l == "pl" %}{% assign docs = site.docs_pl | sort: "order" %}{% else %}{% assign docs = site.docs | sort: "order" %}{% endif %}{% for d in docs %}{% if d.url == page.url %}{% assign at = forloop.index0 %}{% endif %}{% endfor %}{% assign before = at | minus: 1 %}{% assign after = at | plus: 1 %}
+{% assign l = page.lang | default: "en" %}{% assign t = site.data.ui[l] %}{% if l == "pl" %}{% assign docs = site.docs_pl | sort: "order" %}{% elsif l == "it" %}{% assign docs = site.docs_it | sort: "order" %}{% else %}{% assign docs = site.docs | sort: "order" %}{% endif %}{% for d in docs %}{% if d.url == page.url %}{% assign at = forloop.index0 %}{% endif %}{% endfor %}{% assign before = at | minus: 1 %}{% assign after = at | plus: 1 %}
 <header class="bar">
   <nav class="crumbs" aria-label="{{ t.breadcrumb }}"><a href="{{ t.root | append: '/docs/' | relative_url }}">{{ t.docs }}</a>{% include icons/chevron-right.svg %}<b>{{ page.nav }}</b></nav>
   <span class="right">{% include switch.html %}<a class="get" href="{{ t.root | append: '/#download' | relative_url }}">{{ t.download }}</a></span>

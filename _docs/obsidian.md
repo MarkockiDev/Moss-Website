@@ -3,6 +3,7 @@ title: How to use Moss with an Obsidian vault
 nav: Use with Obsidian
 group: Your files
 pl: obsidian
+it: obsidian
 order: 17
 description: 'Open your Obsidian vault in Moss and both apps edit the same Markdown files. See what carries over, what doesn’t, and how to make a copy instead.'
 ---

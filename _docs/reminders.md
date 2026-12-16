@@ -3,6 +3,7 @@ title: How to get reminders for classes, tasks and renewals
 nav: Reminders
 group: Your week
 pl: przypomnienia
+it: promemoria
 order: 5
 description: 'Moss sends a notification before a class or exam, on the day a task is due and before a subscription renews. Here is when they come and how to change them.'
 ---

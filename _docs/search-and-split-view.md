@@ -3,6 +3,7 @@ title: How to find notes and open two side by side
 nav: Search and split view
 group: Organise
 pl: wyszukiwanie-i-podzial-ekranu
+it: ricerca-e-vista-divisa
 order: 15
 description: 'Press ⌘ J to search every note on your Mac, then ⌘ ↵ to open the result beside the note you’re in. Tabs and split view explained.'
 ---
