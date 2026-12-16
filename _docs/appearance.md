@@ -15,8 +15,6 @@ Everything about how Moss looks is in **Settings › Appearance**. You can chang
 
 There are 34 pixel-art scenes: landscapes, from a forest clearing to a coral reef, and places, from Kraków to Tokyo and Venice. Pick one under **Scene**. If the movement distracts you, **Wallpaper** holds it still or turns it off.
 
-Each [space](/Moss-Website/docs/folders-and-spaces/) can have its own scene.
-
 ## Light and dark
 
 Press <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>D</kbd> to switch. Moss can also follow your Mac.

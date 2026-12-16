@@ -4,7 +4,7 @@ nav: Skróty klawiszowe
 group: Po swojemu
 order: 20
 en: keyboard-shortcuts
-description: 'Wszystkie najważniejsze skróty klawiszowe Moss na Maca: notatki, wyszukiwanie, karty, nagłówki, listy, tryb skupienia i przestrzenie.'
+description: 'Wszystkie najważniejsze skróty klawiszowe Moss na Maca: notatki, wyszukiwanie, karty, nagłówki, listy i tryb skupienia.'
 ---
 
 Naciśnij w Moss <kbd>⌘</kbd> <kbd>/</kbd>, żeby zobaczyć wszystkie skróty. Każdy zmienisz w **Ustawienia › Skróty klawiszowe**: kliknij skrót i naciśnij nowe klawisze.
@@ -17,7 +17,6 @@ Naciśnij w Moss <kbd>⌘</kbd> <kbd>/</kbd>, żeby zobaczyć wszystkie skróty.
 | Przeszukać wszystkie notatki | <kbd>⌘</kbd> <kbd>J</kbd> |
 | Otworzyć wynik obok notatki | <kbd>⌘</kbd> <kbd>↵</kbd> |
 | Włączyć lub wyłączyć tryb skupienia | <kbd>⌘</kbd> <kbd>.</kbd> |
-| Przełączyć przestrzeń | od <kbd>⌃</kbd> <kbd>1</kbd> do <kbd>⌃</kbd> <kbd>9</kbd> |
 | Zapisać szybką notatkę z dowolnej aplikacji | <kbd>⌥</kbd> <kbd>Spacja</kbd> |
 | Otworzyć Ustawienia | <kbd>⌘</kbd> <kbd>,</kbd> |
 

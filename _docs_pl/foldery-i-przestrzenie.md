@@ -1,15 +1,15 @@
 ---
 title: Jak uporządkować notatki w folderach
-nav: Foldery i przestrzenie
+nav: Foldery
 group: Porządek
 order: 14
 en: folders-and-spaces
-description: 'Używaj folderów na przedmioty i projekty, a przestrzeni, żeby rozdzielić studia, pracę i życie prywatne. Każda ma własną ikonę i tło.'
+description: 'Używaj folderów na przedmioty, projekty i całą resztę. Nadawaj im kolory, zmieniaj widok i korzystaj z folderów, które już masz na Macu.'
 ---
 
-W folderach są notatki, a przestrzenie decydują o tym, które foldery widzisz. Zrób jedną przestrzeń na studia, a drugą na całą resztę, a w weekend materiały z zajęć znikną Ci z oczu.
+W folderach są notatki: osobny na każdy przedmiot, projekt czy część życia. Wszystkie widać w panelu bocznym i na ekranie startowym.
 
-![Edycja przestrzeni w Moss: nazwa, ikona, tło i foldery](/Moss-Website/images/moss-spaces.webp)
+![Folder przedmiotu w Moss z otwartymi zadaniami nad notatkami](/Moss-Website/images/moss-folders.webp)
 
 ## Foldery
 
@@ -21,17 +21,6 @@ Każdy folder w panelu bocznym to prawdziwy folder na Macu. Kliknij plus obok fo
 - **Przypnij notatkę:** kliknij ją prawym przyciskiem i wybierz **Przypnij**, żeby trzymać ją u góry panelu.
 
 Żeby użyć folderu, który już masz na Macu, naciśnij <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>O</kbd>. Nic nie zostanie skopiowane.
-
-## Utwórz przestrzeń
-
-1. Znajdź przestrzenie na dole panelu bocznego i dodaj nową.
-2. Nadaj jej nazwę i ikonę. Wybierz emoji albo własny obrazek.
-3. Wybierz tło, jeśli ma mieć własne.
-4. Włącz foldery, które do niej należą.
-
-Przestrzenie przełączasz skrótami od <kbd>⌃</kbd> <kbd>1</kbd> do <kbd>⌃</kbd> <kbd>9</kbd> albo klikając ikonę na dole panelu. Kliknij nazwę przestrzeni, żeby ją zmienić.
-
-Folder może należeć do jednej przestrzeni. Foldery spoza przestrzeni widać we wszystkich, więc nic się nie gubi. Usunięcie przestrzeni nie usuwa notatek.
 
 ## Używaj szablonów
 

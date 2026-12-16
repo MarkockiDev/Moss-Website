@@ -13,7 +13,7 @@ Moss is based on [Quiet.md](https://github.com/s1dashu/quiet-md), an open-source
 
 ## Then I made it my own
 
-I added a calendar, tasks, a subscription tracker, reminders, spaces, twenty new backgrounds and a lot of smaller things. Here's what's new in Moss.
+I added a calendar, tasks, a subscription tracker, reminders, twenty new backgrounds and a lot of smaller things. Here's what's new in Moss.
 
 ### My calendar moved in
 
@@ -43,7 +43,7 @@ Type "Netflix 13.99 monthly on the 3rd" and Moss keeps track of it. You can see 
 
 In Deep Focus your note fills the whole screen and everything else goes away.
 
-Spaces keep the parts of your life apart. University can have its own folders, emoji and background, and so can work. When you need another note while you're writing, search can open it right beside the one you're in.
+When you need another note while you're writing, search can open it right beside the one you're in.
 
 ### And I wanted it to look nice
 

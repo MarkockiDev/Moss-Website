@@ -4,7 +4,7 @@ nav: Keyboard shortcuts
 group: Make it yours
 pl: skroty-klawiszowe
 order: 20
-description: 'Every keyboard shortcut worth knowing in Moss for Mac: notes, search, tabs, headings, lists, Focus mode and spaces, and how to change them.'
+description: 'Every keyboard shortcut worth knowing in Moss for Mac: notes, search, tabs, headings, lists and Focus mode, and how to change them.'
 ---
 
 Press <kbd>⌘</kbd> <kbd>/</kbd> in Moss to see all shortcuts. You can change any of them in **Settings › Shortcuts**: click the shortcut, then press the new keys.
@@ -17,7 +17,6 @@ Press <kbd>⌘</kbd> <kbd>/</kbd> in Moss to see all shortcuts. You can change a
 | Search all notes | <kbd>⌘</kbd> <kbd>J</kbd> |
 | Open a search result beside your note | <kbd>⌘</kbd> <kbd>↵</kbd> |
 | Turn Focus on or off | <kbd>⌘</kbd> <kbd>.</kbd> |
-| Switch spaces | <kbd>⌃</kbd> <kbd>1</kbd> to <kbd>⌃</kbd> <kbd>9</kbd> |
 | Write a quick note from any app | <kbd>⌥</kbd> <kbd>Space</kbd> |
 | Open Settings | <kbd>⌘</kbd> <kbd>,</kbd> |
 

@@ -15,8 +15,6 @@ Wszystko, co dotyczy wyglądu Moss, jest w **Ustawienia › Wygląd**. Zmienisz 
 
 Są 34 pikselowe tła: krajobrazy, od leśnej polany po rafę koralową, i miejsca, od Krakowa po Tokio i Wenecję. Wybierz jedno w części **Sceneria**. Jeśli ruch Cię rozprasza, **Tapeta** go zatrzyma albo wyłączy tło.
 
-Każda [przestrzeń](/Moss-Website/pl/docs/foldery-i-przestrzenie/) może mieć własne tło.
-
 ## Jasny i ciemny wygląd
 
 Naciśnij <kbd>⌃</kbd> <kbd>⌘</kbd> <kbd>D</kbd>, żeby je przełączyć. Moss może też dopasować się do Maca.
