@@ -54,7 +54,7 @@
       // the site a visitor came from, when lang.js sent them on to their language
       before_send: e => { const from = new URLSearchParams(location.search).get('from'); if (e && from) e.properties.$referring_domain = from; return e; } });
   </script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Moss", "url": "https://writemoss.com/", "description": "A free notes app for Mac with a calendar and a to-do list in the same window. Notes are kept as files on your computer.", "operatingSystem": "macOS 13 or later, Linux", "applicationCategory": "ProductivityApplication", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}, "image": "https://writemoss.com/images/share.png", "screenshot": "https://writemoss.com/images/moss-week.webp", "downloadUrl": "https://writemoss.com/downloads/Moss.dmg"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Moss", "url": "https://writemoss.com/", "description": "A free notes app for Mac with a calendar and a to-do list in the same window. Notes are kept as files on your computer.", "operatingSystem": "macOS 13 or later, Windows 10 or later, Linux", "applicationCategory": "ProductivityApplication", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}, "image": "https://writemoss.com/images/share.png", "screenshot": "https://writemoss.com/images/moss-week.webp", "downloadUrl": "https://writemoss.com/downloads/Moss.dmg"}</script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -79,7 +79,7 @@
         <a class="button" href="downloads/Moss.dmg" download>Download for Mac</a>
         <a class="link-arrow" href="#features">See what it does</a>
       </div>
-      <p class="soon reveal"><a href="#linux">Also for Linux, in beta</a> <span>A Windows version is planned.</span></p>
+      <p class="soon reveal"><a href="#windows">Also for Windows and Linux, in beta</a></p>
     </div>
     <!-- Mossy, drawn in place of images/app-icon.png so the face can move (see "Mossy's face" in style.css). -->
     <svg class="mossy reveal" viewBox="0 0 1024 1024" width="220" height="220" role="img" aria-label="Mossy, a round green moss sprite with a sprout">
@@ -308,7 +308,7 @@
       </details>
       <details class="reveal">
         <summary>Is there a Windows or Linux version?</summary>
-        <p>Moss for Linux is out as a beta, for 64-bit Intel and AMD computers. Calendar sync, printing and PDF export are only on the Mac for now. A Windows version is planned.</p>
+        <p>Moss for Windows and Linux is out as a beta, for 64-bit Intel and AMD computers. Calendar sync and a few other things are only on the Mac for now.</p>
       </details>
       <details class="reveal">
         <summary>Does it work with Google Calendar?</summary>
@@ -353,13 +353,17 @@
       <h2 id="finale-title">Download Moss</h2>
       <p>Version <span>0.4.13</span>, free, for Macs with Apple silicon.</p>
       <a class="button button-light" href="downloads/Moss.dmg" download>Download for Mac</a>
+      <div class="linux" id="windows">
+        <p>Moss for Windows (beta)</p>
+        <a href="downloads/Moss-Setup-x64.exe" download>For Windows 10 and 11 (installer)</a>
+        <a href="docs/getting-started/#windows">How to install it</a>
+      </div>
       <div class="linux" id="linux">
         <p>Moss for Linux (beta)</p>
         <a href="downloads/moss_amd64.deb" download>For Ubuntu and Debian (.deb)</a>
         <a href="downloads/Moss-x86_64.AppImage" download>For other systems (AppImage)</a>
         <a href="docs/getting-started/#linux">How to install it</a>
       </div>
-      <p class="soon">A Windows version is planned.</p>
     </div>
   </section>
 
@@ -416,7 +420,7 @@
     lang.addEventListener('change', () => { location.href = lang.value; });
     // Which download button was used (PostHog).
     document.querySelectorAll('a[href$="Moss.dmg"]').forEach((a, i) => a.addEventListener('click', () => window.posthog && posthog.capture('download clicked', { where: ['top', 'faq', 'bottom'][i] || 'other' })));
-    document.querySelectorAll('.linux a[download]').forEach(a => a.addEventListener('click', () => window.posthog && posthog.capture('download clicked', { where: a.href.endsWith('.deb') ? 'linux deb' : 'linux appimage' })));
+    document.querySelectorAll('.linux a[download]').forEach(a => a.addEventListener('click', () => window.posthog && posthog.capture('download clicked', { where: a.href.endsWith('.exe') ? 'windows' : a.href.endsWith('.deb') ? 'linux deb' : 'linux appimage' })));
   </script>
 </body>
 </html>

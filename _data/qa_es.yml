@@ -8,7 +8,7 @@
     - q: "¿En qué Mac funciona Moss?"
       a: "En cualquier Mac con Apple silicon (M1 o posterior) y macOS 13 Ventura o posterior. No funciona en Mac con procesador Intel."
     - q: "¿Hay versión para Windows, Linux, iPhone o Android?"
-      a: "Moss para Linux está disponible en beta, para ordenadores Intel y AMD de 64 bits. [Cómo instalarlo](/es/docs/primeros-pasos/#linux). Hay una versión para Windows prevista. No hay app para el móvil, pero tus notas Markdown se abren en cualquier app del móvil que lea archivos Markdown."
+      a: "Moss para Linux está disponible en beta, para ordenadores Intel y AMD de 64 bits. [Cómo instalarlo](/es/docs/primeros-pasos/#linux). Moss para Windows también está en beta: [cómo instalarlo](/es/docs/primeros-pasos/#windows). No hay app para el móvil, pero tus notas Markdown se abren en cualquier app del móvil que lea archivos Markdown."
     - q: "¿Tengo que ser estudiante para usar Moss?"
       a: "No. Las notas, el calendario y las tareas funcionan igual para todo el mundo. Si no tienes clases, deja el horario vacío y usa tu calendario de Google o iCloud."
     - q: "¿En qué idiomas está Moss?"

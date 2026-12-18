@@ -14,7 +14,7 @@ Moss es una app de notas gratuita para Mac con un calendario y una lista de tare
 - Un Mac con Apple silicon (M1 o posterior)
 - macOS 13 Ventura o posterior
 
-¿Usas Linux? Ve a [Moss para Linux](#linux). Todavía no hay versión para Windows, iPhone ni iPad. La de Windows está prevista.
+¿Usas Windows? Ve a [Moss para Windows](#windows); en Linux, a [Moss para Linux](#linux). Todavía no hay versión para iPhone ni iPad.
 
 ## Instala Moss
 
@@ -23,6 +23,16 @@ Moss es una app de notas gratuita para Mac con un calendario y una lista de tare
 3. Abre Moss desde Aplicaciones.
 
 El archivo está firmado y revisado por Apple, así que se abre sin avisos de seguridad que tengas que saltarte.
+
+## Instala Moss en Windows (beta) {#windows}
+
+Necesitas un PC de 64 bits con Windows 10 u 11.
+
+1. [Descarga el instalador](/downloads/Moss-Setup-x64.exe) y ábrelo.
+2. Puede que Windows diga «Windows protegió su PC», porque Moss todavía no está firmado. Haz clic en **Más información** y luego en **Ejecutar de todas formas**.
+3. Elige una carpeta o deja la que propone; al terminar, Moss se abre.
+
+Donde una guía dice <kbd>⌘</kbd>, en Windows pulsa <kbd>Ctrl</kbd>. La sincronización del calendario y algunas cosas más solo están en el Mac por ahora. Para actualizar, descarga el instalador nuevo y vuelve a ejecutarlo. Es una beta: si algo no funciona, [cuéntanoslo](https://give-feedback-to-adam.canny.io/moss).
 
 ## Instala Moss en Linux (beta) {#linux}
 
