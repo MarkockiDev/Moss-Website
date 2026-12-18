@@ -4,6 +4,8 @@ nav: Databases
 group: Writing
 pl: bazy-danych
 it: database
+es: bases-de-datos
+fr: bases-de-donnees
 order: 12
 description: 'Keep a reading list, sources or anything with the same fields in a database in Moss. Filter, sort and group it, and import it from a CSV file.'
 ---

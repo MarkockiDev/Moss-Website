@@ -4,6 +4,8 @@ nav: Writing and formatting
 group: Writing
 pl: pisanie
 it: scrivere
+es: escribir
+fr: ecrire
 order: 9
 description: 'Format notes as you type with Markdown, insert blocks with the slash menu and use shortcuts for headings, lists, to-dos, quotes and links.'
 ---

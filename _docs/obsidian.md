@@ -4,6 +4,8 @@ nav: Use with Obsidian
 group: Your files
 pl: obsidian
 it: obsidian
+es: obsidian
+fr: obsidian
 order: 17
 description: 'Open your Obsidian vault in Moss and both apps edit the same Markdown files. See what carries over, what doesn’t, and how to make a copy instead.'
 ---

@@ -4,6 +4,8 @@ nav: Claude Code and Codex
 group: Make it yours
 pl: agenci-ai
 it: agenti-ai
+es: agentes-ia
+fr: agents-ia
 order: 21
 description: 'Let an AI agent such as Claude Code or Codex read, search and write your notes on your Mac with the moss command. Set it up in Moss’s Settings.'
 ---

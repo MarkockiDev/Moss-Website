@@ -11,6 +11,8 @@ collections:
   docs: { output: true, permalink: "/docs/:name/" }
   docs_pl: { output: true, permalink: "/pl/docs/:name/" }
   docs_it: { output: true, permalink: "/it/docs/:name/" }
+  docs_es: { output: true, permalink: "/es/docs/:name/" }
+  docs_fr: { output: true, permalink: "/fr/docs/:name/" }
 defaults:
   - scope: { path: "", type: posts }
     values: { layout: post }
@@ -20,4 +22,8 @@ defaults:
     values: { layout: doc, section: docs, lang: pl }
   - scope: { path: "", type: docs_it }
     values: { layout: doc, section: docs, lang: it }
+  - scope: { path: "", type: docs_es }
+    values: { layout: doc, section: docs, lang: es }
+  - scope: { path: "", type: docs_fr }
+    values: { layout: doc, section: docs, lang: fr }
 exclude: [POSTING.md, TRANSLATING.md, DOCS.md]

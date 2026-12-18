@@ -4,6 +4,8 @@ nav: Import and export
 group: Your files
 pl: import-i-eksport
 it: importare-ed-esportare
+es: importar-y-exportar
+fr: importer-et-exporter
 order: 18
 description: 'Bring notes into Moss from Obsidian, Typora or any folder of Markdown files, turn a CSV into a database, and export your notes as PDF or Markdown.'
 ---

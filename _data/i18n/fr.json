@@ -142,6 +142,7 @@
  "Moss for Linux (beta)": "Moss pour Linux (bêta)",
  "For Ubuntu and Debian (.deb)": "Pour Ubuntu et Debian (.deb)",
  "For other systems (AppImage)": "Pour les autres systèmes (AppImage)",
+ "docs/getting-started/#linux": "./docs/premiers-pas/#linux",
  "How to install it": "Comment l’installer",
  ", free, for Macs with Apple silicon.": ", gratuite, pour les Mac avec Apple silicon.",
  "Docs": "Guides",

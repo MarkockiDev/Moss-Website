@@ -4,6 +4,8 @@ nav: Google and iCloud calendars
 group: Your week
 pl: kalendarz-google
 it: google-calendar
+es: google-calendar
+fr: google-agenda
 order: 3
 description: 'Connect Google, iCloud or Exchange calendars to Moss through your Mac. See the events beside your notes and edit them there, with no extra sign-in.'
 ---

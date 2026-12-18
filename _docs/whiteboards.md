@@ -4,6 +4,8 @@ nav: Whiteboards
 group: Writing
 pl: tablice
 it: lavagne
+es: pizarras
+fr: tableaux-blancs
 order: 11
 description: 'Draw shapes, arrows and sticky notes on a whiteboard in your notes on Mac. Boards in Moss are Excalidraw files, so they open at excalidraw.com too.'
 ---

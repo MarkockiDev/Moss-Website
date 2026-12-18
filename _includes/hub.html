@@ -1,4 +1,4 @@
-{% assign l = page.lang | default: "en" %}{% assign t = site.data.ui[l] %}{% if l == "pl" %}{% assign docs = site.docs_pl | sort: "order" %}{% elsif l == "it" %}{% assign docs = site.docs_it | sort: "order" %}{% else %}{% assign docs = site.docs | sort: "order" %}{% endif %}
+{% assign l = page.lang | default: "en" %}{% assign t = site.data.ui[l] %}{% if l == "pl" %}{% assign docs = site.docs_pl | sort: "order" %}{% elsif l == "it" %}{% assign docs = site.docs_it | sort: "order" %}{% elsif l == "es" %}{% assign docs = site.docs_es | sort: "order" %}{% elsif l == "fr" %}{% assign docs = site.docs_fr | sort: "order" %}{% else %}{% assign docs = site.docs | sort: "order" %}{% endif %}
 <header class="bar"><span class="crumbs"><b>{{ t.docs | escape }}</b></span><span class="right">{% include switch.html %}<a class="get" href="{{ t.root | append: '/#download' | relative_url }}">{{ t.download }}</a></span></header>
 <div class="hub">
   <h1>{{ t.hub_title }}</h1>

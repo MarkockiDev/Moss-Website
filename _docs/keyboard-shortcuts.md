@@ -4,6 +4,8 @@ nav: Keyboard shortcuts
 group: Make it yours
 pl: skroty-klawiszowe
 it: scorciatoie-da-tastiera
+es: atajos-de-teclado
+fr: raccourcis-clavier
 order: 20
 description: 'Every keyboard shortcut worth knowing in Moss for Mac: notes, search, tabs, headings, lists and Focus mode, and how to change them.'
 ---

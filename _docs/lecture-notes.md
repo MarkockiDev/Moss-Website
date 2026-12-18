@@ -4,6 +4,8 @@ nav: Lecture and meeting notes
 group: Your week
 pl: notatki-z-wykladow
 it: appunti-delle-lezioni
+es: apuntes-de-clase
+fr: notes-de-cours
 order: 6
 description: 'Start a note from a class or a calendar event in Moss and the two stay connected, so you can find October’s lecture notes by going back to that day.'
 ---

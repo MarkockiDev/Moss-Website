@@ -4,6 +4,8 @@ nav: Focus mode
 group: Writing
 pl: tryb-skupienia
 it: modalita-focus
+es: modo-concentracion
+fr: mode-concentration
 order: 13
 description: 'Press ⌘ . in Moss and your note fills the whole screen. The Dock, the menu bar and every other panel go away until you are finished.'
 ---

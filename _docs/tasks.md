@@ -4,6 +4,8 @@ nav: Tasks and deadlines
 group: Your week
 pl: zadania
 it: attivita
+es: tareas
+fr: taches
 order: 4
 description: 'Type “Essay friday 5pm” and Moss sets the date and time. One to-do list for your Mac, sorted by when things are due, linked to your notes and classes.'
 ---

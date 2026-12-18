@@ -4,6 +4,8 @@ nav: Files, sync and backup
 group: Your files
 pl: pliki-i-synchronizacja
 it: file-e-sincronizzazione
+es: archivos-y-sincronizacion
+fr: fichiers-et-synchronisation
 order: 16
 description: 'Moss keeps notes as files in a folder on your Mac. See where they are, how to use them on two Macs with iCloud Drive or Git, and how to back them up.'
 ---

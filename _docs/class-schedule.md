@@ -4,6 +4,8 @@ nav: Class schedule
 group: Your week
 pl: plan-zajec
 it: orario-delle-lezioni
+es: horario-de-clases
+fr: emploi-du-temps
 order: 2
 description: 'Put your university or school timetable in Moss once and it repeats every week, next to exams, deadlines and your Google or iCloud calendar.'
 ---

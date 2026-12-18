@@ -4,6 +4,8 @@ nav: Subscriptions
 group: Your week
 pl: subskrypcje
 it: abbonamenti
+es: suscripciones
+fr: abonnements
 order: 8
 description: 'Type “Netflix 13.99 monthly on the 3rd” and Moss shows what you pay each month and year, what renews next and which free trial is about to charge you.'
 ---

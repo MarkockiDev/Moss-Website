@@ -83,3 +83,59 @@ it:
   qa_title: Domande e risposte su Moss
   qa_lead: 'Moss è un’app di note gratuita per Mac, con il calendario e una lista di attività. Queste sono le domande più frequenti. Le istruzioni passo per passo sono nelle <a href="/it/docs/">guide</a>.'
   qa_missing: 'Manca la tua domanda? Scrivila nella <a href="https://give-feedback-to-adam.canny.io/moss">bacheca delle opinioni</a>.'
+es:
+  root: /es
+  home: Web de Moss
+  short_home: Inicio
+  docs: Guías
+  qa: Preguntas
+  blog: Blog
+  feedback: Opiniones
+  privacy: Política de privacidad
+  terms: Condiciones del servicio
+  questions: Preguntas
+  on_page: En esta página
+  skip: Ir al contenido
+  tagline: La app de notas que sabe lo que tienes pendiente
+  also: Otros proyectos de Adam
+  made: Hecho con cariño en Cracovia, Polonia
+  download: Descargar Moss
+  suffix: " — guía de Moss"
+  breadcrumb: Ruta
+  more: Más guías
+  previous: Anterior
+  next: Siguiente
+  stuck: '¿Algo sigue sin funcionar? Mira las <a href="/es/qa/">preguntas y respuestas</a> o pregunta en el <a href="https://give-feedback-to-adam.canny.io/moss">tablón de opiniones</a>.'
+  hub_title: Guías de Moss
+  hub_lead: 'Guías breves de todo lo que hay en Moss. ¿Es tu primera vez? Empieza por <a href="/es/docs/primeros-pasos/">Primeros pasos</a>. Para respuestas rápidas, mira las <a href="/es/qa/">preguntas</a>.'
+  qa_title: Preguntas y respuestas sobre Moss
+  qa_lead: 'Moss es una app de notas gratuita para Mac, con calendario y lista de tareas. Estas son las preguntas más frecuentes. Las instrucciones paso a paso están en las <a href="/es/docs/">guías</a>.'
+  qa_missing: '¿No encuentras tu pregunta? Escríbela en el <a href="https://give-feedback-to-adam.canny.io/moss">tablón de opiniones</a>.'
+fr:
+  root: /fr
+  home: Site de Moss
+  short_home: Accueil
+  docs: Guides
+  qa: Questions
+  blog: Blog
+  feedback: Avis
+  privacy: Politique de confidentialité
+  terms: Conditions d’utilisation
+  questions: Questions
+  on_page: Sur cette page
+  skip: Aller au contenu
+  tagline: L’app de notes qui sait ce que vous avez à rendre
+  also: Autres projets d’Adam
+  made: Fait avec amour à Cracovie, en Pologne
+  download: Télécharger Moss
+  suffix: " — guide de Moss"
+  breadcrumb: Fil d’Ariane
+  more: Autres guides
+  previous: Précédent
+  next: Suivant
+  stuck: 'Toujours bloqué ? Consultez les <a href="/fr/qa/">questions et réponses</a> ou demandez sur le <a href="https://give-feedback-to-adam.canny.io/moss">tableau des avis</a>.'
+  hub_title: Guides de Moss
+  hub_lead: 'De courts guides sur tout ce que fait Moss. Vous débutez ? Commencez par <a href="/fr/docs/premiers-pas/">Premiers pas</a>. Pour des réponses rapides, voyez les <a href="/fr/qa/">questions</a>.'
+  qa_title: Questions et réponses sur Moss
+  qa_lead: 'Moss est une app de notes gratuite pour Mac, avec un calendrier et une liste de tâches. Voici les questions les plus fréquentes. Les instructions pas à pas sont dans les <a href="/fr/docs/">guides</a>.'
+  qa_missing: 'Votre question n’y est pas ? Posez-la sur le <a href="https://give-feedback-to-adam.canny.io/moss">tableau des avis</a>.'

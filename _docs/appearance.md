@@ -4,6 +4,8 @@ nav: Backgrounds, themes and fonts
 group: Make it yours
 pl: wyglad
 it: aspetto
+es: apariencia
+fr: apparence
 order: 19
 description: 'Pick one of 34 moving pixel-art backgrounds, switch between light and dark, change the text size or use the OpenDyslexic font in your notes.'
 ---

@@ -1,5 +1,5 @@
 <!doctype html>
-{% assign l = page.lang | default: "en" %}{% assign t = site.data.ui[l] %}{% if l == "pl" %}{% assign docs = site.docs_pl | sort: "order" %}{% assign qa = site.data.qa_pl %}{% elsif l == "it" %}{% assign docs = site.docs_it | sort: "order" %}{% assign qa = site.data.qa_it %}{% else %}{% assign docs = site.docs | sort: "order" %}{% assign qa = site.data.qa %}{% endif %}<html lang="{{ l }}">
+{% assign l = page.lang | default: "en" %}{% assign t = site.data.ui[l] %}{% if l == "pl" %}{% assign docs = site.docs_pl | sort: "order" %}{% assign qa = site.data.qa_pl %}{% elsif l == "it" %}{% assign docs = site.docs_it | sort: "order" %}{% assign qa = site.data.qa_it %}{% elsif l == "es" %}{% assign docs = site.docs_es | sort: "order" %}{% assign qa = site.data.qa_es %}{% elsif l == "fr" %}{% assign docs = site.docs_fr | sort: "order" %}{% assign qa = site.data.qa_fr %}{% else %}{% assign docs = site.docs | sort: "order" %}{% assign qa = site.data.qa %}{% endif %}<html lang="{{ l }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,6 +10,8 @@
 {% include langs.html %}{% if en != "" %}  <link rel="alternate" hreflang="en" href="{{ en | absolute_url }}">
 {% if pl != "" %}  <link rel="alternate" hreflang="pl" href="{{ pl | absolute_url }}">
 {% endif %}{% if it != "" %}  <link rel="alternate" hreflang="it" href="{{ it | absolute_url }}">
+{% endif %}{% if es != "" %}  <link rel="alternate" hreflang="es" href="{{ es | absolute_url }}">
+{% endif %}{% if fr != "" %}  <link rel="alternate" hreflang="fr" href="{{ fr | absolute_url }}">
 {% endif %}  <link rel="alternate" hreflang="x-default" href="{{ en | absolute_url }}">
 {% endif %}  <meta property="og:type" content="{% if page.layout == "post" or page.layout == "doc" %}article{% else %}website{% endif %}">
   <meta property="og:site_name" content="Moss">
@@ -59,7 +61,7 @@
         <a href="{{ '/privacy.html' | relative_url }}">{{ t.privacy }}</a>
         <a href="{{ '/terms.html' | relative_url }}">{{ t.terms }}</a>
         <a href="https://give-feedback-to-adam.canny.io/moss">{{ t.feedback }}</a>
-        {% if en != "" and l != "en" %}<a href="{{ en | relative_url }}" hreflang="en" lang="en">English</a>{% endif %}{% if pl != "" and l != "pl" %}<a href="{{ pl | relative_url }}" hreflang="pl" lang="pl">Polski</a>{% endif %}{% if it != "" and l != "it" %}<a href="{{ it | relative_url }}" hreflang="it" lang="it">Italiano</a>{% endif %}
+        {% if en != "" and l != "en" %}<a href="{{ en | relative_url }}" hreflang="en" lang="en">English</a>{% endif %}{% if pl != "" and l != "pl" %}<a href="{{ pl | relative_url }}" hreflang="pl" lang="pl">Polski</a>{% endif %}{% if it != "" and l != "it" %}<a href="{{ it | relative_url }}" hreflang="it" lang="it">Italiano</a>{% endif %}{% if es != "" and l != "es" %}<a href="{{ es | relative_url }}" hreflang="es" lang="es">Español</a>{% endif %}{% if fr != "" and l != "fr" %}<a href="{{ fr | relative_url }}" hreflang="fr" lang="fr">Français</a>{% endif %}
         <div class="also">
           <p>{{ t.also }}</p>
           <a href="https://ilovebookworm.com/"><img src="{{ '/images/also/bookworm.webp' | relative_url }}" width="56" height="56" alt="" loading="lazy">BookWorm</a>

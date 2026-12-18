@@ -133,6 +133,8 @@ svg { width: 17px; height: 17px; flex: none; stroke-width: 1.75; }
 @media (max-width: 1000px) { :root { --side: 210px; } .window { width: calc(100% - 32px); height: calc(100vh - 32px); height: calc(100dvh - 32px); margin: 16px auto; } }
 /* On a phone the window is the page: the sidebar lies on top and everything scrolls together. */
 @media (max-width: 720px) {
+  /* five languages don't fit beside the path: the buttons go under it, at the right */
+  .bar { flex-wrap: wrap; row-gap: 0; } .crumbs { flex-shrink: 0; max-width: 100%; } .right { margin-left: auto; }
   .right { gap: 4px; } .switch { padding: 10px 8px; } .switch span { font-size: 0; } .switch::before { content: attr(data-short); }
   body { background: #c9c9df; }
   .window { display: block; width: 100%; height: auto; min-height: 100vh; margin: 0; padding: 0 var(--gap) var(--gap); border-radius: 0; box-shadow: none; overflow: visible; }
